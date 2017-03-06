@@ -20,7 +20,7 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
   + Vibrational-Translational (V-T)
   + Vibrational-Vibrational (V-V)
   + Heavy particle-electron (H-e)
-  + Electron-Vibration energy transfer (e-V)
+  + Electron-Vibration energy transfer (e-V) --> available soon
 * addition of the electronic and electron energy modes
 * chemistry-vibration coupling: **Park TTv model**, coupled vibration-dissociation-vibration (CVDV) model
 * several **customizable chemistry databases** (Park 1993, Park 1994, Dunn & Kang 1973, quantum-kinetics: Scanlon 2015) including dissociation, electron impact dissociation, electron impact ionization, associative ionization, exchange and charge exchange reactions
