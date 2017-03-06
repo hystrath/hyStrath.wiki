@@ -15,11 +15,11 @@ _hy2Foam_ is an open-source two-temperature computational fluid dynamics (CFD)
 solver that has been developed to tackle the highly complex flow physics of the hypersonic planetary
 atmospheric entry. Implemented within the OpenFOAM framework, the code has the capability to model physical phenomena relative to the high-speed chemically-reacting environment surrounding a spacecraft. The core of the solver initially relied on OpenFOAM solvers _rhoCentralFoam_ and _reactingFoam_ and it has been complemented with many new features, some of which are listed below
 
-* **non-equilibrium navier-Stokes-Fourier equations**: **Park's two-temperature CFD model** is implemented and the choice of having a single vibrational energy pool and multiple vibrational energy pools is left to the user
-  + Vibrational-Translational energy exchange
-  + Vibrational-Vibrational energy exchange
-  + Electron-Heavy particle energy transfer
-  + Electron-Vibration energy transfer (available soon)
+* **non-equilibrium navier-Stokes-Fourier equations**: **Park's two-temperature CFD model** is implemented and the choice of having a single vibrational energy pool and multiple vibrational energy pools is left to the user. Transfer of energy between the different energy pools are
+  + Vibrational-Translational (V-T)
+  + Vibrational-Vibrational (V-V)
+  + Heavy particle-electron (H-e)
+  + Electron-Vibration energy transfer (e-V)
 * addition of the electronic and electron energy modes
 * chemistry-vibration coupling: **Park TTv model**, coupled vibration-dissociation-vibration (CVDV) model
 * several **customizable chemistry databases** (Park 1993, Park 1994, Dunn & Kang 1973, quantum-kinetics: Scanlon 2015) including dissocsiation, electron impact dissociation, electron impact ionization, associative ionization, exchange and charge exchange reactions
