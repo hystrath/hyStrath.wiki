@@ -56,7 +56,7 @@ solver that is derived from _hy2Foam_. In the latter code, the trans-rotational 
 <div class="paragraph"><p><br>
 <br></p></div>
 
-##### Enquiries: hy2Foam@gmail.com
+### Enquiries: hy2Foam@gmail.com
 
 
 Acknowledgements: Dr Rodrigo C. Palharini and Prof Richard E. Brown  
