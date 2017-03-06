@@ -23,7 +23,7 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
   + Electron-Vibration energy transfer (e-V)
 * addition of the electronic and electron energy modes
 * chemistry-vibration coupling: **Park TTv model**, coupled vibration-dissociation-vibration (CVDV) model
-* several **customizable chemistry databases** (Park 1993, Park 1994, Dunn & Kang 1973, quantum-kinetics: Scanlon 2015) including dissocsiation, electron impact dissociation, electron impact ionization, associative ionization, exchange and charge exchange reactions
+* several **customizable chemistry databases** (Park 1993, Park 1994, Dunn & Kang 1973, quantum-kinetics: Scanlon 2015) including dissociation, electron impact dissociation, electron impact ionization, associative ionization, exchange and charge exchange reactions
 * capability to handle species with several characteric vibrational temperatures (_e.g._, CO2) for the Mars atmospheric entry
 * transport models: Blottner and Eucken, power law and Eucken, Sutherland and Eucken, constant
 * species diffusion models: Lewis number, generalised Fick's law
