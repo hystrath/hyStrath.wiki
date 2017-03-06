@@ -22,8 +22,9 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
   + Heavy particle-electron (H-e)
   + Electron-Vibration energy transfer (e-V) --> available soon
 * addition of the electronic and electron energy modes
+* **finite-rate chemistry**
 * chemistry-vibration coupling: **Park TTv model**, coupled vibration-dissociation-vibration (CVDV) model
-* several **customizable chemistry databases** (Park 1993, Park 1994, Dunn & Kang 1973, quantum-kinetics: Scanlon 2015) including dissociation, electron impact dissociation, electron impact ionization, associative ionization, exchange and charge exchange reactions
+* **customizable chemistry databases** (Park 1993, Park 1994, Dunn & Kang 1973, quantum-kinetics: Scanlon 2015) including dissociation, electron impact dissociation, electron impact ionization, associative ionization, exchange and charge exchange reactions
 * capability to handle species with several characteric vibrational temperatures (_e.g._, CO2) for the Mars atmospheric entry
 * transport models: Blottner and Eucken, power law and Eucken, Sutherland and Eucken, constant
 * species diffusion models: Lewis number, generalised Fick's law
@@ -34,6 +35,7 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 * boundary conditions: Smoluchowski temperature jump and Maxwell velocity slip BCs were adapted. Possibility to gradually increase the inlet flow velocity (rampInlet).
 * all dictionaries can be re-read on-the-fly: handy on a high-performance computer.
 
+##### Contributors: Vincent Casseau, Daniel E.R. Espinoza and Dr Thomas J. Scanlon
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -41,13 +43,21 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 <p align="center"> 
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/hyFoamLogo.png" width="200">
 </p>
-#### IN CONSTRUCTION
+
+_hyFoam_ is an open-source computational fluid dynamics (CFD)
+solver that is derived from _hy2Foam_. In the latter code, the trans-rotational and vibro-electronic energy modes are considered to be in thermal equilibrium at all times, thus producing a single-temperature CFD solver. _hyFoam_ has the capability to model the high-speed chemically-reacting environment inside a scramjet. Most of _hy2Foam_ features remain valid and _hyFoam_ further receives the addition
+
+* **customizable chemistry databases** (Evans & Shexnayder 1980, Jachimoski 1992)
+* hydrogen compounds added to the thermochemical database
+* transport models: CEA2 (Chemical Equilibrium with Applications, NASA)
+
+##### Contributors: Vincent Casseau, Jimmy-John O.E. Hoste and Dr Thomas J. Scanlon
 
 <div class="paragraph"><p><br>
 <br></p></div>
 
 ##### Enquiries: hy2Foam@gmail.com
 
-##### Contributors: Vincent Casseau, Daniel E.R. Espinoza and Dr Thomas J. Scanlon
-Acknowledgements: Jimmy-John O.E. Hoste, Dr Rodrigo C. Palharini and Prof Richard E. Brown  
+
+Acknowledgements: Dr Rodrigo C. Palharini and Prof Richard E. Brown  
 About us: [http://www.jwfl.org.uk/](http://www.jwfl.org.uk/)  
