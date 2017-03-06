@@ -45,7 +45,7 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 </p>
 
 _hyFoam_ is an open-source computational fluid dynamics (CFD)
-solver that is derived from _hy2Foam_. In the latter code, the trans-rotational and vibro-electronic energy modes are considered to be in thermal equilibrium at all times, thus producing a single-temperature CFD solver. _hyFoam_ has the capability to model the high-speed chemically-reacting environment inside a scramjet. Most of _hy2Foam_ features remain valid and _hyFoam_ further receives the addition
+solver that is derived from _hy2Foam_. In the latter code, the trans-rotational and vibro-electronic energy modes are considered to be in thermal equilibrium at all times, thus producing a single-temperature CFD solver. _hyFoam_ has the capability to model the high-speed chemically-reacting environment inside a scramjet. Most of _hy2Foam_ features remain accessible and _hyFoam_ further receives the addition of
 
 * **customizable chemistry databases** (Evans & Shexnayder 1980, Jachimoski 1992)
 * hydrogen compounds added to the thermochemical database
