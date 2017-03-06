@@ -22,9 +22,9 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
   + Heavy particle-electron (H-e)
   + Electron-Vibration energy transfer (e-V) --> available soon
 * addition of the electronic and electron energy modes
-* **finite-rate chemistry**
+* finite-rate chemistry
 * chemistry-vibration coupling: **Park TTv model**, coupled vibration-dissociation-vibration (CVDV) model
-* **customizable chemistry databases** (Park 1993, Park 1994, Dunn & Kang 1973, quantum-kinetics: Scanlon 2015) including dissociation, electron impact dissociation, electron impact ionization, associative ionization, exchange and charge exchange reactions
+* customizable chemistry databases (Park 1993, Park 1994, Dunn & Kang 1973, quantum-kinetics: Scanlon 2015) including dissociation, electron impact dissociation, electron impact ionization, associative ionization, exchange and charge exchange reactions
 * capability to handle species with several characteric vibrational temperatures (_e.g._, CO2) for the Mars atmospheric entry
 * transport models: Blottner and Eucken, power law and Eucken, Sutherland and Eucken, constant
 * species diffusion models: Lewis number, generalised Fick's law
@@ -47,7 +47,7 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 _hyFoam_ is an open-source computational fluid dynamics (CFD)
 solver that is derived from _hy2Foam_. In the latter code, the trans-rotational and vibro-electronic energy modes are considered to be in thermal equilibrium at all times, thus producing a single-temperature CFD solver. _hyFoam_ has the capability to model the high-speed chemically-reacting environment inside a scramjet. Most of _hy2Foam_ features remain accessible and _hyFoam_ further receives the addition of
 
-* **customizable chemistry databases** (Evans & Shexnayder 1980, Jachimoski 1992)
+* customizable chemistry databases (Evans & Shexnayder 1980, Jachimoski 1992)
 * hydrogen compounds added to the thermochemical database
 * transport models: CEA2 (Chemical Equilibrium with Applications, NASA)
 
