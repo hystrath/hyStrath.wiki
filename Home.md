@@ -1,6 +1,6 @@
 # **Welcome to the _hyStrath_ GitHub Wiki!**
 
-                                               IN CONSTRUCTION
+                                       IN CONSTRUCTION
 
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/satelliteESA.png" width="600">
 
@@ -15,7 +15,11 @@ _hy2Foam_ is an open-source two-temperature computational fluid dynamics (CFD)
 solver that has been developed to tackle the highly complex flow physics of the hypersonic planetary
 atmospheric entry. Implemented within the OpenFOAM framework, the code has the capability to model physical phenomena relative to the high-speed chemically-reacting environment surrounding a spacecraft. The core of the solver initially relied on OpenFOAM solvers _rhoCentralFoam_ and _reactingFoam_ and it has been complemented with many new features, some of which are listed below
 
-* **vibrational-translational non-equilibrium**: **Park's two-temperature CFD model** is implemented and the choice of having a single vibrational energy pool and multiple vibrational energy pools is left to the user
+* **non-equilibrium navier-Stokes-Fourier equations**: **Park's two-temperature CFD model** is implemented and the choice of having a single vibrational energy pool and multiple vibrational energy pools is left to the user
+  + Vibrational-Translational energy exchange
+  + Vibrational-Vibrational energy exchange
+  + Electron-Heavy particle energy transfer
+  + Electron-Vibration energy transfer (available soon)
 * addition of the electronic and electron energy modes
 * chemistry-vibration coupling: **Park TTv model**, coupled vibration-dissociation-vibration (CVDV) model
 * several **customizable chemistry databases** (Park 1993, Park 1994, Dunn & Kang 1973, quantum-kinetics: Scanlon 2015) including dissocsiation, electron impact dissociation, electron impact ionization, associative ionization, exchange and charge exchange reactions
@@ -26,7 +30,7 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 * turbulence models (no change made to OF 2.3.0): laminar, k-omega SST, k-Epsilon, Spalart Allmaras
 * computation of the convective wall heat flux
 * computation of the mean-free-path and the breakdown parameter
-* boundary conditions: Smoluchowski temperature jump and Maxwellian velocity slip BCs were adapted. Possibility to gradually increase the inlet flow velocity (rampInlet).
+* boundary conditions: Smoluchowski temperature jump and Maxwell velocity slip BCs were adapted. Possibility to gradually increase the inlet flow velocity (rampInlet).
 * all dictionaries can be re-read on-the-fly: handy on a high-performance computer.
 
 
