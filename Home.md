@@ -20,7 +20,6 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
   + Vibrational-Translational (V-T)
   + Vibrational-Vibrational (V-V)
   + Heavy particle-electron (H-e)
-  + Electron-Vibration energy transfer (e-V) --> available soon
 * addition of the electronic and electron energy modes
 * finite-rate chemistry
 * chemistry-vibration coupling: **Park TTv model**, coupled vibration-dissociation-vibration (CVDV) model
