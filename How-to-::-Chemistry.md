@@ -18,7 +18,7 @@ Available _hTCReactions#name_ dictionaries are
 | _hTCReactionsEarth93_      |  Park _et al._, 1993 |
 | _hTCReactionsMars74_      |  Evans, Schexnayder & Grose, 1974          |
 | _hTCReactionsMars94_      |  Park _et al._, 1994           |
-| _hTCReactionsDK_      |  Dunn & Kang, 1972           |
+| _hTCReactionsDK_      |  Dunn & Kang, 1973          |
 | _hTCReactionsES_      |  Evans & Schexnayder, 1980          |
 | _hTCReactionsJ92_      |  Jachimowski, 1992           |
 | _hTCReactionsJ92\_fwd_      |  Jachimowski, forward reactions only, 1992           |
