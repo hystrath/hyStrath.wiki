@@ -16,11 +16,11 @@ These how-tos are based on the working folder located at [here](https://github.c
 + The thermal conductivity is then calculated using Eucken's formula
 
 ### To go further
-- The names of all valid entries in the _thermophysicalProperties/thermoType_ dictionary, _transport_ entry, are  
-+ constant
-+ SutherlandEucken
-+ BlottnerEucken
-+ CEA
-+ powerLawEucken
+The names of all valid entries for the _transport_ entry in the _thermophysicalProperties/thermoType_ dictionary are  
++ _constant_
++ _SutherlandEucken_
++ _BlottnerEucken_
++ _CEA_
++ _powerLawEucken_
 
-- The coefficients of these models are to be found in the _thermoDEM/#nameSpecies_ dictionary. The first four models employ coefficients located into the _transport_ subdictionary, while the _powerLawEucken_ model is using the species diameter and species temperature exponent of viscosity located in the _specie_ subdictionary.
+The coefficients of these models are to be found in the _thermoDEM/#nameSpecies_ dictionary. The first four models are employing coefficients located into the _transport_ subdictionary, while the _powerLawEucken_ model is using the species diameter, _diameter_, and species temperature exponent of viscosity, _omega_, located in the _specie_ subdictionary.
