@@ -17,11 +17,14 @@ These how-tos are based on the working folder located [here](https://github.com/
 
 ### To go further
 The names of all valid entries for the _transport_ entry in the _thermophysicalProperties/thermoType_ dictionary are  
-+ _constant_
-+ _SutherlandEucken_
-+ _BlottnerEucken_
-+ _CEA_
-+ _powerLawEucken_
+
+| Model name    | Coefficients          |
+|:-------------:|-------------|
+| _constant_      | _mu_ |
+| _SutherlandEucken_      | _As_, _Ts_     |
+| _BlottnerEucken_ | _A_, _B_, _C_     |
+| _CEA_      | _temp()_, _visco()_, _kappa()_      |
+| _powerLawEucken_ | _diameter_, _omega_     |
 
 > The coefficients of these models are to be found in the _thermoDEM/#nameSpecies_ dictionary. The first four models are employing coefficients located into the _transport_ subdictionary, while the _powerLawEucken_ model is using the species diameter, _diameter_, and species temperature exponent of viscosity, _omega_, located in the _specie_ subdictionary.
 
@@ -36,9 +39,9 @@ _writeThermalConducMixture_ off;
 
 ## Mass diffusion
 
-### Disable species diffusion
+### Disable multi-species diffusion
 In the _transportProperties/transportModels_ dictionary, edit the following entries to  
-_multiSpeciesTransport __*noSpeciesDiffusion*__;
+_multiSpeciesTransport_ __*noSpeciesDiffusion*__;
 _binaryDiffusivityModel_ __*noBinaryDiffusivityModel*__;
 
 
