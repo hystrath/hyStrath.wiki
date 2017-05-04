@@ -75,7 +75,6 @@ The Lewis number value can be found in the _diffusiveFluxesParameters_ subdictio
 ### 3.3 Fick's law 
 In the _transportProperties/transportModels_ dictionary, edit the following entries to  
 _multiSpeciesTransport_ __*Fick*__;  
-_binaryDiffusivityModel_ __*GuptaD*__;
 
 Available models for the calculation of binary diffusion coefficients are  
 
@@ -85,6 +84,8 @@ Available models for the calculation of binary diffusion coefficients are
 | _GuptaD_      | _yearGuptaModel_, _collisionData_ dict     |
 | _GuptaO_ | _yearGuptaModel_, _collisionData_ dict     |
 | _Stephani_ | _molWeight_, _diameter_, _omega_     |
+
+Ex: _binaryDiffusivityModel_ __*GuptaD*__;  
 
 > The _constantBinaryDiffusivityModelCoefficients_ and _yearGuptaModel_ entries can be found in the _diffusiveFluxesParameters_ subdictionary. _yearGuptaModel_ accepted values are "1989" or "1990". Please refer to the _collisionData_ dictionary for the correct combination.
 
@@ -97,7 +98,7 @@ Please refer to paragraph 3.3 for the list of available binary diffusion coeffic
 ### 3.5 Additional features (to Fick and SCEBD models)
 - Results using the non-corrected forms of Fick's law and the SCEBD model can be obtained by switching the _useNonCorrectedForm_ boolean located in the _diffusiveFluxesParameters_ subdictionary (for comparison with the corrected form only). It is turned to *off* by default, which means that the sum of the diffusive fluxes is zero.
 
-> The _useNonCorrectedForm_ entry can be deleted from the _diffusiveFluxesParameters_ subdictionary if you wish.
+> The _useNonCorrectedForm_ entry can be deleted from the _diffusiveFluxesParameters_ subdictionary if you wish (safer).
 
 - In the same subdictionary, the _addPressureGradientTerm_ boolean adds on the effect of the pressure gradient.
 
