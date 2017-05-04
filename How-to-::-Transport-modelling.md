@@ -35,19 +35,25 @@ _writeThermalConducMixture_ off;
 
 ---
 
-## 2) Mass diffusion
+## 2) Mixing rules
 
-### 2.1 Disable multi-species diffusion
+---
+
+## 3) Mass diffusion
+
+### 3.1 Disable multi-species diffusion
 In the _transportProperties/transportModels_ dictionary, edit the following entries to  
 _multiSpeciesTransport_ __*noSpeciesDiffusion*__;  
 _binaryDiffusivityModel_ __*noBinaryDiffusivityModel*__;
 
-### 2.2 Lewis number model
+### 3.2 Lewis number model
 In the _transportProperties/transportModels_ dictionary, edit the following entries to  
 _multiSpeciesTransport_ __*LewisNumber*__;  
 _binaryDiffusivityModel_ __*noBinaryDiffusivityModel*__;
 
-### 2.3 Fick's law 
+The Lewis number value can be found in the _diffusiveFluxesParameters_ subdictionary.  
+
+### 3.3 Fick's law 
 In the _transportProperties/transportModels_ dictionary, edit the following entries to  
 _multiSpeciesTransport_ __*Fick*__;  
 _binaryDiffusivityModel_ __*GuptaD*__;
@@ -56,17 +62,20 @@ Available models for the calculation of binary diffusion coefficients are
 
 | Binary diffusion model name    | Coefficients          |
 |:-------------:|-------------|
-| _constant_      | _mu_ |
+| _constant_      | _constantBinaryDiffusivityModelCoefficients_ |
 | _GuptaD_      | _yearGuptaModel_, _collisionData_ dict     |
 | _GuptaO_ | _yearGuptaModel_, _collisionData_ dict     |
 | _Stephani_ | none     |
 
+> The _constantBinaryDiffusivityModelCoefficients_ and _yearGuptaModel_ entries can be found in the _diffusiveFluxesParameters_ subdictionary. _yearGuptaModel_ accepted values are "1989" or "1990". Please refer to the _collisionData_ dictionary for the correct combination.
 
-### 2.4 SCEBD model 
+### 3.4 SCEBD model 
 In the _transportProperties/transportModels_ dictionary, edit the following entry to  
 _multiSpeciesTransport_ __*SCEBD*__; 
 
-Please refer to paragraph 2.3 for the list of available binary diffusion coefficient models.
+Please refer to paragraph 3.3 for the list of available binary diffusion coefficient models.
+
+### 3.4 SCEBD model 
 
 ---
 
