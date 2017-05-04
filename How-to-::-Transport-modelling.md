@@ -65,7 +65,7 @@ Available models for the calculation of binary diffusion coefficients are
 | _constant_      | _constantBinaryDiffusivityModelCoefficients_ |
 | _GuptaD_      | _yearGuptaModel_, _collisionData_ dict     |
 | _GuptaO_ | _yearGuptaModel_, _collisionData_ dict     |
-| _Stephani_ | none     |
+| _Stephani_ | _molWeight_, _diameter_, _omega_     |
 
 > The _constantBinaryDiffusivityModelCoefficients_ and _yearGuptaModel_ entries can be found in the _diffusiveFluxesParameters_ subdictionary. _yearGuptaModel_ accepted values are "1989" or "1990". Please refer to the _collisionData_ dictionary for the correct combination.
 
