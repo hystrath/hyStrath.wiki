@@ -40,7 +40,7 @@ _writeThermalConducMixture_ off;
 Available mixing rules are  
 
 | Mixing rule name    | Parameters          |
-|:-------------:|-------------|
+|:-------------:|:-------------:|
 | _molar_      | - |
 | _Wilke_      | - |
 | _ArmalySutton_ | _correctedArmalySutton_    |
