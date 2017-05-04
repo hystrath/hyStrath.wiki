@@ -2,10 +2,25 @@
 
 These how-tos are based on the working folder located at [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/referenceCase).
 
-# Basics  
+# Transport modelling
 
-## Transport modelling
+## Shear viscosity and thermal conductivity
 
 ### Run an inviscid simulation    
 + In the _thermophysicalProperties/thermoType_ dictionary, edit the _transport_ entry to __*constant*__
 + In the _thermoDEM/#nameSpecies/transport/constant_ dictionary, for all #nameSpecies present in the gas mixture, edit the value of the entry _mu_ to be __*0*__
+
+### Run a viscous simulation with constant shear viscosity and thermal conductivity
++ In the _thermophysicalProperties/thermoType_ dictionary, edit the _transport_ entry to __*constant*__
++ In the _thermoDEM/#nameSpecies/transport/constant_ dictionary, for all #nameSpecies present in the gas mixture, edit the value of the entry _mu_ to the desired value
++ The thermal conductivity is then calculated using Eucken's formula
+
+### To go further
+- The names of all valid entries in the _thermophysicalProperties/thermoType_ dictionary, _transport_ entry, are  
++ constant
++ SutherlandEucken
++ BlottnerEucken
++ CEA
++ powerLawEucken
+
+- The coefficients of these models are to be found in the _thermoDEM/#nameSpecies_ dictionary. The first four models employ coefficients located into the _transport_ subdictionary, while the _powerLawEucken_ model is using the species diameter and species temperature exponent of viscosity located in the _specie_ subdictionary.
