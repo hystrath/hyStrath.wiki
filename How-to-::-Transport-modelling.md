@@ -80,7 +80,7 @@ Results using the non-corrected forms of Fick's law and the SCEBD model can be o
 
 > The _useNonCorrectedForm_ entry can be deleted from the _diffusiveFluxesParameters_ subdictionary if you wish.
 
-In the same dictionary, the _addPressureGradientTerm_ boolean adds on the effect of the pressure gradient.
+In the same subdictionary, the _addPressureGradientTerm_ boolean adds on the effect of the pressure gradient.
 
 ---
 
