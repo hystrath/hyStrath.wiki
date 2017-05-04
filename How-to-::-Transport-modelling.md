@@ -45,7 +45,7 @@ Available mixing rules are
 | _Wilke_      | - |
 | _ArmalySutton_ | _correctedArmalySutton_    |
 
-
+and can be chosen editing the entry _mixingRule_ in the _transportProperties/transportModels_ dictionary.  
 
 ---
 
