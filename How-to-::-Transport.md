@@ -6,11 +6,11 @@ These how-tos are based on the working folder located [here](https://github.com/
 
 ## 1) Individual shear viscosity and thermal conductivity
 
-### 1.1 Run an inviscid simulation    
+### 1.1 Inviscid simulation    
 + In the _thermophysicalProperties/thermoType_ dictionary, edit the _transport_ entry to __*constant*__
 + In the _thermoDEM/#nameSpecies/transport/constant_ dictionary, for all #nameSpecies present in the gas mixture, edit the value of the entry _mu_ to be __*0*__
 
-### 1.2 Run a viscous simulation with constant shear viscosity and thermal conductivity
+### 1.2 Viscous simulation with constant shear viscosity and thermal conductivity
 + In the _thermophysicalProperties/thermoType_ dictionary, edit the _transport_ entry to __*constant*__
 + In the _thermoDEM/#nameSpecies/transport/constant_ dictionary, for all #nameSpecies present in the gas mixture, edit the value of the entry _mu_ to the desired value
 + The thermal conductivity is then calculated using Eucken's formula
@@ -28,12 +28,11 @@ The names of all valid entries for the _transport_ entry in the _thermophysicalP
 
 > The coefficients of these models are to be found in the _thermoDEM/#nameSpecies_ dictionary. The first four models are employing coefficients located into the _transport_ subdictionary, while the _powerLawEucken_ model is using the species diameter, _diameter_, and species temperature exponent of viscosity, _omega_, located in the _specie_ subdictionary.
 
-#### 1.x Print shear viscosity and thermal conductivity
+### 1.4 Print shear viscosity and thermal conductivity
 In the _transportProperties/transportModels_ dictionary, edit any of the following booleans to _**on**_  
-_writeViscositySpecies_ off;    
-_writeViscosityMixture_ off;   
-_writeThermalConducSpecies_ off;  
-_writeThermalConducMixture_ off;  
+_writeViscositySpecies_ _**on**_;  
+_writeThermalConducSpecies_ _**on**_;  
+
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -42,7 +41,7 @@ _writeThermalConducMixture_ off;
 
 ## 2) Mixing rules
 
-Available mixing rules are  
+The available mixing rules are  
 
 | Mixing rule name    | Parameters          |
 |:-------------:|:-------------:|
@@ -50,7 +49,9 @@ Available mixing rules are
 | _Wilke_      | - |
 | _ArmalySutton_ | _correctedArmalySutton_    |
 
-and can be chosen editing the entry _mixingRule_ in the _transportProperties/transportModels_ dictionary.  
+and can be chosen editing the entry _mixingRule_ in the _transportProperties/transportModels_ dictionary. The mixture shear viscosity and thermal conductivity can be printed by reproducing the procedure described in paragraph 1.4:  
+_writeViscosityMixture_ __*on*__;  
+_writeThermalConducMixture_ __*on*__;  
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -93,7 +94,7 @@ _multiSpeciesTransport_ __*SCEBD*__;
 
 Please refer to paragraph 3.3 for the list of available binary diffusion coefficient models.
 
-#### 3.x Additional features (to Fick and SCEBD models)
+### 3.5 Additional features (to Fick and SCEBD models)
 - Results using the non-corrected forms of Fick's law and the SCEBD model can be obtained by switching the _useNonCorrectedForm_ boolean located in the _diffusiveFluxesParameters_ subdictionary (for comparison with the corrected form only). It is turned to *off* by default, which means that the sum of the diffusive fluxes is zero.
 
 > The _useNonCorrectedForm_ entry can be deleted from the _diffusiveFluxesParameters_ subdictionary if you wish.
