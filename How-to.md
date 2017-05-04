@@ -32,6 +32,8 @@ _writeViscosityMixture_ off;
 _writeThermalConducSpecies_ off;  
 _writeThermalConducMixture_ off;  
 
+---
+
 ## Mass diffusion
 
 ### Disable species diffusion
