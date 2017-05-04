@@ -41,8 +41,8 @@ Available mixing rules are
 
 | Mixing rule name    | Parameters          |
 |:-------------:|-------------|
-| _molar_      | none |
-| _Wilke_      | none |
+| _molar_      | - |
+| _Wilke_      | - |
 | _ArmalySutton_ | _correctedArmalySutton_    |
 
 
