@@ -43,7 +43,7 @@ Available mixing rules are
 |:-------------:|-------------|
 | _molar_      | none |
 | _Wilke_      | none |
-| _ArmalySutton_ | _correctedArmallySutton_    |
+| _ArmalySutton_ | _correctedArmalySutton_    |
 
 
 
