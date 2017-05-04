@@ -1,6 +1,6 @@
 These how-tos are based on the working folder located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/referenceCase).
 
-# Transport modelling
+# Chemistry modelling
 
 ---
 
@@ -12,6 +12,17 @@ These how-tos are based on the working folder located [here](https://github.com/
   _foamChemistryFile_     "$FOAM_CASE_/constant/hTCReactions#name";
 
 Available _hTCReactions#name_ dictionaries are
+
+| Chemistry dict name    | Reference
+|:-------------:|:-------------:|
+| _hTCReactionsEarth93_      |  Park _et al._, 1993 |
+| _hTCReactionsMars74_      |  Evans, Schexnayder & Grose, 1974          |
+| _hTCReactionsMars94_      |  Park _et al._, 1994           |
+| _hTCReactionsDK_      |  Dunn & Kang, 1972           |
+| _hTCReactionsES_      |  Evans & Schexnayder, 1980          |
+| _hTCReactionsJ92_      |  Jachimowski, 1992           |
+| _hTCReactionsJ92\_fwd_      |  Jachimowski, forward reactions only, 1992           |
+| _hTCReactionsQK_      |  Quantum-Kinetics, Scanlon _et al._, 2015      |
 
 
 ### 1.2 Adding/Deleting species   
