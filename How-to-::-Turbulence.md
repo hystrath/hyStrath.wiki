@@ -11,9 +11,16 @@ These how-tos are based on the working folder located [here](https://github.com/
 
 ---
 
+<div class="paragraph"><p><br>
+<br></p></div>
+
 ## 2) Turbulent flow simulation
 
-+ In the _turbulenceProperties_ dictionary, edit the _simulationType_ entry to __*laminar*__
++ In the _turbulenceProperties_ dictionary, edit the _simulationType_ entry to __*RAS2Model*__  
++ In the _RASProperties_ dictionary, edit the _RAS2Model_ entry to the desired turbulence model and switch the _turbulence_ boolean to __*on*__
+
+Valid _RAS2Model_ entries are 
 
 
-## 2) The _RASProperties_ dictionary
+
+
