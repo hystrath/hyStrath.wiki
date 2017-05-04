@@ -26,7 +26,10 @@ Available _hTCReactions#name_ dictionaries are
 
 
 ### 1.2 Adding/Deleting species   
-+ In the _hTCReactions#name_ dictionary, edit the _transport_ entry to __*constant*__
++ In the _hTCReactions#name_ dictionary, edit the _species_ entry to 
+
+*IN CONSTRUCTION*
+
 + In the _thermoDEM_ dictionary, uncomment all species listed in the _hTCReactions#name_ dictionary
 
 <div class="paragraph"><p><br>
