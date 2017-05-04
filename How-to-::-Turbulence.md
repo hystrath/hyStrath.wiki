@@ -8,11 +8,10 @@ These how-tos are based on the working folder located [here](https://github.com/
   
 + In the _turbulenceProperties_ dictionary, edit the _simulationType_ entry to __*laminar*__
 
-
----
-
 <div class="paragraph"><p><br>
 <br></p></div>
+
+---
 
 ## 2) Turbulent flow simulation
 
@@ -23,4 +22,10 @@ Valid _RAS2Model_ entries are
 + _kOmegaSST_, _kEpsilon_, _SpalartAllmaras_
 
 
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---
+
+##### Contributor: Vincent Casseau
 
