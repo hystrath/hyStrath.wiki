@@ -35,6 +35,9 @@ _writeThermalConducMixture_ off;
 
 ---
 
+<div class="paragraph"><p><br>
+<br></p></div>
+
 ## 2) Mixing rules
 
 Available mixing rules are  
@@ -48,6 +51,9 @@ Available mixing rules are
 and can be chosen editing the entry _mixingRule_ in the _transportProperties/transportModels_ dictionary.  
 
 ---
+
+<div class="paragraph"><p><br>
+<br></p></div>
 
 ## 3) Mass diffusion
 
@@ -93,5 +99,8 @@ Please refer to paragraph 3.3 for the list of available binary diffusion coeffic
 - In the same subdictionary, the _addPressureGradientTerm_ boolean adds on the effect of the pressure gradient.
 
 ---
+
+<div class="paragraph"><p><br>
+<br></p></div>
 
 ##### Contributor: Vincent Casseau
