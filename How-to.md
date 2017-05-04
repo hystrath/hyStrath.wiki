@@ -41,7 +41,7 @@ _writeThermalConducMixture_ off;
 
 ### Disable multi-species diffusion
 In the _transportProperties/transportModels_ dictionary, edit the following entries to  
-_multiSpeciesTransport_ __*noSpeciesDiffusion*__;
+_multiSpeciesTransport_ __*noSpeciesDiffusion*__;  
 _binaryDiffusivityModel_ __*noBinaryDiffusivityModel*__;
 
 
