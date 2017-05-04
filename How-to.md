@@ -26,7 +26,7 @@ The names of all valid entries for the _transport_ entry in the _thermophysicalP
 > The coefficients of these models are to be found in the _thermoDEM/#nameSpecies_ dictionary. The first four models are employing coefficients located into the _transport_ subdictionary, while the _powerLawEucken_ model is using the species diameter, _diameter_, and species temperature exponent of viscosity, _omega_, located in the _specie_ subdictionary.
 
 #### Print shear viscosity and thermal conductivity
-In the _transportProperties/transportModels_ dictionary, edit any of the following booleans to _**true**_ (or _**on**_)  
+In the _transportProperties/transportModels_ dictionary, edit any of the following booleans to _**on**_  
 _writeViscositySpecies_ off;    
 _writeViscosityMixture_ off;   
 _writeThermalConducSpecies_ off;  
