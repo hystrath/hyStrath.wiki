@@ -9,7 +9,7 @@ These how-tos are based on the working folder located [here](https://github.com/
 ### 1.1 The _chemDicts/_ folder
 + Within the _constant/_ directory, the _chemDicts/_ folder regroups default chemistry dictionaries. It is preferable not to modify the original files. Thus, a copy of the most appropriate _hTCReactions#name_ dictionary can be made into the _constant/_ folder.
 + The path to the _hTCReactions#name_ dictionary needs to be edited accordingly in _thermophysicalProperties_. This done with the entry _foamChemistryFile_ that can be defined as  
-  _foamChemistryFile_     "$FOAM_CASE_/constant/hTCReactions#name";
+  _foamChemistryFile_     "$FOAM_CASE/constant/hTCReactions#name";
 
 Available _hTCReactions#name_ dictionaries are
 
