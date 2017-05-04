@@ -2,7 +2,7 @@ These how-tos are based on the working folder located [here](https://github.com/
 
 # Transport modelling
 
-## 1) Shear viscosity and thermal conductivity
+## 1) Individual shear viscosity and thermal conductivity
 
 ### 1.1 Run an inviscid simulation    
 + In the _thermophysicalProperties/thermoType_ dictionary, edit the _transport_ entry to __*constant*__
