@@ -24,3 +24,6 @@ The names of all valid entries for the _transport_ entry in the _thermophysicalP
 + _powerLawEucken_
 
 > The coefficients of these models are to be found in the _thermoDEM/#nameSpecies_ dictionary. The first four models are employing coefficients located into the _transport_ subdictionary, while the _powerLawEucken_ model is using the species diameter, _diameter_, and species temperature exponent of viscosity, _omega_, located in the _specie_ subdictionary.
+
+
+##### Contributor: Vincent Casseau
