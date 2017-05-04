@@ -16,7 +16,7 @@ These how-tos are based on the working folder located [here](https://github.com/
 ### 1.3 To go further
 The names of all valid entries for the _transport_ entry in the _thermophysicalProperties/thermoType_ dictionary are  
 
-| Transport model name    | Coefficients          |
+| Transport model name    | Parameters          |
 |:-------------:|-------------|
 | _constant_      | _mu_ |
 | _SutherlandEucken_      | _As_, _Ts_     |
@@ -36,6 +36,16 @@ _writeThermalConducMixture_ off;
 ---
 
 ## 2) Mixing rules
+
+Available mixing rules are  
+
+| Mixing rule name    | Parameters          |
+|:-------------:|-------------|
+| _molar_      | none |
+| _Wilke_      | none |
+| _ArmalySutton_ | _correctedArmallySutton_    |
+
+
 
 ---
 
@@ -60,7 +70,7 @@ _binaryDiffusivityModel_ __*GuptaD*__;
 
 Available models for the calculation of binary diffusion coefficients are  
 
-| Binary diffusion model name    | Coefficients          |
+| Binary diffusion model name    | Parameters          |
 |:-------------:|-------------|
 | _constant_      | _constantBinaryDiffusivityModelCoefficients_ |
 | _GuptaD_      | _yearGuptaModel_, _collisionData_ dict     |
