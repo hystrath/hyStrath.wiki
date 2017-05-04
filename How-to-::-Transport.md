@@ -30,8 +30,8 @@ The names of all valid entries for the _transport_ entry in the _thermophysicalP
 
 ### 1.4 Print shear viscosity and thermal conductivity
 In the _transportProperties/transportModels_ dictionary, edit any of the following booleans to _**on**_  
-_writeViscositySpecies_ _**on**_;  
-_writeThermalConducSpecies_ _**on**_;  
+    _writeViscositySpecies_ _**on**_;  
+    _writeThermalConducSpecies_ _**on**_;  
 
 
 <div class="paragraph"><p><br>
