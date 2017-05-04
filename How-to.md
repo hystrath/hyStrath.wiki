@@ -44,5 +44,6 @@ In the _transportProperties/transportModels_ dictionary, edit the following entr
 _multiSpeciesTransport_ __*noSpeciesDiffusion*__;  
 _binaryDiffusivityModel_ __*noBinaryDiffusivityModel*__;
 
+---
 
 ##### Contributor: Vincent Casseau
