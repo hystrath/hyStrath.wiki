@@ -51,7 +51,10 @@ N2
 }
 ```
 
-In the _specie_ subdictionary, the molecular weight, _molWeight_, is given in g/mol. The subsequent entry named _particleType_ defines the particle type (0: electron, 1: neutral atom, 2: molecule, 3: charged molecule). Then, the keyword _charge_ indicates the charge of the particle (-1: electron, 0: neutral atom and molecule, +1: charged atom and molecule).
+In the _specie_ subdictionary, the molecular weight, _**molWeight**_, is given in g/mol.  
+The subsequent entry named _**particleType**_ defines the particle type (0: electron, 1: neutral atom, 2: molecule, 3: charged molecule).  
+Then, the keyword _**charge**_ indicates the charge of the particle (-1: electron, 0: neutral atom and molecule, +1: charged atom and molecule).
+Next comes the diameter of the particle, _**particle**_, in meters.  
 
 
 
