@@ -239,9 +239,8 @@ modifiedTemperatureCoeffs
 
 ---  
 
-## 4) Chemistry-vibration coupling
-
-*IN CONSTRUCTION*
+## 4) To go further: chemistry-vibration coupling  
+This aspect is dealt in [How-to :: Nonequilibrium](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium).
 
 <div class="paragraph"><p><br>
 <br></p></div>
