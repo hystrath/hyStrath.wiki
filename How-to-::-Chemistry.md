@@ -53,7 +53,7 @@ As illustrated in the example, a specific order should be respected
 4. charged atoms  
 5. electrons  
 
-+ In the _thermoDEM_ dictionary, uncomment all species listed in the _hTCReactions#name_ dictionary (and comment out those that are not present)
++ In the _thermoDEM_ dictionary, uncomment all species listed in the _hTCReactions#name_ dictionary (and comment out those which are not present)
 
 ### 1.3 Printing species quantities  
 + In the _hTCProperties_ dictionary, switch on/off any of those booleans to print the desired fields  
@@ -88,12 +88,12 @@ mixtureOutputs
      active          on;
 ```  
 
-+ In the _chemistry_, the same operation should be repeated
++ In the _chemistry_, the same operation should be repeated with the _chemistry_ boolean  
 ```c++
-     active          on;
+     chemistry          on;
 ```
 
->
+> In this dictionary, the _initialChemicalTimeStep_ entry is not used by the solvers yet.   
 
 <div class="paragraph"><p><br>
 <br></p></div>
