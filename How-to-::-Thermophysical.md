@@ -5,9 +5,9 @@ Referencing for the different models cited will be added in due time.
 
 ---
 
-## 1) Thermophysical properties of a species
+## 1) Species thermophysical properties
 
-+ The thermophysical properties of a species are given in the _thermoDEM_ dictionary. It is defined as follows for the nitrogen molecule:    
++ The species thermophysical properties are given in the _thermoDEM_ dictionary. It is defined as follows for the nitrogen molecule:    
 ```c++
 N2
 {
@@ -53,8 +53,9 @@ N2
 
 In the _specie_ subdictionary, the molecular weight, _**molWeight**_, is given in g/mol.  
 The subsequent entry named _**particleType**_ defines the particle type (0: electron, 1: neutral atom, 2: molecule, 3: charged molecule).  
-Then, the keyword _**charge**_ indicates the charge of the particle (-1: electron, 0: neutral atom and molecule, +1: charged atom and molecule).
+Then, the keyword _**charge**_ indicates the charge of the particle (-1: electron, 0: neutral atom and molecule, +1: charged atom and molecule).  
 Next comes the diameter of the particle, _**particle**_, in meters.  
+_**omega**_ is the temperature exponent of viscosity as described in [How-to :: Transport](https://github.com/vincentcasseau/hyStrath/wiki/How-to-%3A%3A-Transport).  
 
 
 
