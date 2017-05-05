@@ -69,7 +69,9 @@ and
  
 where _R\_m_ is the specific gas constant. Thus, the first two elements in the _**decoupledCvCoeffs()**_ list are the coefficients by which _R\_m_ should be multiplied.
 
-For the vibrational and electronic modes, the expressions of _Cv\_v_ and _Cv\_el_ are a function of the entries given in the following lists: _**vibrationalList**_ and _**electronicList**_. Hence, elements 3 and 4 can be seen as binary switches.
+For the vibrational and electronic modes, the expressions of _Cv\_v_ and _Cv\_el_ are a function of the entries given in the following lists: _**vibrationalList**_ and _**electronicList**_. Hence, elements 3 and 4 can be seen as binary switches.  
+
+The 5th element of the list is the ratio of the species chemical enthalpy taken at 298 K (in J/mol) to the universal gas constant, while the 6th element is not used.
 
 ### 1.1 Disabling/enabling the vibrational mode of a molecule 
 
