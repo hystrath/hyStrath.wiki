@@ -104,13 +104,15 @@ mixtureOutputs
 
 ## 3.2 Implementing a chemical reaction  
 ### 3.2.1 Forward reaction  
-Within the _hTCReactions#name_ dictionary, the _reactions_ subdictionary is enumerating the different chemical reactions to consider. *Please pay attention to the units: the pre-exponential factor, __A__, is in m^3 kmol^-1 s^-1. 
+Within the _hTCReactions#name_ dictionary, the _reactions_ subdictionary is enumerating the different chemical reactions to consider. The modified Arrhenius law coefficients coefficients are given in the table below
 
 | Coefficient    | Meaning | Units |
 |:-------------:|:-------------|:------:|
 | _A_      |  pre-exponential factor | m^3 kmol^-1 s^-1 |
 | _beta_      |  temperature exponent          |   -     |
 | _Ta_      |  temperature of activation           |   K    |
+
+*Please pay attention to the units of the pre-exponential factor, __A__.* 
 
 ```c++
 reactions
