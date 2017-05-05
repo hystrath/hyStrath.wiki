@@ -114,7 +114,7 @@ mixtureOutputs
 
 __Please pay attention to the units of the pre-exponential factor, *A*.__ 
 
-+ The _type_ of the reaction is __*irreversibleArrheniusReaction*__
++ The reaction _type_ is defined as __*irreversibleArrheniusReaction*__.
 
 ```c++
 reactions
@@ -132,8 +132,15 @@ reactions
 ```
 
 
-### 3.2.2 Forward and backward reaction    
-In the _hTCReactions#name_ dictionary,
+### 3.2.2 Reverse reaction   
++ 
+
+| Extra coefficient    | Meaning | Units |
+|:-------------:|:-------------|:------:|
+| _ni_      |  mixture number density list | m^-3 |
+| _A0_ - _A4_      | Park's coefficients for k_rev [Park, 1990]  |   -    |
+ 
++ In the _hTCReactions#name/reactions_ dictionary, the reaction _type_  is __*reversibleArrheniusReaction*__ or __*nonEquilibriumReversibleArrheniusReaction*__.
 
 ```c++
 reactions
