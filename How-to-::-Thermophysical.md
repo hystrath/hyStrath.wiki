@@ -87,7 +87,7 @@ In the following example, the vibrational energy mode of the N2 molecule is enab
 
 In the _thermoDEM/#nameSpecies/thermodynamics_ dictionary, edit the 4th element of the _**decoupledCvCoeffs**_ list to either be 0 (disabled) or 1 (enabled).  
 
-In the following example, the vibrational energy mode of the N atom is enabled  
+In the following example, the electronic energy mode of the N atom is enabled  
 
 ```c++
         decoupledCvCoeffs    ( 1.5 0 0 1 0 56852 0 );
