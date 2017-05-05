@@ -86,9 +86,31 @@ Available models for the calculation of binary diffusion coefficients are
 | _GuptaO_ | _yearGuptaModel_, _collisionData_ dict     |
 | _Stephani_ | _molWeight_, _diameter_, _omega_     |
 
-Ex: _binaryDiffusivityModel_ __*GuptaD*__;  
-
 > The _constantBinaryDiffusivityModelCoefficients_ and _yearGuptaModel_ entries can be found in the _diffusiveFluxesParameters_ subdictionary. _yearGuptaModel_ accepted values are "1989" or "1990". Please refer to the _collisionData_ dictionary for the correct combination.
+
+
+Ex:  
+```c++
+binaryDiffusivityModel       GuptaD;  
+diffusiveFluxesParameters   
+{  
+     yearGuptaModel          "1989";   
+}  
+collisionData  
+{  
+     neutralNeutralInteractions  
+     { 
+          Gupta1989D
+          {
+               Dbar
+               {
+                    N2_N2 (0.0 0.0112 1.16182 -11.3091);  
+                    N2_O2 (0.0 0.0465 0.9271 -8.1137)         
+               }
+          } 
+     }  
+}  
+```  
 
 ### 3.4 SCEBD model 
 In the _transportProperties/transportModels_ dictionary, edit the following entry to  
