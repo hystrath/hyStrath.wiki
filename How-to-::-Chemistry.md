@@ -174,7 +174,45 @@ reactions
 }
 ```
 
-### 3.2.3 Third-body interaction 
+### 3.2.3 Third-body interaction  
+In the _hTCReactions#name/reactions_ dictionary, the _type_ of the reaction is changed to either _irreversiblethirdBodyArrheniusReaction_, _reversiblethirdBodyArrheniusReaction_, or _nonEquilibriumReversiblethirdBodyArrheniusReaction_. An example is given below and more of them can be found in the _chemDicts/_ folder.  
+
+```c++
+reactions
+{
+    // Reaction no 1
+    oxygenTBReaction
+    {
+        type     reversiblethirdBodyArrheniusReaction;
+        reaction "O2 + M = 2O + M";
+        controlT dissociation;
+        A        2.0e18;
+        beta     -1.5;
+        Ta       59500;
+        coeffs
+        (
+            ("N2" 1.0)
+            ("O2" 1.0)
+            ("NO" 1.0)
+          //("N2+" 1.0)
+          //("O2+" 1.0)
+          //("NO+" 1.0)
+            ("N" 5.0)
+            ("O" 5.0)
+          //("N+" 5.0)
+          //("O+" 5.0)
+          //("e-" 0.0)
+        );
+        
+        ni       (1e20 1e21 1e22 1e23 1e24 1e25);
+        A0       (1.8103 0.91354 0.64183 0.55388 0.52455 0.50989);
+        A1       (1.9607 2.316 2.4253 2.46 2.4715 2.4773);
+        A2       (3.5716 2.2885 1.9026 1.7763 1.7342 1.7132);
+        A3       (-7.3623 -6.7969 -6.6277 -6.572 -6.5534 -6.5441);
+        A4       (0.083861 0.046338 0.035151 0.031445 0.030209 0.029591);  
+    }
+}
+```
 
 
 <div class="paragraph"><p><br>
