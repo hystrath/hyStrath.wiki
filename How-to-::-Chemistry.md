@@ -82,31 +82,36 @@ mixtureOutputs
      active          off;
 ```  
 
-## 2.2 Enable chemistry
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
+## 3) Chemically-reacting flow  
+
+## 3.1 Enable chemistry
 + In the _hTCProperties_ dictionary, switch on the _active_ boolean as follows    
 ```c++
      active          on;
 ```  
 
-+ In the _chemistry_, the same operation should be repeated with the _chemistry_ boolean  
++ In the _chemistryProperties_ dictionary, the same operation should be repeated with the _chemistry_ boolean  
 ```c++
      chemistry          on;
 ```
 
-> In this dictionary, the _initialChemicalTimeStep_ entry is not used by the solvers yet.   
+> In this dictionary, the _initialChemicalTimeStep_ entry is not used by the solvers yet.  
+
+### 3.2 Implementing a forward reaction
+
+
+### 3.3 Implementing a forward and backward reaction 
+
+
 
 <div class="paragraph"><p><br>
 <br></p></div>
 
----
-
-## 3) Chemically-reacting flow  
-
-
-<div class="paragraph"><p><br>
-<br></p></div>
-
----
+---  
 
 ##### Contributor: Vincent Casseau
 
