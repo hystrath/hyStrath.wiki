@@ -112,7 +112,7 @@ Within the _hTCReactions#name_ dictionary, the _reactions_ subdictionary is enum
 | _beta_      |  temperature exponent          |   -     |
 | _Ta_      |  temperature of activation           |   K    |
 
-*Please pay attention to the units of the pre-exponential factor, __A__.* 
+__Please pay attention to the units of the pre-exponential factor, **A**.__ 
 
 ```c++
 reactions
