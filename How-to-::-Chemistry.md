@@ -133,14 +133,14 @@ reactions
 
 
 ### 3.2.2 Reverse reaction   
-+ 
++ Extra coefficients entering in the calculation of the reverse reaction rate constant, __k\_rev__
 
 | Extra coefficient    | Meaning | Units |
 |:-------------:|:-------------|:------:|
 | _ni_      |  mixture number density list | m^-3 |
-| _A0_ - _A4_      | Park's coefficients for k_rev [Park, 1990]  |   -    |
+| _A0_ - _A4_      | Park's coefficients for __k\_rev__ [Park, 1990]  |   -    |
  
-+ In the _hTCReactions#name/reactions_ dictionary, the reaction _type_  is __*reversibleArrheniusReaction*__ or __*nonEquilibriumReversibleArrheniusReaction*__.
++ In the _hTCReactions#name/reactions_ dictionary, the reaction _type_  is either __*reversibleArrheniusReaction*__ or __*nonEquilibriumReversibleArrheniusReaction*__.
 
 ```c++
 reactions
