@@ -54,7 +54,7 @@ As illustrated in the example, a specific order should be respected
 5. electrons  
 
 + In the _thermoDEM_ dictionary, uncomment all species listed in the _hTCReactions#name_ dictionary (and comment out those which are not present)
-+ All species listed in the _hTCReactions#name_ dictionary should also be present in the _0/_ directory. This is discussed in [How-to :: Initial conditions]().
++ All species listed in the _hTCReactions#name_ dictionary should also be present in the _0/_ directory. This is discussed in [How-to :: Initial conditions](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions).
 
 ### 1.3 Printing species quantities  
 + In the _hTCProperties_ dictionary, switch on/off any of those booleans to print the desired fields  
