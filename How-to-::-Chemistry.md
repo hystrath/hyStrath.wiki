@@ -104,7 +104,7 @@ mixtureOutputs
 
 ## 3.2 Implementing a chemical reaction  
 ### 3.2.1 Forward reaction  
-Within the _hTCReactions#name_ dictionary, the _reactions_ subdictionary is enumerating the different chemical reactions to consider. The modified Arrhenius law coefficients coefficients are given in the table below
++ Within the _hTCReactions#name_ dictionary, the _reactions_ subdictionary is enumerating the different chemical reactions to consider. The modified Arrhenius law coefficients coefficients are given in the table below
 
 | Coefficient    | Meaning | Units |
 |:-------------:|:-------------|:------:|
@@ -113,6 +113,8 @@ Within the _hTCReactions#name_ dictionary, the _reactions_ subdictionary is enum
 | _Ta_      |  temperature of activation           |   K    |
 
 __Please pay attention to the units of the pre-exponential factor, *A*.__ 
+
++ The _type_ of the reaction is __*irreversibleArrheniusReaction*__
 
 ```c++
 reactions
@@ -185,7 +187,6 @@ reactions
     {
         type     reversiblethirdBodyArrheniusReaction;
         reaction "O2 + M = 2O + M";
-        controlT dissociation;
         A        2.0e18;
         beta     -1.5;
         Ta       59500;
