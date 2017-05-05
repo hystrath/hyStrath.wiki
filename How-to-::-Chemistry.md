@@ -77,7 +77,7 @@ mixtureOutputs
 
 ## 2) Non-reacting flow
 
-## 2.1 Disable chemistry  
+### 2.1 Disable chemistry  
 + In the _hTCProperties_ dictionary, switch off the _active_ boolean as follows    
 ```c++
      active          off;
@@ -89,7 +89,7 @@ mixtureOutputs
 ---  
 ## 3) Chemically-reacting flow  
 
-## 3.1 Enable chemistry
+### 3.1 Enable chemistry
 + In the _hTCProperties_ dictionary, switch on the _active_ boolean as follows    
 ```c++
      active          on;
@@ -102,8 +102,8 @@ mixtureOutputs
 
 > In this dictionary, the _initialChemicalTimeStep_ entry is not used by the solvers yet.  
 
-## 3.2 Implementing a chemical reaction  
-### 3.2.1 Forward reaction  
+### 3.2 Implementing a chemical reaction  
+#### 3.2.1 Forward reaction  
 + Within the _hTCReactions#name_ dictionary, the _reactions_ subdictionary is enumerating the different chemical reactions to consider. The modified Arrhenius law coefficients coefficients are given in the table below
 
 | Coefficient    | Meaning | Units |
@@ -132,7 +132,7 @@ reactions
 ```
 
 
-### 3.2.2 Reverse reaction   
+#### 3.2.2 Reverse reaction   
 + Extra coefficients entering into the calculation of the reverse reaction rate constant [Park, 1990], _k\_rev_, are given below  
 
 | Extra coefficient    | Meaning | Units |
@@ -183,7 +183,7 @@ reactions
 }
 ```
 
-### 3.2.3 Third-body interaction  
+#### 3.2.3 Third-body interaction  
 In the _hTCReactions#name/reactions_ dictionary, the _type_ of the reaction is changed to either _irreversiblethirdBodyArrheniusReaction_, _reversiblethirdBodyArrheniusReaction_, or _nonEquilibriumReversiblethirdBodyArrheniusReaction_. An example is given below and more of them can be found in the _chemDicts/_ folder.  
 
 ```c++
@@ -222,7 +222,7 @@ reactions
 }
 ```
 
-## 3.3  Increase robustness
+### 3.3  Increase robustness
 Backward reaction rates may sometimes cause problems in the low-temperature regions and yield the simulation to crash. A minimum temperature value, _Tmin_, can be introduced into the calculations to increase robustness [Scalabrin, 2007]. A switch called _**modifiedTemperature**_ located in the _chemistryProperties_ dictionary is there for this purpose.
 
 ```c++
@@ -233,6 +233,15 @@ modifiedTemperatureCoeffs
     epsilon   80.0;
 }
 ```
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
+
+## 4) Chemistry-vibration coupling
+
+*IN CONSTRUCTION*
 
 <div class="paragraph"><p><br>
 <br></p></div>
