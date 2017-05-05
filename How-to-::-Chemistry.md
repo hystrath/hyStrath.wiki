@@ -53,7 +53,21 @@ As illustrated in the example, a specific order should be respected
 4. charged atoms  
 5. electrons  
 
-+ In the _thermoDEM_ dictionary, uncomment all species listed in the _hTCReactions#name_ dictionary
++ In the _thermoDEM_ dictionary, uncomment all species listed in the _hTCReactions#name_ dictionary (and comment out those that are not present)
+
+### 1.3 Printing species quantities  
++ In the _hTCProperties_ dictionary, switch on/off any of those booleans to print the desired fields  
+```c++
+mixtureOutputs
+{
+    molarFraction       off;
+    numberDensity       off;
+    partialDensity      off;
+    partialPressure     off;
+    degreesOfFreedom    off;
+    vibrationalEnergy   off;
+}
+```
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -62,13 +76,31 @@ As illustrated in the example, a specific order should be respected
 
 ## 2) Non-reacting flow
 
+## 2.1 Disable chemistry  
++ In the _hTCProperties_ dictionary, switch off the _active_ boolean as follows    
+```c++
+     active          off;
+```  
+
+## 2.2 Enable chemistry
++ In the _hTCProperties_ dictionary, switch on the _active_ boolean as follows    
+```c++
+     active          on;
+```  
+
++ In the _chemistry_, the same operation should be repeated
+```c++
+     active          on;
+```
+
+>
 
 <div class="paragraph"><p><br>
 <br></p></div>
 
 ---
 
-## 3) Chemically-reacting flow
+## 3) Chemically-reacting flow  
 
 
 <div class="paragraph"><p><br>
