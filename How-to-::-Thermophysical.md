@@ -69,9 +69,11 @@ and
  
 where _R\_m_ is the specific gas constant. Thus, the first two elements in the _**decoupledCvCoeffs()**_ list are the coefficients by which _R\_m_ should be multiplied.
 
-For the vibrational and electronic modes, the expressions of _Cv\_v_ and _Cv\_el_ are a function of the entries given in the following lists: _**vibrationalList**_ and _**electronicList**_. Hence, elements 3 and 4 can be seen as binary switches.  
+For the vibrational and electronic modes, the expressions of _Cv\_v_ and _Cv\_el_ are a function of the entries given in the following lists: _**vibrationalList()**_ and _**electronicList()**_. Hence, elements 3 and 4 can be seen as binary switches.  
 
-The 5th element of the list is the ratio of the species chemical enthalpy taken at 298 K (in J/mol) to the universal gas constant, while the 6th element is not used.
+The 5th element of the list is the ratio of the species chemical enthalpy taken at 298 K (in J/mol) to the universal gas constant, while the 6th element is not used.  
+
+Elements in the _**vibrationalList()**_ and _**electronicList()**_ lists are grouped by pairs with the first column being the degeneracy and the second column being the characteristic vibrational/electronic temperature (in K).  
 
 ### 1.1 Disabling/enabling the vibrational mode of a molecule 
 
@@ -85,7 +87,7 @@ In the following example, the vibrational energy mode of the N2 molecule is enab
 
 ### 1.2 Disabling/enabling the electronic mode of a particle  
 
-In the _thermoDEM/#nameSpecies/thermodynamics_ dictionary, edit the 4th element of the _**decoupledCvCoeffs**_ list to either be 0 (disabled) or 1 (enabled).  
+In the _thermoDEM/#nameSpecies/thermodynamics_ dictionary, edit the 4th element of the _**decoupledCvCoeffs()**_ list to either be 0 (disabled) or 1 (enabled).  
 
 In the following example, the electronic energy mode of the N atom is enabled  
 
