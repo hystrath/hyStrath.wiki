@@ -104,7 +104,7 @@ mixtureOutputs
 
 ### 3.2 Implementing a chemical reaction  
 #### 3.2.1 Forward reaction  
-+ Within the _hTCReactions#name_ dictionary, the _reactions_ subdictionary is enumerating the different chemical reactions to consider. The modified Arrhenius law coefficients coefficients are given in the table below
++ Within the _hTCReactions#name_ dictionary, the _reactions_ subdictionary is enumerating the different chemical reactions to consider. The modified Arrhenius law coefficients are given in the table below
 
 | Coefficient    | Meaning | Units |
 |:-------------:|:-------------|:------:|
@@ -140,7 +140,7 @@ reactions
 | _ni_      |  mixture number density list | m^-3 |
 | _A0_ - _A4_      | Park's coefficients for _k\_rev_  |   -    |
  
-+ In the _hTCReactions#name/reactions_ dictionary, the reaction _type_  is either __*reversibleArrheniusReaction*__ or __*nonEquilibriumReversibleArrheniusReaction*__. Their implementation is exemplified hereafter    
++ In the _hTCReactions#name/reactions_ dictionary, the reaction _type_  can either be __*reversibleArrheniusReaction*__ or __*nonEquilibriumReversibleArrheniusReaction*__. Their implementation is exemplified hereafter    
 
 ```c++
 reactions
@@ -184,7 +184,7 @@ reactions
 ```
 
 #### 3.2.3 Third-body interaction  
-In the _hTCReactions#name/reactions_ dictionary, the _type_ of the reaction is changed to either _irreversiblethirdBodyArrheniusReaction_, _reversiblethirdBodyArrheniusReaction_, or _nonEquilibriumReversiblethirdBodyArrheniusReaction_. An example is given below and more of them can be found in the _chemDicts/_ folder.  
+In the _hTCReactions#name/reactions_ dictionary, the _type_ of the reaction is modified to either _irreversiblethirdBodyArrheniusReaction_, _reversiblethirdBodyArrheniusReaction_, or _nonEquilibriumReversiblethirdBodyArrheniusReaction_. An example is given below and many more can be found in the _chemDicts/_ folder.  
 
 ```c++
 reactions
@@ -223,7 +223,7 @@ reactions
 ```
 
 ### 3.3  Increase robustness
-Backward reaction rates may sometimes cause problems in the low-temperature regions and yield the simulation to crash. A minimum temperature value, _Tmin_, can be introduced into the calculations to increase robustness [Scalabrin, 2007]. A switch called _**modifiedTemperature**_ located in the _chemistryProperties_ dictionary is there for this purpose.
+Backward reaction rates may sometimes cause problems in the low-temperature regions and yield the simulation to crash. A minimum temperature value, _Tmin_, can be introduced into the rate calculations to increase robustness [Scalabrin, 2007]. A switch called _**modifiedTemperature**_ located in the _chemistryProperties_ dictionary is there for this purpose.
 
 ```c++
 modifiedTemperature on;
