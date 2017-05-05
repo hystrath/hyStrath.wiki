@@ -63,19 +63,25 @@ _writeThermalConducMixture_ __*on*__;
 
 ### 3.1 Disable multi-species diffusion
 In the _transportProperties/transportModels_ dictionary, edit the following entries to  
-_multiSpeciesTransport_ __*noSpeciesDiffusion*__;  
-_binaryDiffusivityModel_ __*noBinaryDiffusivityModel*__;
+```c++
+        multiSpeciesTransport         <b>noSpeciesDiffusion</b>;  
+        binaryDiffusivityModel         <b>noBinaryDiffusivityModel</b>;
+```
 
 ### 3.2 Lewis number model
 In the _transportProperties/transportModels_ dictionary, edit the following entries to  
-_multiSpeciesTransport_ __*LewisNumber*__;  
-_binaryDiffusivityModel_ __*noBinaryDiffusivityModel*__;
+```c++
+    multiSpeciesTransport         <b>LewisNumber</b>;  
+    binaryDiffusivityModel         <b>noBinaryDiffusivityModel</b>;
+```
 
 The Lewis number value can be found in the _diffusiveFluxesParameters_ subdictionary.  
 
 ### 3.3 Fick's law 
 In the _transportProperties/transportModels_ dictionary, edit the following entries to  
-_multiSpeciesTransport_ __*Fick*__;  
+```c++
+    multiSpeciesTransport         <b>Fick</b>; 
+``` 
 
 Available models for the calculation of binary diffusion coefficients are  
 
