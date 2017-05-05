@@ -92,10 +92,12 @@ Available models for the calculation of binary diffusion coefficients are
 Ex:  
 ```c++
 binaryDiffusivityModel       GuptaD;  
+  
 diffusiveFluxesParameters   
 {  
      yearGuptaModel          "1989";   
 }  
+  
 collisionData  
 {  
      neutralNeutralInteractions  
