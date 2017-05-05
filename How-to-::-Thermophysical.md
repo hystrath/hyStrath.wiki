@@ -57,10 +57,41 @@ Then, the keyword _**charge**_ indicates the charge of the particle (-1: electro
 Next comes the diameter of the particle, _**diameter**_, in meters.  
 _**omega**_ is the temperature exponent of viscosity as described in [How-to :: Transport](https://github.com/vincentcasseau/hyStrath/wiki/How-to-%3A%3A-Transport).  
 The number of vibrational energy modes of the particle is defined using the keyword _**noVibTemp**_ and finally the number of electronic energy levels is specified by the entry _**noElecLevels**_.
+  
+  
+  
+In the _thermodynamics_ subdictionary, the first entry is a list of coefficients called _**decoupledCvCoeffs()**_. The heat capacity at constant volume, _Cv_ is decomposed into the contributions of the different energy modes that are translational (element 1), rotational (element 2), vibrational (element 3), electronic (element 4), and electron (element 5). For a planar molecule,   
+> Cv_t (T) = 1.5*R_m  
 
-<div class="paragraph"><p><br><br></p></div>
+and  
 
-In the _thermodynamics_ subdictionary, the first entry is a list of coefficients called _**decoupledCvCoeffs()**_.
+> Cv_r (T) = 1.0*R_m 
+ 
+where _R\_m_ is the specific gas constant. Thus, the first two elements in the _**decoupledCvCoeffs()**_ list are the coefficients by which _R\_m_ should be multiplied.
+
+For the vibrational and electronic modes, the expressions of _Cv\_v_ and _Cv\_el_ are a function of the entries given in the following lists: _**vibrationalList**_ and _**electronicList**_. Hence, elements 3 and 4 can be seen as binary switches.
+
+### 1.1 Disabling/enabling the vibrational mode of a molecule 
+
+In the _thermoDEM/#nameSpecies/thermodynamics_ dictionary, edit the 3rd element of the _**decoupledCvCoeffs**_ list to either be 0 (disabled) or 1 (enabled).  
+
+In the following example, the vibrational energy mode of the N2 molecule is enabled  
+
+```c++
+        decoupledCvCoeffs    ( 1.5 1 1 0 0 0 0 );
+```
+
+### 1.2 Disabling/enabling the electronic mode of a particle  
+
+In the _thermoDEM/#nameSpecies/thermodynamics_ dictionary, edit the 4th element of the _**decoupledCvCoeffs**_ list to either be 0 (disabled) or 1 (enabled).  
+
+In the following example, the vibrational energy mode of the N atom is enabled  
+
+```c++
+        decoupledCvCoeffs    ( 1.5 0 0 1 0 56852 0 );
+```
+
+
 
 
 <div class="paragraph"><p><br>
