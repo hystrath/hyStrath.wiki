@@ -125,7 +125,9 @@ collisionData
 
 ### 3.4 SCEBD model 
 In the _transportProperties/transportModels_ dictionary, edit the following entry to  
-_multiSpeciesTransport_ __*SCEBD*__; 
+```c++
+    multiSpeciesTransport         SCEBD; 
+``` 
 
 Please refer to paragraph 3.3 for the list of available binary diffusion coefficient models.
 
