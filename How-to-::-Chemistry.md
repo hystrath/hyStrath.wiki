@@ -104,10 +104,68 @@ mixtureOutputs
 
 ## 3.2 Implementing a chemical reaction  
 ### 3.2.1 Forward reaction  
-Within the _hTCReactions#name_ dictionary, the _reactions_ subdictionary is enumerating the different chemical reactions to consider
+Within the _hTCReactions#name_ dictionary, the _reactions_ subdictionary is enumerating the different chemical reactions to consider. *Please pay attention to the units 
+
+```c++
+reactions
+{
+    // Reaction no 1
+    oxygenAtomicNitrogenReaction
+    {
+        type     irreversibleArrheniusReaction;
+        reaction "O2 + N = 2O + N";
+        A        1.0e19;
+        beta     -1.5;
+        Ta       59500; 
+    }
+}
+```
+
 
 ### 3.2.2 Forward and backward reaction    
 In the _hTCReactions#name_ dictionary,
+
+```c++
+reactions
+{
+    // Reaction no 1
+    oxygenAtomicNitrogenReaction
+    {
+        type     reversibleArrheniusReaction;
+        reaction "O2 + N = 2O + N";
+        A        1.0e19;
+        beta     -1.5;
+        Ta       59500;
+        
+        ni       (1e20 1e21 1e22 1e23 1e24 1e25);
+        A0       (1.8103 0.91354 0.64183 0.55388 0.52455 0.50989);
+        A1       (1.9607 2.316 2.4253 2.46 2.4715 2.4773);
+        A2       (3.5716 2.2885 1.9026 1.7763 1.7342 1.7132);
+        A3       (-7.3623 -6.7969 -6.6277 -6.572 -6.5534 -6.5441);
+        A4       (0.083861 0.046338 0.035151 0.031445 0.030209 0.029591);  
+    }
+
+    // Reaction no 2
+    hydrogenAtomOxygenReaction
+    {
+        type     nonEquilibriumReversibleArrheniusReaction;
+        reaction "H + O2 = OH + O";
+        forward
+        {
+            A        2.2e11;
+            beta     0;
+            Ta       8454;
+        }
+        reverse
+        {
+            A        1.42e4;
+            beta     0;
+            Ta       1664;
+        }
+    }
+
+
+}
 
 ### 3.2.3 Third-body interaction 
 
