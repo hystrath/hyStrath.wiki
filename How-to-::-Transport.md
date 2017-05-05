@@ -31,9 +31,10 @@ The names of all valid entries for the _transport_ entry in the _thermophysicalP
 
 ### 1.4 Print species shear viscosity and thermal conductivity
 In the _transportProperties/transportModels_ dictionary, edit any of the following booleans to _**on**_  
-    _writeViscositySpecies_ _**on**_;  
-    _writeThermalConducSpecies_ _**on**_;  
-
+```c++
+    writeViscositySpecies          on;  
+    writeThermalConducSpecies      on; 
+```
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -51,8 +52,10 @@ The available mixing rules are
 | _ArmalySutton_ | _correctedArmalySutton_    |
 
 and can be chosen editing the entry _mixingRule_ in the _transportProperties/transportModels_ dictionary. The mixture shear viscosity and thermal conductivity can be printed by reproducing the procedure described in paragraph 1.4:  
-_writeViscosityMixture_ __*on*__;  
-_writeThermalConducMixture_ __*on*__;  
+```c++
+    writeViscosityMixture          on;  
+    writeThermalConducMixture      on; 
+```
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -64,15 +67,15 @@ _writeThermalConducMixture_ __*on*__;
 ### 3.1 Disable multi-species diffusion
 In the _transportProperties/transportModels_ dictionary, edit the following entries to  
 ```c++
-        multiSpeciesTransport         <b>noSpeciesDiffusion</b>;  
-        binaryDiffusivityModel         <b>noBinaryDiffusivityModel</b>;
+    multiSpeciesTransport         noSpeciesDiffusion;  
+    binaryDiffusivityModel        noBinaryDiffusivityModel;
 ```
 
 ### 3.2 Lewis number model
 In the _transportProperties/transportModels_ dictionary, edit the following entries to  
 ```c++
-    multiSpeciesTransport         <b>LewisNumber</b>;  
-    binaryDiffusivityModel         <b>noBinaryDiffusivityModel</b>;
+    multiSpeciesTransport         LewisNumber;  
+    binaryDiffusivityModel        noBinaryDiffusivityModel;
 ```
 
 The Lewis number value can be found in the _diffusiveFluxesParameters_ subdictionary.  
@@ -80,7 +83,7 @@ The Lewis number value can be found in the _diffusiveFluxesParameters_ subdictio
 ### 3.3 Fick's law 
 In the _transportProperties/transportModels_ dictionary, edit the following entries to  
 ```c++
-    multiSpeciesTransport         <b>Fick</b>; 
+    multiSpeciesTransport         Fick; 
 ``` 
 
 Available models for the calculation of binary diffusion coefficients are  
