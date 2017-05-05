@@ -222,6 +222,17 @@ reactions
 }
 ```
 
+### 3.3  
+Backward reaction rates may sometimes cause problems in the low-temperature regions and yield the simulation to crash. A minimum temperature value, _Tmin_, can be introduced into the calculations to increase robustness [Scalabrin, 2007]. A switch called _**modifiedTemperature**_ located in the _chemistryProperties_ dictionary is there for this purpose.
+
+```c++
+modifiedTemperature on;
+modifiedTemperatureCoeffs
+{
+    Tmin      800.0;
+    epsilon   80.0;
+}
+```
 
 <div class="paragraph"><p><br>
 <br></p></div>
