@@ -36,14 +36,14 @@ Available _hTCReactions#name_ dictionaries are
         N2
         O2
         NO
-        //N2+
-        //O2+
-        //NO+
+      //N2+
+      //O2+
+      //NO+
         N
         O
-        //N+
-        //O+
-        //e-
+      //N+
+      //O+
+      //e-
     );
 ```
 As illustrated in the example, a specific order should be respected  
@@ -102,11 +102,14 @@ mixtureOutputs
 
 > In this dictionary, the _initialChemicalTimeStep_ entry is not used by the solvers yet.  
 
-### 3.2 Implementing a forward reaction
+## 3.2 Implementing a chemical reaction  
+### 3.2.1 Forward reaction  
+Within the _hTCReactions#name_ dictionary, the _reactions_ subdictionary is enumerating the different chemical reactions to consider
 
+### 3.2.2 Forward and backward reaction    
+In the _hTCReactions#name_ dictionary,
 
-### 3.3 Implementing a forward and backward reaction 
-
+### 3.2.3 Third-body interaction 
 
 
 <div class="paragraph"><p><br>
