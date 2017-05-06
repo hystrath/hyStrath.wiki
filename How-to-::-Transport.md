@@ -51,7 +51,7 @@ The available mixing rules are
 | _Wilke_      | - |
 | _ArmalySutton_ | _correctedArmalySutton_    |
 
-and can be chosen editing the entry _mixingRule_ in the _transportProperties/transportModels_ dictionary. The mixture shear viscosity and thermal conductivity can be printed by reproducing the procedure described in paragraph 1.4:  
+and can be chosen editing the entry _mixingRule_ in the _transportProperties/transportModels_ dictionary. The mixture shear viscosity and thermal conductivity can be printed by reproducing the procedure described in [§1.4](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#14-print-species-shear-viscosity-and-thermal-conductivity):  
 ```c++
     writeViscosityMixture          on;  
     writeThermalConducMixture      on; 
@@ -129,7 +129,7 @@ In the _transportProperties/transportModels_ dictionary, edit the following entr
     multiSpeciesTransport         SCEBD; 
 ``` 
 
-Please refer to paragraph 3.3 for the list of available binary diffusion coefficient models.
+Please refer to [§3.3](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#33-ficks-law) for the list of available binary diffusion coefficient models.
 
 ### 3.5 Additional features (to Fick and SCEBD models)
 - Results using the non-corrected forms of Fick's law and the SCEBD model can be obtained by switching on the _useNonCorrectedForm_ boolean located in the _diffusiveFluxesParameters_ subdictionary (for comparison with the corrected form only). It is turned to *off* by default, which means that the sum of the diffusive fluxes is zero.
