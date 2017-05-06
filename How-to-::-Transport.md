@@ -17,7 +17,7 @@ Referencing for the different models cited will be added in due time.
 + The thermal conductivity is then calculated using Eucken's formula
 
 ### 1.3 To go further
-The names of all valid entries for the _transport_ entry in the _thermophysicalProperties/thermoType_ dictionary are  
+The names of all valid entries for the _transport_ keyword in the _thermophysicalProperties/thermoType_ dictionary are  
 
 | Transport model name    | Parameters          |
 |:-------------:|-------------|
