@@ -73,6 +73,30 @@ thermalRelaxationModels
     downgradeToSingleTemperature no;
 ```
 
+On top of the energy exchange processes described in [§2.1](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#21-two-temperature-solver-single-vibro-electronic-energy-pool), the _thermalRelaxationModels_ subdictionary is now augmented with vibrational-vibrational (V-V) and electron-vibrational (e-V) energy transfers.
+
+```c++
+thermalRelaxationModels
+{
+    VV
+    {
+        relaxationType        noVVEnergyTransfer;
+        model                 Knab;
+        overwriteDefault      on;
+        speciesDependent      on;
+        collidingPair         on;
+    }
+      
+    eV
+    {
+        relaxationType        noeVEnergyTransfer;
+        model                 BourdonVervisch;
+        overwriteDefault      off;
+        speciesDependent      off;
+    }
+}
+```
+
 
 
 <div class="paragraph"><p><br>
