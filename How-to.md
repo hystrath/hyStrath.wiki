@@ -7,6 +7,9 @@ These how-tos are based on the working folder located [here](https://github.com/
 ---  
 ## [A. How-to :: Thermophysical](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Thermophysical)
 ### [1) Species thermophysical properties](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Thermophysical#1-species-thermophysical-properties)
++ **[1.1 Disabling/enabling the vibrational mode of a molecule](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#11-disablingenabling-the-vibrational-mode-of-a-molecule)**  
++ **[1.2 Disabling/enabling the electronic mode of a particle](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#12-disablingenabling-the-electronic-mode-of-a-particle)**  
+
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -60,7 +63,23 @@ These how-tos are based on the working folder located [here](https://github.com/
 <div class="paragraph"><p><br>
 <br></p></div>
 
----  
+--- 
 
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
+## [E. How-to :: Turbulence](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Turbulence)
+### [1) Laminar flow simulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Turbulence#1-laminar-flow-simulation) 
+ 
+### [2) Turbulent flow simulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Turbulence#2-turbulent-flow-simulation) 
+
+
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+--- 
 ##### Contributor: Vincent Casseau
 
