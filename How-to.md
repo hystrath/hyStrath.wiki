@@ -64,7 +64,7 @@ These how-tos are based on the working folder located [here](https://github.com/
 <br></p></div>
 
 --- 
-
+## [D. How-to :: Nonequilibrium](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium)
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -74,6 +74,20 @@ These how-tos are based on the working folder located [here](https://github.com/
 ### [1) Laminar flow simulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Turbulence#1-laminar-flow-simulation) 
  
 ### [2) Turbulent flow simulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Turbulence#2-turbulent-flow-simulation) 
+
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
+## [F. How-to :: Initial conditions](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions)
+
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
+## [G. How-to :: Advanced](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Advanced)
 
 
 
