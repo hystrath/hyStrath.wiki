@@ -1,7 +1,5 @@
 These how-tos are based on the working folder located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/referenceCase).  
 
-*IN CONSTRUCTION*
-
 # Table of contents
 
 ---  
