@@ -87,6 +87,14 @@ These how-tos are based on the working folder located [here](https://github.com/
 
 ### [2) On-the-fly editing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Advanced#2-on-the-fly-editing)  
 
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
+## [H. How-to :: Post-processing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Post-processing)
+
+
 <div class="paragraph"><p><br>
 <br></p></div>
 
