@@ -54,7 +54,7 @@ thermalRelaxationModels
     
     he
     {
-        relaxationType        noHEEnergyTransfer;
+        relaxationType        AppletonBray;
     }
 }
 ```
@@ -80,7 +80,7 @@ thermalRelaxationModels
 {
     VV
     {
-        relaxationType        noVVEnergyTransfer;
+        relaxationType        KnabVV;
         model                 Knab;
         overwriteDefault      on;
         speciesDependent      on;
@@ -89,7 +89,7 @@ thermalRelaxationModels
       
     eV
     {
-        relaxationType        noeVEnergyTransfer;
+        relaxationType        noeVEnergyTransfer; // not available yet
         model                 BourdonVervisch;
         overwriteDefault      off;
         speciesDependent      off;
