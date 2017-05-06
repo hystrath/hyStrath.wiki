@@ -63,6 +63,8 @@ thermalRelaxationModels
 
 + The h-e energy transfer process from Appleton & Bray (1963) does not require any inputs. It can be disabled using a _relaxationType_ defined as _noHEEnergyTransfer_.
 
+*IN CONSTRUCTION*
+
 
 ### 2.2 Two-temperature solver, multiple vibro-electronic energy pool
 + In the current version of the code, this configuration has several limitations that are as follows    
@@ -102,6 +104,9 @@ thermalRelaxationModels
 
 + The V-V energy transfer process from Knab _et al._ (1992) is the only V-V model implemented. [Similarly to the V-T model](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#21-two-temperature-solver-single-vibro-electronic-energy-pool), it can be made collision-pair specific by switching on the _collidingPair_ boolean.  
 V-V energy exchange can be disabled using a _relaxationType_ defined as _noVVEnergyTransfer_. 
+
+
+*IN CONSTRUCTION*
 
 <div class="paragraph"><p><br>
 <br></p></div>
