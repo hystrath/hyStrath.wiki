@@ -59,6 +59,13 @@ These how-tos are based on the working folder located [here](https://github.com/
 
 --- 
 ## [D. How-to :: Nonequilibrium](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium)
+### [1) Thermal equilibrium](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#1-thermal-equilibrium)
+
+### [2) Thermal non-equilibrium](
+https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#2-thermal-non-equilibrium)
++ **[2.1 Two-temperature solver, single vibro-electronic energy pool](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#21-two-temperature-solver-single-vibro-electronic-energy-pool)**  
++ **[2.2 Two-temperature solver, multiple vibro-electronic energy pools](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#22-two-temperature-solver-multiple-vibro-electronic-energy-pools)** 
+
 
 <div class="paragraph"><p><br>
 <br></p></div>
