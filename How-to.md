@@ -21,8 +21,7 @@ These how-tos are based on the working folder located [here](https://github.com/
 
 ### [2) Mixing rules](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#2-mixing-rules)  
 
-### [3) Mass diffusion](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#
-3-mass-diffusion)  
+### [3) Mass diffusion](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#3-mass-diffusion)  
 + **[3.1 Disable multi-species diffusion](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#31-disable-multi-species-diffusion)**  
 + **[3.2 Lewis number model](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#32-lewis-number-model)**  
 + **[3.3 Fick's law and binary diffusion models](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#33-ficks-law)**  
