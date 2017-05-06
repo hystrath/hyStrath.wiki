@@ -8,7 +8,7 @@ Referencing for the different models cited will be added in due time.
   
 + In the _system/_ directory, open the _fvSchemes_ dictionary and edit the default _ddtSchemes_ entry to __*localEuler rDeltaT*__
 
-> Local time stepping is inappropriate for axisymmetric and chemically-reacting simulations.  
+> Local time stepping is inappropriate, _inter alia_, for axisymmetric and chemically-reacting simulations.  
 
 <div class="paragraph"><p><br>
 <br></p></div>
