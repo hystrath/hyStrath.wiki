@@ -45,13 +45,9 @@ These how-tos are based on the working folder located [here](https://github.com/
 ### [3) Chemically-reacting flow](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#3-chemically-reacting-flow)
 + **[3.1 Enable chemistry](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#31-enable-chemistry)**  
 + **[3.2 Implement a chemical reaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#32-implementing-a-chemical-reaction)**  
-
-   [3.2.1 Forward reaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#321-forward-reaction) 
- 
-   [3.2.2 Reverse reaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#322-reverse-reaction)  
-
-   [3.2.3 Third-body interaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#323-third-body-interaction)  
-
+      - [3.2.1 Forward reaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#321-forward-reaction)  
+      - [3.2.2 Reverse reaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#322-reverse-reaction)  
+      - [3.2.3 Third-body interaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#323-third-body-interaction)  
 + **[3.3 Increase robustness](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#33--increase-robustness)**  
 
 ### [4) To go further: chemistry-vibration coupling](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#4-to-go-further-chemistry-vibration-coupling)
@@ -87,7 +83,9 @@ These how-tos are based on the working folder located [here](https://github.com/
 ---  
 ## [G. How-to :: Advanced](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Advanced)
 
+### [1) Local time stepping](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Advanced#1-local-time-stepping)  
 
+### [2) On-the-fly editing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Advanced#2-onthefly-editing)  
 
 <div class="paragraph"><p><br>
 <br></p></div>
