@@ -60,7 +60,7 @@ The number of vibrational energy modes of the particle is defined using the keyw
   
   
   
-In the _thermodynamics_ subdictionary, the first entry is a list of coefficients called _**decoupledCvCoeffs()**_. The heat capacity at constant volume, _Cv_ is decomposed into the contributions of the different energy modes that are translational (element 1), rotational (element 2), vibrational (element 3), electronic (element 4), and electron (element 5). For a planar molecule,   
+In the _thermodynamics_ subdictionary, the first entry is a list of coefficients called _**decoupledCvCoeffs()**_. The heat capacity at constant volume, _Cv_, is decomposed into the contributions of the different energy modes that are translational (element 1), rotational (element 2), vibrational (element 3), electronic (element 4), and electron (element 5). For a planar molecule,   
 > Cv_t (T) = 1.5*R_m  
 
 and  
@@ -69,7 +69,7 @@ and
  
 where _R\_m_ is the specific gas constant. Thus, the first two elements in the _**decoupledCvCoeffs()**_ list are the coefficients by which _R\_m_ should be multiplied.
 
-For the vibrational and electronic modes, the expressions of _Cv\_v_ and _Cv\_el_ are a function of the entries given in the following lists: _**vibrationalList()**_ and _**electronicList()**_. Hence, elements 3 and 4 can be seen as binary switches.  
+For the vibrational and electronic modes, the expressions of _Cv\_v_ and _Cv\_el_ are a function of the entries given in the following lists: _**vibrationalList()**_ and _**electronicList()**_. Hence, elements 3 and 4 can be seen as binary switches (see [§1.1](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Thermophysical#11-disablingenabling-the-vibrational-mode-of-a-molecule) and [§1.2](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Thermophysical#12-disablingenabling-the-electronic-mode-of-a-particle)).  
 
 The 5th element of the list is the ratio of the species chemical enthalpy taken at 298 K (in J/mol) to the universal gas constant, while the 6th element is not used.  
 
