@@ -132,7 +132,7 @@ In the _transportProperties/transportModels_ dictionary, edit the following entr
 Please refer to paragraph 3.3 for the list of available binary diffusion coefficient models.
 
 ### 3.5 Additional features (to Fick and SCEBD models)
-- Results using the non-corrected forms of Fick's law and the SCEBD model can be obtained by switching the _useNonCorrectedForm_ boolean located in the _diffusiveFluxesParameters_ subdictionary (for comparison with the corrected form only). It is turned to *off* by default, which means that the sum of the diffusive fluxes is zero.
+- Results using the non-corrected forms of Fick's law and the SCEBD model can be obtained by switching on the _useNonCorrectedForm_ boolean located in the _diffusiveFluxesParameters_ subdictionary (for comparison with the corrected form only). It is turned to *off* by default, which means that the sum of the diffusive fluxes is zero.
 
 > The _useNonCorrectedForm_ entry can be deleted from the _diffusiveFluxesParameters_ subdictionary if you wish (safer).
 
