@@ -66,7 +66,7 @@ thermalRelaxationModels
 *IN CONSTRUCTION*
 
 
-### 2.2 Two-temperature solver, multiple vibro-electronic energy pool
+### 2.2 Two-temperature solver, multiple vibro-electronic energy pools
 + In the current version of the code, this configuration has several limitations that are as follows    
    - the gas mixture must be composed of neutral particles only  
    - the electronic mode of all particles must be turned off (see [A. §1.2](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#12-disablingenabling-the-electronic-mode-of-a-particle))
