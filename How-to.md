@@ -19,6 +19,16 @@ These how-tos are based on the working folder located [here](https://github.com/
 + **[1.3 Other transport models](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#13-to-go-further)**  
 + **[1.4 Print species shear viscosity and thermal conductivity](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#14-print-species-shear-viscosity-and-thermal-conductivity)**  
 
+### [2) Mixing rules](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#2-mixing-rules)  
+
+### [3) Mass diffusion](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#
+3-mass-diffusion)  
++ **[3.1 Disable multi-species diffusion](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#31-disable-multi-species-diffusion)**  
++ **[3.2 Lewis number model](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#32-lewis-number-model)**  
++ **[3.3 Fick's law and binary diffusion models](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#33-ficks-law)**  
++ **[3.4 SCEBD model](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#34-scebd-model)**  
++ **[3.5 Additional features (to Fick and SCEBD models)](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#35-additional-features-to-fick-and-scebd-models)**  
+
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -44,7 +54,7 @@ These how-tos are based on the working folder located [here](https://github.com/
 
 + **[3.3 Increase robustness](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#33--increase-robustness)**  
 
-### [4) To go further](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#4-to-go-further-chemistry-vibration-coupling)
+### [4) To go further: chemistry-vibration coupling](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#4-to-go-further-chemistry-vibration-coupling)
 
 
 
