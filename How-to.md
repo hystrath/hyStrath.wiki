@@ -24,7 +24,7 @@ These how-tos are based on the working folder located [here](https://github.com/
 ### [3) Mass diffusion](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#3-mass-diffusion)  
 + **[3.1 Disable multi-species diffusion](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#31-disable-multi-species-diffusion)**  
 + **[3.2 Lewis number model](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#32-lewis-number-model)**  
-+ **[3.3 Fick's law and binary diffusion models](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#33-ficks-law)**  
++ **[3.3 Fick's law and binary diffusion models](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#33-ficks-law-and-binary-diffusion-models)**  
 + **[3.4 SCEBD model](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#34-scebd-model)**  
 + **[3.5 Additional features (to Fick and SCEBD models)](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#35-additional-features-to-fick-and-scebd-models)**  
 
