@@ -5,14 +5,19 @@ These how-tos are based on the working folder located [here](https://github.com/
 # Table of contents
 
 ---  
-
 ## [A. How-to :: Thermophysical](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Thermophysical)
 ### [1) Species thermophysical properties](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Thermophysical#1-species-thermophysical-properties)
 
 <div class="paragraph"><p><br>
 <br></p></div>
 
---- 
+---  
+## [B. How-to :: Transport](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport)
+### [1) Species thermophysical properties](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#1-individual-shear-viscosity-and-thermal-conductivity)
++ **[1.1 Inviscid simulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#11-inviscid-simulation)**  
++ **[1.1 Inviscid simulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#11-inviscid-simulation)**  
++ **[1.1 Inviscid simulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#11-inviscid-simulation)**  
+
 
 <div class="paragraph"><p><br>
 <br></p></div>
