@@ -8,23 +8,41 @@ Referencing for the different models cited will be added in due time.
 
 + The default solver behaviour is to use the two-temperature formulation with multiple vibro-electronic energy pools. In the _thermophysicalProperties_ dictionary, two switches can alter this behaviour to either produce a two-temperature solver with a single vibro-electronic energy pool (_**downgradeToSingleTv**_) or a single-temperature solver (_**downgradeToSingleTemperature**_).  
   
-Thus, the single-temperature solver, _hyFoam_, is obtained with the following combination  
+Thus, the single-temperature solver, _hyFoam_, is obtained with  
 ```c++
     downgradeToSingleTv          no;
     downgradeToSingleTemperature yes;
 ```  
 
 > The command line for running _hyFoam_ is identical to _hy2Foam_, _i.e._,  
-```c++
 hy2Foam > log.hyFoam&
-```
+
 
 <div class="paragraph"><p><br>
 <br></p></div>
 
 ---  
 ## 2) Thermal non-equilibrium
-+ Within the _constant/_ directory, the _chemDicts/_ folder regroups default chemistry dictionaries. It is preferable not to modify the original files. Thus, a copy of the most appropriate _hTCReactions#name_ dictionary can be made into the _constant/_ folder.
+
+### 2.1 Two-temperature solver, single vibro-electronic energy pool  
+The _thermophysicalProperties_ dictionary set-up for this version of _hy2Foam_ is obtained with
+```c++
+    downgradeToSingleTv          yes;
+    downgradeToSingleTemperature no;
+```
+
+
+### 2.2 Two-temperature solver, multiple vibro-electronic energy pool
++ In the current version of the code, this configuration has several limitations that are as follows    
+   - the gas mixture must be composed of neutral particles only  
+   - the electronic mode of all particles must be turned off (see [A. §1.2](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#12-disablingenabling-the-electronic-mode-of-a-particle))
+   - the molecules must be planar  
+
++ If the above conditions are fulfilled, then the _thermophysicalProperties_ dictionary set-up is  
+```c++
+    downgradeToSingleTv          no;
+    downgradeToSingleTemperature no;
+```
 
 
 
