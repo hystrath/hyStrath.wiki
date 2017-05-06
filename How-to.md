@@ -15,8 +15,9 @@ These how-tos are based on the working folder located [here](https://github.com/
 ## [B. How-to :: Transport](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport)
 ### [1) Species thermophysical properties](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#1-individual-shear-viscosity-and-thermal-conductivity)
 + **[1.1 Inviscid simulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#11-inviscid-simulation)**  
-+ **[1.1 Inviscid simulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#11-inviscid-simulation)**  
-+ **[1.1 Inviscid simulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#11-inviscid-simulation)**  
++ **[1.2 Viscous simulation with constant shear viscosity and thermal conductivity](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#12-viscous-simulation-with-constant-shear-viscosity-and-thermal-conductivity)**  
++ **[1.3 Other transport models](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#13-to-go-further)**  
++ **[1.4 Print species shear viscosity and thermal conductivity](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#14-print-species-shear-viscosity-and-thermal-conductivity)**  
 
 
 <div class="paragraph"><p><br>
