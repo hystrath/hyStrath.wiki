@@ -20,20 +20,23 @@ These how-tos are based on the working folder located [here](https://github.com/
 ---  
 ## [C. How-to :: Chemistry](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry)
 ### [1) Multi-species flow](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#1-multi-species-flow)
-#### [1.1 The _chemDicts/_ folder](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#11-the-chemdicts-folder)
-#### [1.2 Adding/deleting species](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#12-addingdeleting-species)
-#### [1.3 Printing species quantities](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#13-printing-species-quantities)
++ **[1.1 The _chemDicts/_ folder](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#11-the-chemdicts-folder)**  
++ **[1.2 Adding/deleting species](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#12-addingdeleting-species)** 
++ **[1.3 Printing species quantities](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#13-printing-species-quantities)**  
 
 ### [2) Non-reacting flow](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#2-non-reacting-flow)
 
 ### [3) Chemically-reacting flow](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#3-chemically-reacting-flow)
-#### [3.1 Enable chemistry](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#31-enable-chemistry)
-#### [3.2 Implement a chemical reaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#32-implementing-a-chemical-reaction)
-###### [3.2.1 Forward reaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#321-forward-reaction)
-###### [3.2.2 Reverse reaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#322-reverse-reaction)
-###### [3.2.3 Third-body interaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#323-third-body-interaction)
++ **[3.1 Enable chemistry](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#31-enable-chemistry)**  
++ **[3.2 Implement a chemical reaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#32-implementing-a-chemical-reaction)**  
 
-#### [3.3 Increase robustness](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#33--increase-robustness)
+   [3.2.1 Forward reaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#321-forward-reaction) 
+ 
+   [3.2.2 Reverse reaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#322-reverse-reaction)  
+
+   [3.2.3 Third-body interaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#323-third-body-interaction)  
+
++ **[3.3 Increase robustness](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#33--increase-robustness)**  
 
 ### [4) To go further](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#4-to-go-further-chemistry-vibration-coupling)
 
