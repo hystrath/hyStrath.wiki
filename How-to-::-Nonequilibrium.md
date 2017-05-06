@@ -37,7 +37,7 @@ hy2Foam > log.hyFoam&
 ```
 
 The _thermo2TModel_ dictionary is composed of one subdictionary named _**thermalRelaxationModels**_ that is used for the selection of the energy transfer models, and various subdictionaries that contain the coefficients of these models. For these version of _hy2Foam_, the only transfers that can take place are vibrational-translational (V-T) and heavy-particles - electrons (h-e). If the gas mixture is composed of neutral species only, then h-e energy transfer is disregarded automatically.  
-The subdictionary implementation is as follows
+The default subdictionary implementation is as follows
 
 ```c++
 thermalRelaxationModels
@@ -59,6 +59,9 @@ thermalRelaxationModels
 }
 ```
 
++ The Landau-Teller equation is used for V-T energy exchange and the V-T relaxation time obeys to the Millikan-White semi-empirical formula with Park's correction. In the example above, the coefficients for the calculation of the relaxation time is colliding-pair specific and read from one of the subsequent subdictionary (since _overwriteDefault_ is _on_).
+
++ The h-e energy transfer process from Appleton & Bray (1963) does not require any inputs. It can be disabled using a _relaxationType_ defined as _noHEEnergyTransfer_.
 
 
 ### 2.2 Two-temperature solver, multiple vibro-electronic energy pool
@@ -97,7 +100,8 @@ thermalRelaxationModels
 }
 ```
 
-
++ The V-V energy transfer process from Knab _et al._ (1992) is the only V-V model implemented. [Similarly to the V-T model](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#21-two-temperature-solver-single-vibro-electronic-energy-pool), it can be made collision-pair specific by switching on the _collidingPair_ boolean.  
+V-V energy exchange can be disabled using a _relaxationType_ defined as _noVVEnergyTransfer_. 
 
 <div class="paragraph"><p><br>
 <br></p></div>
