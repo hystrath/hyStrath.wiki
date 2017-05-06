@@ -137,8 +137,8 @@ reactions
 
 | Extra coefficient    | Meaning | Units |
 |:-------------:|:-------------|:------:|
-| _ni_      |  mixture number density list | m^-3 |
-| _A0_ - _A4_      | Park's coefficients for _k\_rev_  |   -    |
+| _ni()_      |  mixture number density list | m^-3 |
+| _A0()_ - _A4()_      | Park's coefficients for _k\_rev_  |   -    |
  
 + In the _hTCReactions#name/reactions_ dictionary, the reaction _type_  can either be __*reversibleArrheniusReaction*__ or __*nonEquilibriumReversibleArrheniusReaction*__. Their implementation is exemplified hereafter    
 
@@ -184,7 +184,7 @@ reactions
 ```
 
 #### 3.2.3 Third-body interaction  
-In the _hTCReactions#name/reactions_ dictionary, the _type_ of the reaction is modified to either _irreversiblethirdBodyArrheniusReaction_, _reversiblethirdBodyArrheniusReaction_, or _nonEquilibriumReversiblethirdBodyArrheniusReaction_. An example is given below and many more can be found in the _chemDicts/_ folder.  
+In the _hTCReactions#name/reactions_ dictionary, the _type_ of the reaction is modified to either _**irreversiblethirdBodyArrheniusReaction**_, _**reversiblethirdBodyArrheniusReaction**_, or _**nonEquilibriumReversiblethirdBodyArrheniusReaction**_. An example is given below and many more can be found in the _chemDicts/_ folder.  
 
 ```c++
 reactions
