@@ -78,7 +78,7 @@ thermalRelaxationModels
     downgradeToSingleTemperature no;
 ```
 
-On top of the energy exchange processes described in [§2.1](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#21-two-temperature-solver-single-vibro-electronic-energy-pool), the _thermalRelaxationModels_ subdictionary is now augmented with vibrational-vibrational (V-V) and electron-vibrational (e-V) energy transfers.
+On top of the energy exchange processes described in [§2.1](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#21-two-temperature-solver-single-vibro-electronic-energy-pool), the _thermalRelaxationModels_ subdictionary is augmented with vibrational-vibrational (V-V) and electron-vibrational (e-V) energy transfers.
 
 ```c++
 thermalRelaxationModels
@@ -102,7 +102,7 @@ thermalRelaxationModels
 }
 ```
 
-+ The V-V energy transfer process from Knab _et al._ (1992) is the only V-V model implemented. [Similarly to the V-T model](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#21-two-temperature-solver-single-vibro-electronic-energy-pool), it can be made collision-pair specific by switching on the _collidingPair_ boolean.  
++ The V-V energy transfer process from Knab _et al._ (1992) is the unique V-V model implemented. [Similarly to the V-T model](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#21-two-temperature-solver-single-vibro-electronic-energy-pool), it can be made collision-pair specific by switching on the _collidingPair_ boolean.  
 V-V energy exchange can be disabled using a _relaxationType_ defined as _noVVEnergyTransfer_. 
 
 
