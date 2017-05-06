@@ -25,11 +25,40 @@ hy2Foam > log.hyFoam&
 ## 2) Thermal non-equilibrium
 
 ### 2.1 Two-temperature solver, single vibro-electronic energy pool  
-The _thermophysicalProperties_ dictionary set-up for this version of _hy2Foam_ is obtained with
++ The _thermophysicalProperties_ dictionary set-up for this version of _hy2Foam_ is obtained with
 ```c++
     downgradeToSingleTv          yes;
     downgradeToSingleTemperature no;
 ```
+
++ The path to the dictionary dealing with the non-equilibrium aspects is given by  
+```c++
+    twoTemperatureDictFile "$FOAM_CASE/constant/thermo2TModel";
+```
+
+The _thermo2TModel_ dictionary is composed of one subdictionary named _**thermalRelaxationModels**_ that is used for the selection of the energy transfer models, and various subdictionaries that contain the coefficients of these models. For these version of _hy2Foam_, the only transfers that can take place are vibrational-translational (V-T) and heavy-particles - electrons (h-e). If the gas mixture is composed of neutral species only, then h-e energy transfer is disregarded automatically.  
+The subdictionary implementation is as follows
+
+```c++
+thermalRelaxationModels
+{
+    VT
+    {
+        relaxationType        LandauTellerVT;
+        model                 MillikanWhitePark;
+        fullCoeffsForm        on;
+        overwriteDefault      on;
+        speciesDependent      on;
+        collidingPair         on;
+    }
+    
+    he
+    {
+        relaxationType        noHEEnergyTransfer;
+    }
+}
+```
+
 
 
 ### 2.2 Two-temperature solver, multiple vibro-electronic energy pool
