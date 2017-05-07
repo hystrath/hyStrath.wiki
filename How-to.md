@@ -72,7 +72,9 @@ These how-tos are based on the working folder located [here](https://github.com/
       - [3.2.2 Breakdown parameter: gradient-length Knudsen number](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#322-breakdown-parameter-gradient-length-knudsen-number)  
 
 ### [4) Chemistry-vibration coupling](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#4-chemistry-vibration-coupling)  
-+ **[4.1 Park TTv model](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#41-park-ttv-model)**     
++ **[4.1 Park TTv model](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#41-park-ttv-model)**  
+      - [4.1.1 General settings](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#411-general-settings)  
+     - [4.1.2 Reactions dictioanry](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#412-reactions-dictionary)  
 + **[4.2 Coupled vibration-dissociation-vibration (CVDV) model](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#42-coupled-vibration-dissociation-vibration-cvdv-model)**       
 
 
