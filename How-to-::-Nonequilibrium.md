@@ -116,7 +116,7 @@ These quantities are calculated according to the entries specified in the _trans
 
 There are three models (_mfpModel_) available for the computation of the mean free path (mfp) that are: _**maxwellian**_, _**hardSphere**_, and _**variableHardSphere**_.   
 
-You might want to compute the mfp at patches only to speed-up the calculations: indeed, knowledge of the mfp at patches is enough to use the [Smoluchowski temperature jump boundary condition](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-condition).
+You might want to compute the mfp at patches only to speed-up the calculations: indeed, knowledge of the mfp at patches is enough to use the [Smoluchowski temperature jump boundary condition](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions).
 
 ```c++
 rarefiedParameters
@@ -145,14 +145,20 @@ rarefiedParameters
  
     characteristicLength           2.0;
     writeKn_overall                off;
-    
-    writeKnGLL                     on;
-    writeKnGLL_components          off;   
 }
 ```
 
 #### 3.2.2 Breakdown parameter: gradient-length Knudsen number 
 
+```c++
+rarefiedParameters
+{
+    computeFieldAndBoundaries      on;
+ 
+    writeKnGLL                     on;
+    writeKnGLL_components          off;   
+}
+```
 
 
 <div class="paragraph"><p><br>
