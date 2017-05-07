@@ -124,7 +124,7 @@ species
 
 vibTempAssociativity (0 0 0 1 2);
 ```
-A value of _**1**_ in forth position means that the forth species in the _species()_ list, _**N**_, is grouped into the same vibro-electronic energy pool as the _**1**_st molecule appearing in the list. 
+A value of _**1**_ in forth position means that the forth species in the _species()_ list, _**N**_, is grouped into the same vibro-electronic energy pool as the _**1**_ st molecule appearing in the list, here _**N2**_. 
 
 <div class="paragraph"><p><br>
 <br></p></div>
