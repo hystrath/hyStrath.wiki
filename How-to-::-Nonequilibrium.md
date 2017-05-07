@@ -205,11 +205,30 @@ For dissociation reactions, Park's temperature is utilised and defined as T_tr^_
 ```c++
 controlT dissociation;
 ```
-Other accepted entries for _**controlT **_ can be found in _hTCReactionsEarth93_.
+Other accepted entries for _**controlT**_ can be found in _hTCReactionsEarth93_.
 
 
 ### 4.2 Coupled vibration-dissociation-vibration (CVDV) model
 
+The CVDV model's default settings are as follows 
+
+```c++
+chemistryVibrationCoupling
+{
+    model CVDV;
+    
+    CVDVCoeffs
+    {
+        reciprocalU     3;
+        simpleHarmonicOscillatorVibCutOff
+        {
+            N2  34;
+            O2  27;
+            NO  28;
+        }
+    }
+}
+```
 
 
 <div class="paragraph"><p><br>
