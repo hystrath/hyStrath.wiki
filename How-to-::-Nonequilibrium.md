@@ -172,7 +172,7 @@ rarefiedParameters
 ### 4.1 Park TTv model
 
 
-### 4.2 The Coupled vibration-dissociation-vibration (CVDV) model
+### 4.2 Coupled vibration-dissociation-vibration (CVDV) model
 
 
 
