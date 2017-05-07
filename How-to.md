@@ -65,11 +65,11 @@ These how-tos are based on the working folder located [here](https://github.com/
 + **[2.1 Two-temperature solver, single vibro-electronic energy pool](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#21-two-temperature-solver-single-vibro-electronic-energy-pool)**  
 + **[2.2 Two-temperature solver, multiple vibro-electronic energy pools](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#22-two-temperature-solver-multiple-vibro-electronic-energy-pools)** 
 
-### [3) Mean free path and breakdown parameter](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#3-mean-free-path-and-breakdown-parameter)
-+ **[3.1 Mean free path](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#31-mean-free-path)** 
-+ **[3.2 Knudsen number](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#32-knudsen-number)** 
-      - [3.2.1 Overall Knudsen number](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#321-overall-knudsen-number)
-      - [3.2.2 Breakdown parameter: gradient-length Knudsen number](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#322-breakdown-parameter-gradient-length-knudsen-number)
+### [3) Mean free path and breakdown parameter](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#3-mean-free-path-and-breakdown-parameter)  
++ **[3.1 Mean free path](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#31-mean-free-path)**    
++ **[3.2 Knudsen number](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#32-knudsen-number)**  
+      - [3.2.1 Overall Knudsen number](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#321-overall-knudsen-number)  
+      - [3.2.2 Breakdown parameter: gradient-length Knudsen number](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#322-breakdown-parameter-gradient-length-knudsen-number)  
 
 
 <div class="paragraph"><p><br>
