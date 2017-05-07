@@ -163,6 +163,18 @@ rarefiedParameters
 }
 ```
 
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
+## 4) Chemistry-vibration coupling
+
+### 4.1 Park TTv model
+
+
+### 4.2 The Coupled vibration-dissociation-vibration (CVDV) model
+
+
 
 <div class="paragraph"><p><br>
 <br></p></div>
