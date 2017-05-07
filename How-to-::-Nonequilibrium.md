@@ -103,6 +103,28 @@ thermalRelaxationModels
 + The V-V energy transfer process from Knab _et al._ (1992) is the unique V-V model implemented. [Similarly to the V-T model](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#21-two-temperature-solver-single-vibro-electronic-energy-pool), it can be made collision-pair specific by switching on the _collidingPair_ boolean.  
 V-V energy exchange can be disabled using a _relaxationType_ defined as _noVVEnergyTransfer_. 
 
++ In this version of _hy2Foam_, species need to be split into different vibro-electronic energy pools.
+This is achieved in the _hTCReactions#name_ dictionary with the _**vibTempAssociativity()**_ list. The list order is similar to the _**species()**_ list and the integer value _0_ is reserved to neutral molecules. For a 5-species air:  
+
+```c++
+species
+    (
+        N2
+        O2
+        NO
+      //N2+
+      //O2+
+      //NO+
+        N
+        O
+      //N+
+      //O+
+      //e-
+    );
+
+vibTempAssociativity (0 0 0 1 2);
+```
+A value of _**1**_ in forth position means that the forth species in the _species()_ list, _**N**_, is grouped into the same vibro-electronic energy pool as the _**1**_st molecule appearing in the list. 
 
 <div class="paragraph"><p><br>
 <br></p></div>
