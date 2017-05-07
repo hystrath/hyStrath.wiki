@@ -169,7 +169,43 @@ rarefiedParameters
 ---  
 ## 4) Chemistry-vibration coupling
 
+There are two chemistry-vibration models implemented but it is strongly recommended to use the Park TTv model.
+
 ### 4.1 Park TTv model
+
+#### 4.1.1 General settings
+
+The subdictionary _**chemistryVibrationCoupling**_ is added to the _chemistryProperties_ dict. Use of the Park TTv model is illustrated below  
+
+```c++
+chemistryVibrationCoupling
+{
+    model ParkTTv;
+    
+    ParkTTvCoeffs
+    {
+        exponentTtr         0.7;
+        sourceTermModel     preferential;
+        
+        preferentialModel
+        {
+            factorType      constant;
+            constantFactor  0.3;   
+        }
+    } 
+}
+```
+
+For dissociation reactions, Park's temperature is utilised and defined as T_tr^_**exponentTtr**_ x T_ve^(1 - _**exponentTtr**_). A value of 0.7 is usually employed for _**exponentTtr**_. In this example, the _**preferential**_ model is used.   
+
+#### 4.1.2 Reactions dictionary
+
++ A controlling temperature, _**controlT**_, is added to the _hTCReactions#name_ dictionary. For example, Park's temperature will be used in the following case for forward reaction rate calculations
+
+```c++
+controlT dissociation;
+```
+Other accepted entries for _**controlT **_ can be found in _hTCReactionsEarth93_.
 
 
 ### 4.2 Coupled vibration-dissociation-vibration (CVDV) model
