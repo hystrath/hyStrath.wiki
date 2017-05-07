@@ -108,5 +108,54 @@ V-V energy exchange can be disabled using a _relaxationType_ defined as _noVVEne
 <br></p></div>
 
 ---  
+## 3) Mean free path and breakdown parameter
+
+These quantities are calculated according to the entries of the _transportProperties/rarefiedParameters_ dictionary.
+
+### 3.1 Mean free path  
+
+There are three models (_mfpModel_) available for the computation of the mean free path (mfp) that are: _**maxwellian**_, _**hardSphere**_, and _**variableHardSphere**_.   
+
+You might want to compute the mfp at patches only to speed-up the calculations: indeed, knowledge of the mfp at patches is enough to use the [Smoluchowski temperature jump boundary condition](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-condition).
+
+```c++
+rarefiedParameters
+{
+    computeFieldAndBoundaries      off;
+    computeMfpBoundaries           on;
+    
+    mfpModel                       variableHardSphere;
+    writeMfpSpecies                off;
+    writeMfpMixture                on;  
+}
+```
+
+The species and mixture mfp can be printed using the _**writeMfpSpecies**_ and _**writeMfpMixture**_ booleans.
+
+To compute the mfp and other quantities in the whole domain, _**computeFieldAndBoundaries**_ must be switched _on_.
+
+
+### 3.2 Breakdown parameter: gradient-length Knudsen number 
+
+
+```c++
+rarefiedParameters
+{
+    computeFieldAndBoundaries      on;
+ 
+    characteristicLength           2.0;
+    writeKn_overall                off;
+    
+    writeKnGLL                     on;
+    writeKnGLL_components          off;   
+}
+```
+
+
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
 
 ##### Contributor: Vincent Casseau
