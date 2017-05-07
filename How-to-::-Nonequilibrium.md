@@ -134,9 +134,9 @@ The species and mixture mfp can be printed using the _**writeMfpSpecies**_ and _
 
 To compute the mfp and other quantities in the whole domain, _**computeFieldAndBoundaries**_ must be switched _on_.
 
+### 3.2 Knudsen number 
 
-### 3.2 Breakdown parameter: gradient-length Knudsen number 
-
+#### 3.2.1 Overall Knudsen number
 
 ```c++
 rarefiedParameters
@@ -150,6 +150,8 @@ rarefiedParameters
     writeKnGLL_components          off;   
 }
 ```
+
+#### 3.2.2 Breakdown parameter: gradient-length Knudsen number 
 
 
 
