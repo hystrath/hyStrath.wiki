@@ -110,7 +110,7 @@ V-V energy exchange can be disabled using a _relaxationType_ defined as _noVVEne
 ---  
 ## 3) Mean free path and breakdown parameter
 
-These quantities are calculated according to the entries of the _transportProperties/rarefiedParameters_ dictionary.
+These quantities are calculated according to the entries specified in the _transportProperties/rarefiedParameters_ dictionary.
 
 ### 3.1 Mean free path  
 
