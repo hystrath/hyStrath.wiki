@@ -16,7 +16,7 @@ Referencing for the different models cited will be added in due time.
 ---  
 ## 2) On-the-fly dictionary editing  
 
-On-the-fly editing was made available primarily for computations on high-performance computers on which days can be lost waiting in a priority queue. The different steps to follow are explained below depending on dictionary that is affected by the changes.
+On-the-fly editing was made available primarily for computations on a high-performance computer on which days can be lost waiting in a priority queue. The different steps to follow are explained below depending on the dictionary that is affected by the changes.
 
 + For the _transportProperties_ dictionary:  
     - Open the _transportProperties_ dictionary  
