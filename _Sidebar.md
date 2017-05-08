@@ -1,4 +1,4 @@
-**Contents**
+**Contents Wiki**
 
 + [Home](https://github.com/vincentcasseau/hyStrath/wiki)  
 
