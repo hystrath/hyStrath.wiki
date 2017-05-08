@@ -1,6 +1,6 @@
 + [Home](https://github.com/vincentcasseau/hyStrath/wiki)  
 
-+ [How-tos](https://github.com/vincentcasseau/hyStrath/wiki/How-to)  
++ [How-tos](https://github.com/vincentcasseau/hyStrath/wiki/How-to)
     - [How-to: Thermophysical](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Thermophysical)
     - [How-to: Transport](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport)
     - [How-to: Chemistry](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry)
