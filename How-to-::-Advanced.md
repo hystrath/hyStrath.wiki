@@ -30,6 +30,13 @@ temperatureBounds
 }
 ```
 
+If the temperature field goes unbounded, a warning will be printed in the log file for this iteration. It tells the number of times the _limit_ function had to be called and the minimum/maximum temperature recorded before bounding.
+
+```c++
+Attempt to use rho2ReactionThermo out of temperature range 3197 times during this iteration.
+		Thigh: 40000 < 45289
+```
+
 
 
 <div class="paragraph"><p><br>
