@@ -25,8 +25,8 @@ Within the _thermophysicalProperties_ dictionary, the _**temperatureBounds**_ su
 ```c++
 temperatureBounds
 {
-    Tlow      200;
-    Thigh   40000;
+    Tlow      200; //default is   100 K
+    Thigh   40000; //default is 40000 K
 }
 ```
 
