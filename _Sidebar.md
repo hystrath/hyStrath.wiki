@@ -1,3 +1,5 @@
+*Contents*
+
 + [Home](https://github.com/vincentcasseau/hyStrath/wiki)  
 
 + [How-tos](https://github.com/vincentcasseau/hyStrath/wiki/How-to)
