@@ -105,6 +105,8 @@ These how-tos are based on the working folder located [here](https://github.com/
 
 ### [2) On-the-fly editing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Advanced#2-on-the-fly-editing)  
 
+### [3) Bounding the temperature field](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Advanced#3-bounding-the-temperature-field)  
+
 
 <div class="paragraph"><p><br>
 <br></p></div>
