@@ -21,11 +21,11 @@ On-the-fly editing was made available primarily for computations on a high-perfo
 + For the _transportProperties_ dictionary:  
     - Open the _transportProperties_ dictionary  
     - Edit one or several entries inside the _rarefiedParameters_ or _transportModels_ subdictionaries  
-    - [NB: if you save the file at that point, nothing will happen] 
+    - [NB: if you save the file at this point, nothing will happen] 
     - Add an entry to the modified subdictionary that is: _**applyChanges        true;**_
     - Save the file  
     - [For safety, once the modification has taken effect, the file can be re-opened and the _**applyChanges**_ entry can be removed. Save again.]  
-    - If the above operation has worked, then your simulation should have entered into a second sub-phase of the run as shown by the log file:
+    - If the above operation has worked, then your simulation should have entered into a second sub-phase of the run as shown in the log file:
 
 Before:  
 ```c++
