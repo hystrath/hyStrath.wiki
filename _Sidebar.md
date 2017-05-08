@@ -1,4 +1,4 @@
-_Contents_
+**Contents**
 
 + [Home](https://github.com/vincentcasseau/hyStrath/wiki)  
 
