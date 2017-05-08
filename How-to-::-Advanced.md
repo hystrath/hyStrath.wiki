@@ -18,6 +18,19 @@ Referencing for the different models cited will be added in due time.
 ## 2) On-the-fly editing
 
 
+## 3) Bounding the temperature field
+
+Within the _thermophysicalProperties_ dictionary, the _**temperatureBounds**_ subdictionary can be copy-pasted to bound the temperature field and increase robustness. After stopping the simulation, please make sure that the minimum and maximum temperature values are strictly within these bounds.
+
+```c++
+temperatureBounds
+{
+    Tlow      200;
+    Thigh   40000;
+}
+```
+
+
 
 <div class="paragraph"><p><br>
 <br></p></div>
