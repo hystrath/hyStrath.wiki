@@ -2,7 +2,7 @@
 
 ## xx May 2017: Release 1.1 (coming soon)  
 
-+ How-tos will be added here and are meant to replace the manuals  
++ How-tos will be added [here](https://github.com/vincentcasseau/hyStrath/wiki/How-to) and are meant to replace the manuals  
 + Fixes and new models (a description will be given)  
 
 **!! Until the release date, there might be some inconsistencies between the manuals and the test cases !!** 
