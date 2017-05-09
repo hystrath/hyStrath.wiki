@@ -23,17 +23,18 @@ Referencing for the different models cited will be added in due time.
 ### 2.2 Vibro-electronic temperature
 
 #### Single vibro-electronic energy pool formulation  
-+ Please refer to [D. ]() if you are not familiar with this code feature  
++ Please refer to [D. ](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#21-two-temperature-solver-single-vibro-electronic-energy-pool) if you are not familiar with this code feature  
 
 #### Multiple vibro-electronic energy pool formulation  
-+ Please refer to [D. ]() if you are not familiar with this code feature
++ Please refer to [D. ](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#22-two-temperature-solver-multi-vibro-electronic-energy-pools) if you are not familiar with this code feature
 
 
-## 2) Temperature fields
 <div class="paragraph"><p><br>
 <br></p></div>
 
 ---  
+
+## 3) Velocity field
 
 
 <div class="paragraph"><p><br>
