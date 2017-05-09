@@ -97,10 +97,10 @@ These how-tos are based on the working folder located [here](https://github.com/
 ### [1) Species mass fractions](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#1-species-mass-fractions)  
 
 ### [2) Temperature fields](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#2-temperature-fields)  
-+ **[2.1 2.1 Trans-rotational temperature](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#21-park-ttv-model)**  
-+ **[2.2 Vibro-electronic temperature](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#22-park-ttv-model)**  
-      - [2.2.1 General settings](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#221-general-settings)  
-      - [2.2.2 Reactions dictionary](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#222-reactions-dictionary)   
++ **[2.1 Trans-rotational temperature](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#21-trans-rotational-temperature)**  
++ **[2.2 Vibro-electronic temperature](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#22-vibro-electronic-temperature)**  
+      - [2.2.1 General settings](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#221-single-vibro-electronic-energy-pool-formulation)  
+      - [2.2.2 Reactions dictionary](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#222-multiple-vibro-electronic-energy-pool-formulation)   
  
 ### [3) Velocity field](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#3-velocity-field)  
 
