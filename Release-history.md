@@ -17,7 +17,7 @@
         * generic case  
         * 2D axisymmetric blunted cone  
         * 2D planar cylinder  
-    + pdf manuals and latest conference presentation (03 Nov. 2016, Final Stardust Conference at ESA ESTEC) in _docs/_ 
+- pdf manuals and latest conference presentation (03 Nov. 2016, Final Stardust Conference at ESA ESTEC) in _docs/_ 
 
 ---  
 
