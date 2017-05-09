@@ -1,1 +1,44 @@
-*IN CONSTRUCTION*
+These how-tos are based on the working folder located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/referenceCase).  
+Referencing for the different models cited will be added in due time. 
+
+# Initial conditions: the _0/_ folder
+
+---  
+## 1) Species mass fractions
+  
++ Within the _0/_ folder should be specified all mass fractions of species appearing the [_**species()**_ list]() of the _**constant/hTCReactions#name_** dictionary  
++ Naming for mass-fraction in OpenFOAM avoids the prefix _Y\__, which means the mass-fraction of _N2_ is called _**N2**_.
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
+
+## 2) Temperature fields
+
+### 2.1 Trans-rotational temperature
++ The trans-rotational temperature field is named , _**T\_t**_  
++ Its implementation in the _0/_ folder is identical to the standard temperature field in OpenFOAM, except for the Smoluchowski temperature jump boundary condition.
+
+### 2.2 Vibro-electronic temperature
+
+#### Single vibro-electronic energy pool formulation  
++ Please refer to [D. ]() if you are not familiar with this code feature  
+
+#### Multiple vibro-electronic energy pool formulation  
++ Please refer to [D. ]() if you are not familiar with this code feature
+
+
+## 2) Temperature fields
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
+
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---
+
+##### Contributor: Vincent Casseau
