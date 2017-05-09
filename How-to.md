@@ -104,6 +104,7 @@ These how-tos are based on the working folder located [here](https://github.com/
  
 ### [3) Velocity field](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#3-velocity-field)  
 
+### [4) The _include/_ sub-folder](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#4-the-include-sub-folder)
 
 <div class="paragraph"><p><br>
 <br></p></div>
