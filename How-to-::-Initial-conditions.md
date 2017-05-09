@@ -23,10 +23,10 @@ Referencing for the different models cited will be added in due time.
 ### 2.2 Vibro-electronic temperature
 
 #### Single vibro-electronic energy pool formulation  
-+ Please refer to [D. ](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#21-two-temperature-solver-single-vibro-electronic-energy-pool) if you are not familiar with this code feature  
++ Please refer to [D. §2.1](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#21-two-temperature-solver-single-vibro-electronic-energy-pool) if you are not familiar with this code feature  
 
 #### Multiple vibro-electronic energy pool formulation  
-+ Please refer to [D. ](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#22-two-temperature-solver-multiple-vibro-electronic-energy-pools) if you are not familiar with this code feature
++ Please refer to [D. §2.2](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#22-two-temperature-solver-multiple-vibro-electronic-energy-pools) if you are not familiar with this code feature
 
 
 <div class="paragraph"><p><br>
