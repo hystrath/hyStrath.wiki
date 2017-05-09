@@ -15,3 +15,5 @@
   - [How-to: Post-processing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Post-processing)  
 
 + [Publications](https://github.com/vincentcasseau/hyStrath/wiki/Publications)  
+
++ [Contributions](https://github.com/vincentcasseau/hyStrath/wiki/Contributions)
