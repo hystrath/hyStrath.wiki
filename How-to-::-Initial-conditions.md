@@ -69,6 +69,34 @@ Referencing for the different models cited will be added in due time.
 
 ## 3) Velocity field
 
++ The Maxwell velocity slip boundary condition writes as follows  
+
+```c++
+    wall
+    {
+        type            nonEqMaxwellSlipU;
+        accommodationCoeff 1;
+        Uwall           $velocityWall;
+        refValue        uniform $velocityWall;
+        valueFraction   uniform 1.0;
+        thermalCreep    true;
+        curvature       true;
+        value           uniform $velocityWall;
+    }
+```
+
++
+
+```c++
+    inlet
+    {
+        type            rampInlet;
+        refValue        uniform (1 0 0);
+        offset          (0 0 0);
+        amplitude       $velocityInlet;
+        tRamp           1e-4;
+    }
+```
 
 
 <div class="paragraph"><p><br>
