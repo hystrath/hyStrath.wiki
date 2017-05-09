@@ -99,6 +99,14 @@ Attempt to use rho2ReactionThermo out of temperature range 3197 times during thi
 		Thigh: 40000 < 45289
 ```
 
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
+## 4) The _hyLight_ switch
+
+The _**hyLight**_ switch located into the _thermophysicalProperties_ dictionary disables 
+to run a minimalistic version of the solver. For instance, quantities like the Knudsen number will not be calculated if this boolean is switched on even though the set-up of the _transportProperties_ dictionary is saying so.
 
 
 <div class="paragraph"><p><br>
