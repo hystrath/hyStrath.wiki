@@ -99,8 +99,8 @@ These how-tos are based on the working folder located [here](https://github.com/
 ### [2) Temperature fields](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#2-temperature-fields)  
 + **[2.1 Trans-rotational temperature](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#21-trans-rotational-temperature)**  
 + **[2.2 Vibro-electronic temperature](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#22-vibro-electronic-temperature)**  
-      - [2.2.1 General settings](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#221-single-vibro-electronic-energy-pool-formulation)  
-      - [2.2.2 Reactions dictionary](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#222-multiple-vibro-electronic-energy-pool-formulation)   
+      - [2.2.1 Single vibro-electronic energy pool formulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#221-single-vibro-electronic-energy-pool-formulation)  
+      - [2.2.2 Multiple vibro-electronic energy pools formulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#222-multiple-vibro-electronic-energy-pools-formulation)   
  
 ### [3) Velocity field](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#3-velocity-field)  
 
