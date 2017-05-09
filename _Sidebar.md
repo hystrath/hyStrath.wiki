@@ -2,6 +2,8 @@
 
 + [Home](https://github.com/vincentcasseau/hyStrath/wiki)  
 
++ [Release history](https://github.com/vincentcasseau/hyStrath/wiki/Release-history)
+
 + [How-tos](https://github.com/vincentcasseau/hyStrath/wiki/How-to)
     - [How-to: Thermophysical](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Thermophysical)
     - [How-to: Transport](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport)
