@@ -13,4 +13,5 @@
   - [How-to: Post-processing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Post-processing)  
 + [User tutorials](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials)  
 + [Publications](https://github.com/vincentcasseau/hyStrath/wiki/Publications)  
-+ [Contributions](https://github.com/vincentcasseau/hyStrath/wiki/Contributions)
++ [Contributions](https://github.com/vincentcasseau/hyStrath/wiki/Contributions)  
++ [License](https://github.com/vincentcasseau/hyStrath/wiki/License)  
