@@ -17,16 +17,49 @@ Referencing for the different models cited will be added in due time.
 ## 2) Temperature fields
 
 ### 2.1 Trans-rotational temperature
-+ The trans-rotational temperature field is named _**T\_t**_  
-+ Its implementation in the _0/_ folder is identical to the standard temperature field in OpenFOAM, except for the Smoluchowski temperature jump boundary condition.
++ The trans-rotational temperature field is named _**Tt**_  
++ Its implementation in the _0/_ folder is identical to the standard temperature field in OpenFOAM, except for the Smoluchowski temperature jump boundary condition.  
++ The Smoluchowski temperature jump boundary condition for the trans-rotational counterpart writes as follows
+```c++
+    wall
+    {
+        type            nonEqSmoluchowskiJumpT;
+        accommodationCoeff 1;
+        Twall           uniform $Twall;
+        value           $Twall;
+    }
+```
 
 ### 2.2 Vibro-electronic temperature
 
 #### 2.2.1 Single vibro-electronic energy pool formulation  
-+ Please refer to [D. §2.1](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#21-two-temperature-solver-single-vibro-electronic-energy-pool) if you are not familiar with this code feature  
++ Please refer to [D. §2.1](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#21-two-temperature-solver-single-vibro-electronic-energy-pool) if you are not familiar with this code feature   
++ The mixture vibro-electronic temperature field is called _**Tv**_  
++ The Smoluchowski temperature jump boundary condition for the mixture vibro-electronic counterpart writes as follows
+```c++
+    wall
+    {
+        type            nonEqSmoluchowskiJumpTvMix;
+        accommodationCoeff 1;
+        Twall           uniform $Twall;
+        value           $Twall;
+    }
+```
+
 
 #### 2.2.2 Multiple vibro-electronic energy pools formulation  
-+ Please refer to [D. §2.2](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#22-two-temperature-solver-multiple-vibro-electronic-energy-pools) if you are not familiar with this code feature
++ Please refer to [D. §2.2](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#22-two-temperature-solver-multiple-vibro-electronic-energy-pools) if you are not familiar with this code feature  
++ The species vibro-electronic temperature fields are called _**Tv\_#nameSpecies**_  
++ The Smoluchowski temperature jump boundary condition for the species vibro-electronic counterpart writes as follows
+```c++
+    wall
+    {
+        type            nonEqSmoluchowskiJumpTv;
+        accommodationCoeff 1;
+        Twall           uniform $Twall;
+        value           $Twall;
+    }
+```
 
 
 <div class="paragraph"><p><br>
