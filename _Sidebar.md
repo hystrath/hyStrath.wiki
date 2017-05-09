@@ -14,4 +14,6 @@
   - [Advanced](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Advanced)
   - [Post-processing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Post-processing)  
 + [User tutorials](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials)  
+  - [_hy2Foam_](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-User-tutorials)  
+  - [_hyFoam_](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-User-tutorials)  
 + [License](https://github.com/vincentcasseau/hyStrath/wiki/License)  
