@@ -49,8 +49,8 @@ Referencing for the different models cited will be added in due time.
 
 #### 2.2.2 Multiple vibro-electronic energy pools formulation  
 + Please refer to [D. §2.2](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#22-two-temperature-solver-multiple-vibro-electronic-energy-pools) if you are not familiar with this code feature  
-+ The species vibro-electronic temperature fields are called _**Tv\_#nameSpecies**_  
-+ The Smoluchowski temperature jump boundary condition for the species vibro-electronic counterpart writes as follows
++ The species vibro-electronic temperature fields are called _**Tv\_#nameSpecies**_. There are as many _**Tv\_#nameSpecies**_ fields as there are species in the _**species()**_ list.  
++ The Smoluchowski temperature jump boundary condition for the species (molecule) vibro-electronic counterpart writes as follows
 ```c++
     wall
     {
