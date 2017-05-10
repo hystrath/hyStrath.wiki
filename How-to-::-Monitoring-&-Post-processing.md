@@ -8,20 +8,33 @@ Referencing for the different models cited will be added in due time.
 
 ### 1.1 Wall heat flux  
 
-Pre-requirement: the patch type in _constant/polyMesh/boundary_ has to be _**wall**_.  
-Open the _transportProperties_ dictionary and make sure the switch is active  
++ Pre-requirement: the patch type in _constant/polyMesh/boundary_ has to be _**wall**_.  
++ Open the _transportProperties_ dictionary and make sure the switch is active  
 
 ```c++
     writeWallHeatFlux              on;
 ```
-The field named _wallHeatFlux_ will be printed as a result in each time folder. In addition, the wall heat flux is integrated for each wall and printed in the log file at write time
++ The field named _wallHeatFlux_ will be printed as a result in each time folder. In addition, the wall heat flux is integrated for each wall and printed in the log file at write time
 
 ```c++
 Wall heat fluxes [W]
 Patch 4 named lowerWall: 416.2644537
 ```
 
-Thus, the integrated wall heat flux can easily be monitored (and later plotted) during the simulation using the _grep_ command. In the present case: _grep lowerWall log.hy2Foam_
++ Thus, the integrated wall heat flux can easily be monitored (and later plotted) during the simulation using the _grep_ command. In the present case: _grep lowerWall log.hy2Foam_
+
++ Alternatively, use the gnuplot monitor given in the _gnuplot/_ folder.  
+```c++
+set output "gnuplot/integratedWallHeatFlux.eps"
+
+set size 0.95,0.47
+set origin 0.03,0.53
+set xlabel "Write time"
+set ylabel "Integrated wall heat flux [kW]"
+
+plot \
+"< cat log.hy2Foam | grep 'named #nameOfPatch:' | cut -d ':' -f 2" u 0:($1/1000) w l ls 1 not
+```
 
 ### 1.2 Forces
 
