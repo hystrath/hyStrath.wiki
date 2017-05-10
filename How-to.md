@@ -125,7 +125,7 @@ These how-tos are based on the working folder located [here](https://github.com/
 <br></p></div>
 
 ---  
-## [H. How-to :: Post-processing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Post-processing)
+## [H. How-to :: Monitoring & Post-processing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing)
 
 
 <div class="paragraph"><p><br>
