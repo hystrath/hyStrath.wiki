@@ -132,8 +132,7 @@ forceCoeffs
 
 ### 2.5 ParaView
 
-+ Open ParaView  
-+ Load wall patches in _Mesh Regions_  
++ Open ParaView and load wall patches in _Mesh Regions_  
 + Plot any of these wall quantities using the _**plotData**_ filter 
 
 <div class="paragraph"><p><br>
