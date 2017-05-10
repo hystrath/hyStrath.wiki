@@ -23,8 +23,13 @@ Patch 4 named lowerWall: 416.2644537
 
 Thus, the integrated wall heat flux can easily be monitored (and later plotted) during the simulation using the _grep_ command. In the present case: _grep lowerWall log.hy2Foam_
 
+### 1.2 Forces
 
-**IN PROGRESS**
+
+
+### 1.3 Residuals
+
+
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -32,15 +37,29 @@ Thus, the integrated wall heat flux can easily be monitored (and later plotted) 
 ---  
 ## 2) Post-processing
 
-### 2.1 Stanton number
+### 2.1 Pressure coefficient
+
++ In a terminal window, type in:  
+```c++
+    pressureCoeff -latestTime
+```
++ Open ParaView and plot the pressure coefficient along the wall using the _plotData_ filter 
+
+### 2.2 Stanton number
 
 + The _**wallHeatFlux**_ field is required as an input.  
 + In a terminal window, type in:  
 ```c++
     StantonNumber -latestTime
 ```
++ Open ParaView and plot the Stanton number along the wall using the _plotData_ filter  
 
-**IN PROGRESS**
+### 2.3 Skin-friction coefficient
+
+
+
+### 2.4 y+
+
 
 <div class="paragraph"><p><br>
 <br></p></div>
