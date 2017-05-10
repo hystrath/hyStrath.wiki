@@ -2,7 +2,7 @@
 
 ## xx May 2017: Release 1.1 (coming soon)  
 
-+ [How-tos added] (https://github.com/vincentcasseau/hyStrath/wiki/How-to) and are meant to replace the manuals  
++ [How-tos added](https://github.com/vincentcasseau/hyStrath/wiki/How-to) and are meant to replace the manuals  
 + Fixes and new diffusion models 
 
 **!! Until the release date, there will be some inconsistencies between the manuals and the test cases !!** 
@@ -17,7 +17,7 @@
         * generic case  
         * 2D axisymmetric blunted cone  
         * 2D planar cylinder  
-- Latest conference presentation (03 Nov. 2016, Final Stardust Conference at ESA ESTEC) in [_doc/_](https://github.com/vincentcasseau/hyStrath/tree/master/doc) 
+- [Latest conference presentation](https://github.com/vincentcasseau/hyStrath/blob/master/doc/Casseau_Espinoza_2016__Final_Stardust_Conference.pdf) (03 Nov. 2016, Final Stardust Conference at ESA ESTEC)
 
 ---  
 
