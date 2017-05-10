@@ -46,7 +46,7 @@ forces
     functionObjectLibs ("libstrathForces.so");
     outputControl timeStep;
     outputInterval 50;
-    patches (cylinder);
+    patches (cylinder); // edit accordingly
     rhoName rho;
     rhoInf 1.363e-05; // edit accordingly
     log false;
@@ -60,7 +60,7 @@ forceCoeffs
     functionObjectLibs ("libstrathForces.so");
     outputControl timeStep;
     outputInterval 10;
-    patches (cylinder);
+    patches (cylinder); // edit accordingly
     rhoName rho;
     rhoInf 1.363e-05; // edit accordingly
     magUInf $magVelocityInlet;
