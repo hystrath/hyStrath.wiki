@@ -43,7 +43,6 @@ Thus, the integrated wall heat flux can easily be monitored (and later plotted) 
 ```c++
     pressureCoeff -latestTime
 ```
-+ Open ParaView and plot the pressure coefficient along the wall using the _plotData_ filter 
 
 ### 2.2 Stanton number
 
@@ -52,14 +51,28 @@ Thus, the integrated wall heat flux can easily be monitored (and later plotted) 
 ```c++
     StantonNumber -latestTime
 ```
-+ Open ParaView and plot the Stanton number along the wall using the _plotData_ filter  
 
 ### 2.3 Skin-friction coefficient
 
++ In a terminal window, type in:  
+```c++
+    frictionCoeff2T -latestTime
+```
 
+> You might need to temporarily turn the Smoluchowski temperature jump BC into a non-uniform fixedValue BC before running this application. This limitation will be dealt with soon.
 
 ### 2.4 y+
 
++ In a terminal window, type in:  
+```c++
+    yPlus2T -latestTime
+```
+
+### 2.5 ParaView
+
++ Open ParaView  
++ Load wall patches in _Mesh Regions_  
++ Plot any of these wall quantities using the _**plotData**_ filter 
 
 <div class="paragraph"><p><br>
 <br></p></div>
