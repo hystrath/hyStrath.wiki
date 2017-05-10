@@ -3,9 +3,40 @@ Referencing for the different models cited will be added in due time.
 
 # Monitoring & Post-processing
 
----
+---  
+## 1) Monitoring 
 
-**IN CONSTRUCTION**
+### 1.1 Wall heat flux  
+
+Pre-requirement: the patch type in _constant/polyMesh/boundary_ has to be _**wall**_.  
+Open the _transportProperties_ dictionary and make sure the switch is active  
+
+```c++
+    writeWallHeatFlux              on;
+```
+The field named _wallHeatFlux_ will be printed as a result in each time folder. In addition, the wall heat flux is integrated for each wall and printed in the log file at write time
+
+```c++
+Wall heat fluxes [W]
+Patch 4 named lowerWall: 416.2644537
+```
+
+Thus, the integrated wall heat flux can easily be monitored during the simulation using the _grep_ command.
+
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
+## 2) Post-processing
+
+### 2.1 Stanton number
+
++ The _**wallHeatFlux**_ field is required as an input.  
++ In a terminal window, type in:  
+```c++
+    StantonNumber -latestTime
+```
 
 
 <div class="paragraph"><p><br>
