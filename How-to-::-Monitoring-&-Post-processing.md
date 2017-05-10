@@ -21,7 +21,7 @@ Wall heat fluxes [W]
 Patch 4 named lowerWall: 416.2644537
 ```
 
-Thus, the integrated wall heat flux can easily be monitored during the simulation using the _grep_ command.
+Thus, the integrated wall heat flux can easily be monitored (and later plotted) during the simulation using the _grep_ command. In the present case: _grep lowerWall log.hy2Foam_
 
 
 <div class="paragraph"><p><br>
