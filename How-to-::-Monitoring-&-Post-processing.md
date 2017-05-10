@@ -105,7 +105,7 @@ plot \
 
 ### 1.3 Residuals
 
-+ An example is given below for monitoring the residuals. The fields (_**Ux**_, _**Uy**_, _**e\_{ve,N2}**_, _**e**_) may be edited depending on the simulation set-up.
++ An example is given below for monitoring the residuals. The fields (_**Ux**_, _**Uy**_, _**e\_{ve, N2}**_, _**e**_) may be edited depending on the simulation set-up.
 
 ```c++
 set output "gnuplot/residuals.eps"
