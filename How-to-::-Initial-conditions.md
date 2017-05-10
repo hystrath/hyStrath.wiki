@@ -99,7 +99,7 @@ For example, for a linear 1e-4 sec long increase in velocity from 50 m/s up to 1
     }
 ```
 
-> To use the _**rampInlet**_ boundary condition, a line should be added into the _system/controlDict_ dictionary  
+To use the _**rampInlet**_ boundary condition, a line should be added into the _system/controlDict_ dictionary  
 ```c++
 libs ("libstrathFiniteVolume.so");
 ```
@@ -111,6 +111,71 @@ libs ("libstrathFiniteVolume.so");
 
 ## 4) The _include/_ sub-folder
 
++ To avoid repetitive editing in the _0/_ folder, in particular if there are many species in the gas mixture, a call to a dictionary within the _include/_ sub-folder can be made.
+_empty_, _cyclic_, _wedge_, _zeroGradient_, and _symmetry_ patches can be regrouped into _**include/boundaries**_. For example, any field in the _0/_ folder requires a _zeroGradient_ outlet (typical supersonic/hypersonic outlet BC). Below, the outlet patch is omitted and replaced by a call to _boundaries_.
+
+```c++
+boundaryField
+{ 
+    [...]
+
+    #include "include/boundaries"
+}
+```
+
+_**include/boundaries**_:  
+```c++
+outlet
+{
+    type            zeroGradient;
+}
+```
+
++ It is good practice to
+as shown with the Smoluchowski temperature jump BC in [§ 2.1]()
+
+The include statement can be placed at the top of file  
+
+```c++
+FoamFile
+{
+    version     2.0;
+    format      ascii;
+    class       volVectorField;
+    object      U;
+}
+// * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * * //
+
+#include "include/initialConditions"
+
+dimensions      [0 1 -1 0 0 0 0];
+
+internalField   uniform $velocityField;
+
+boundaryField
+{
+    [...]
+}
+```
+
+_**include/initialConditions**_
+
+```c++
+Ttr       300;
+Tve       $Ttr;
+TveAtom   0;
+Twall     810;
+
+pressure  5.18655;
+
+UxInlet 1.131e4;
+velocityInlet  ($UxInlet 0 0);
+velocityField  (0 0 0);
+velocityWall   (0 0 0);
+
+Y_N2      0.767;
+Y_O2      0.233;
+```
 
 <div class="paragraph"><p><br>
 <br></p></div>
