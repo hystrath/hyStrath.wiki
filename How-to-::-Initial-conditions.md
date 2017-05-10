@@ -132,7 +132,7 @@ outlet
 ```
 
 + It is good practice to
-as shown with the Smoluchowski temperature jump BC in [§ 2.1]()
+as shown with the Smoluchowski temperature jump BC in [§ 2.1](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#21-trans-rotational-temperature)
 
 The include statement can be placed at the top of file  
 
