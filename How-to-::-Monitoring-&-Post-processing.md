@@ -25,6 +25,55 @@ Thus, the integrated wall heat flux can easily be monitored (and later plotted) 
 
 ### 1.2 Forces
 
++ In the _system/controlDict_ dictionary, uncomment the correct include statement:  
+```c++
+functions
+{
+    //#include "probes"
+    
+    #include "forces"
+}
+```
++ Open the _system/forces_ dictionary  
+
+```c++
+#include "../0/include/initialConditions"
+#include "../constant/transportProperties"
+
+forces
+{
+    type forces;
+    functionObjectLibs ("libstrathForces.so");
+    outputControl timeStep;
+    outputInterval 50;
+    patches (cylinder);
+    rhoName rho;
+    rhoInf 1.363e-05; // edit accordingly
+    log false;
+    CofR (0 0 0);
+    pitchAxis (0 0 1);
+}
+
+forceCoeffs
+{
+    type forceCoeffs;
+    functionObjectLibs ("libstrathForces.so");
+    outputControl timeStep;
+    outputInterval 10;
+    patches (cylinder);
+    rhoName rho;
+    rhoInf 1.363e-05; // edit accordingly
+    magUInf $magVelocityInlet;
+    log true;
+    CofR (0 0 0);
+    dragDir (1 0 0);
+    liftDir (0 1 0);
+    pitchAxis (0 0 1);
+    lRef $characteristicLength;
+    Aref 0.2; // edit accordingly
+}
+```
++ Review and edit the relevant entries
 
 
 ### 1.3 Residuals
