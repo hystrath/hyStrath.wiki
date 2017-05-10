@@ -123,7 +123,7 @@ boundaryField
 }
 ```
 
-_**include/boundaries**_:  
+In _**include/boundaries**_:  
 ```c++
 outlet
 {
@@ -131,8 +131,8 @@ outlet
 }
 ```
 
-+ It is good practice to
-as shown with the Smoluchowski temperature jump BC in [§ 2.1](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#21-trans-rotational-temperature)
++ It is good practice to regroup the initial conditions into a single dictionary
+as shown already with the Smoluchowski temperature jump BC in [§ 2.1](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#21-trans-rotational-temperature) using a call to the _**include/initialConditions**_ dictionary and the symbol _**$**_.
 
 The include statement can be placed at the top of file  
 
@@ -158,7 +158,7 @@ boundaryField
 }
 ```
 
-_**include/initialConditions**_
+In _**include/initialConditions**_:
 
 ```c++
 Ttr       300;
@@ -175,7 +175,12 @@ velocityWall   (0 0 0);
 
 Y_N2      0.767;
 Y_O2      0.233;
+Y_NO      0;
+Y_N       0;
+Y_O       0;
 ```
+
+> This makes running parameterized simulations easier using a bash/python script that will solely edit the _**0/include/initialConditions**_ dictionary entries.
 
 <div class="paragraph"><p><br>
 <br></p></div>
