@@ -105,7 +105,34 @@ plot \
 
 ### 1.3 Residuals
 
++ An example is given below for monitoring the residuals. The fields (_**U\_x**_, _**U\_y**_, _**e\_ve,N2**_, _**e**_) might be edited depending of the simulation set-up.
 
+```c++
+set output "gnuplot/residuals.eps"
+
+set size 0.95,0.47
+set origin 0.03,0.53
+set logscale y
+set format y "10^{%01T}"
+set xlabel "Timestep [x 100]"
+set ylabel "Residuals"
+set mytics 10
+
+plot \
+"< cat log.hy2Foam | grep 'Solving for Ux' | cut -d '=' -f 2 | cut -d ',' -f 1" every 100 w l ls 12 t 'Ux initial',\
+"< cat log.hy2Foam | grep 'Solving for Ux' | cut -d '=' -f 3 | cut -d ',' -f 1" every 100 w l ls 1  t 'Ux final',\
+"< cat log.hy2Foam | grep 'Solving for Uy' | cut -d '=' -f 2 | cut -d ',' -f 1" every 100 w l ls 22 t 'Uy initial',\
+"< cat log.hy2Foam | grep 'Solving for Uy' | cut -d '=' -f 3 | cut -d ',' -f 1" every 100 w l ls 2 t 'Uy final',\
+"< cat log.hy2Foam | grep 'Solving for evel_N2' | cut -d '=' -f 2 | cut -d ',' -f 1" every 100 w l ls 32 t 'e_{vel,{N_2} initial',\
+"< cat log.hy2Foam | grep 'Solving for evel_N2' | cut -d '=' -f 3 | cut -d ',' -f 1" every 100 w l ls 3 t 'e_{vel,{N_2} final',\
+"< cat log.hy2Foam | grep 'Solving for e,' | cut -d '=' -f 2 | cut -d ',' -f 1" every 100 w l ls 42 t 'e initial',\
+"< cat log.hy2Foam | grep 'Solving for e,' | cut -d '=' -f 3 | cut -d ',' -f 1" every 100 w l ls 4 t 'e final'
+```
+
+and this can be executed by typing in:
+```c++
+    gnuplot gnuplot/monitorResiduals
+```
 
 <div class="paragraph"><p><br>
 <br></p></div>
