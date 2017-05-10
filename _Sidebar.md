@@ -12,7 +12,7 @@
   - [Turbulence](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Turbulence)
   - [Initial conditions](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions)
   - [Advanced](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Advanced)
-  - [Monitoring & Post-processing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Post-processing)  
+  - [Monitoring & Post-processing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing)  
 + [User tutorials](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials)  
   - [_hy2Foam_](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials)  
   - [_hyFoam_](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials)  
