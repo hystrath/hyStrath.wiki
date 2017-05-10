@@ -88,6 +88,20 @@ forceCoeffs
 ```
 + Review and edit the relevant entries
 
++ Forces / Aerodynamic coefficients (_e.g._ drag coefficient) can be monitored using the script file given in the _gnuplot/_ folder:
+  
+```c++
+set output "gnuplot/dragCoefficient.eps"
+
+set size 0.95,0.47
+set origin 0.03,0.53
+set xlabel "Write time"
+set ylabel "Drag coefficient"
+
+plot \
+"< cat log.hy2Foam | grep 'Cd' | cut -d '=' -f 2" w l ls 1 not
+```
+
 
 ### 1.3 Residuals
 
