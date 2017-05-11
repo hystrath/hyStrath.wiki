@@ -5,9 +5,6 @@
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/hy2FoamLogo.png" width="200">
 </p>
 
-<div class="paragraph"><p><br>
-<br></p></div>
-
 
 ---  
 # [1) Adiabatic heat bath](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam-::-Heat-bath)  
