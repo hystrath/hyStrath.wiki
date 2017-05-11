@@ -1,22 +1,26 @@
 # Table of contents
 
-## 
+---  
+## [A. Tutorials :: _hy2Foam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam)  
+### [1) Adiabatic heat bath](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam)  
+
+### [2) Fourier flow](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam)  
+
+### [3) Blunted cone](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam)  
+
+
+<div class="paragraph"><p><br>
+<br></p></div>
 
 ---  
-## [A. Tutorials :: _hy2Foam_](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Thermophysical)
-### [1) Adiabatic heat bath](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Thermophysical#1-species-thermophysical-properties)
+## [B. Tutorials :: _hyFoam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam)
 
 
 
 
-## 2) Fourier flow
+<div class="paragraph"><p><br>
+<br></p></div>
 
-
-## 3) Blunted cone
-
-
-
-
-**MORE TO COME**
-
+--- 
+##### Contributor: Vincent Casseau
 
