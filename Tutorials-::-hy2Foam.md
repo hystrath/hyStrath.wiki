@@ -1,4 +1,4 @@
-# Tutorials _hy2Foam_
+# Table of contents
 
 ---  
 
