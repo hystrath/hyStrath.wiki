@@ -7,25 +7,25 @@
 
 
 ---  
-# [1) Adiabatic heat bath](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam-::-Heat-bath)  
+# 1) Adiabatic heat bath
 
 <div class="paragraph"><p><br>
 <br></p></div>
 
 ---  
-# [2) Fourier flow](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam-::-Fourier-flow)  
+# 2) Fourier flow 
 
 <div class="paragraph"><p><br>
 <br></p></div>
 
 ---  
-# [3) Blunted cone](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam-::-Blunted-cone)  
+# 3) Blunted cone
 
 <div class="paragraph"><p><br>
 <br></p></div>
 
 ---  
-# [4) 2D Cylinder](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam-::-2D-Cylinder)
+# 4) 2D Cylinder
 
 
 
