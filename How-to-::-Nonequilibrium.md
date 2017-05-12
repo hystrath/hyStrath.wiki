@@ -151,6 +151,9 @@ rarefiedParameters
     writeMfpMixture                on;  
 }
 ```
+
+> Always switch _**computeMfpBoundaries**_ on when the Smoluchowski temperature jump and the Maxwell velocity slip BCs are used.
+
 To compute the mfp and other quantities in the whole domain, _**computeFieldAndBoundaries**_ must be switched _on_.  
 
 The species and mixture mfp can be printed using the _**writeMfpSpecies**_ and _**writeMfpMixture**_ booleans.  
