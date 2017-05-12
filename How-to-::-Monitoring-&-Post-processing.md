@@ -82,7 +82,7 @@ forceCoeffs
     dragDir (1 0 0);
     liftDir (0 1 0);
     pitchAxis (0 0 1);
-    lRef $characteristicLength;
+    lRef 0.05; // edit accordingly: see constant/transportProperties/rarefiedParameters/characteristicLength
     Aref 0.2; // edit accordingly
 }
 ```
