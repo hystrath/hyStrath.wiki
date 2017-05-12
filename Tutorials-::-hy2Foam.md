@@ -19,8 +19,7 @@
 <p align="center">
 <img src="http://www.mdpi.com/aerospace/aerospace-03-00034/article_deploy/html/images/aerospace-03-00034-g007-550.jpg" width="400">
 
-Influence of the chemistry-vibration model and chemical rate constants on a chemically-reacting N2−N heat bath.  
-(a)Temperature versus time; (b)Normalised number density versus time. 
+Influence of the chemistry-vibration model and chemical rate constants on a chemically-reacting N2−N heat bath. (a)Temperature versus time; (b)Normalised number density versus time. 
 </p>
 
 <div class="paragraph"><p><br>
