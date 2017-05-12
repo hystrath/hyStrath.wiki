@@ -65,7 +65,7 @@ Computational fluid dynamics-direct simulation Monte Carlo (CFD-DSMC) flow-field
 
 + Erratum: there is a typo with the integrated wall heat fluxes in Table 5 _Aerothermodynamic coefficients_ that should be multiplied by a factor 2.
 
-+ NB: the simulations shown in the journal article were obtained from a version of _hy2Foam_ dated May 2016.
++ NB: the simulations shown in the journal article were obtained using a version of _hy2Foam_ dated May 2016.
 
 ---  
 
