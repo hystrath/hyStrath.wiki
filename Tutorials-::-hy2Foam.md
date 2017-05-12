@@ -13,19 +13,13 @@
 <br></p></div>
 
 ---  
-# 2) Fourier flow 
+# 2) Blunted cone
 
 <div class="paragraph"><p><br>
 <br></p></div>
 
 ---  
-# 3) Blunted cone
-
-<div class="paragraph"><p><br>
-<br></p></div>
-
----  
-# 4) 2D Cylinder
+# 3) 2D Cylinder
 
 
 
