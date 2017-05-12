@@ -9,7 +9,19 @@
 ---  
 # 1) Adiabatic heat bath
 
-The working directory for the heat bath case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/heatBath).  
++ The working directory for the heat bath case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/heatBath).  
+
++ A description can be found in: V. Casseau _et al._, 10/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part One: Zero-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/34/html), Section _3.4. Relaxation of a Chemically-Reacting Mixture_.  
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+<p align="center">
+<img src="http://www.mdpi.com/aerospace/aerospace-03-00034/article_deploy/html/images/aerospace-03-00034-g007-550.jpg" width="400">
+
+Influence of the chemistry-vibration model and chemical rate constants on a chemically-reacting N2−N heat bath.  
+(a)Temperature versus time; (b)Normalised number density versus time. 
+</p>
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -17,7 +29,18 @@ The working directory for the heat bath case is located [here](https://github.co
 ---  
 # 2) Blunted cone
 
-The working directory for the 2D axisymmetric blunted cone is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/bluntedCone).  
++ The working directory for the 2D axisymmetric blunted cone is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/bluntedCone).  
+
++ A description can be found in: V. Casseau _et al._, 12/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part Two: Multi-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/45/html), Section _3.1. Mach 11.3 Blunted Cone_.  
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+<p align="center">
+<img src="http://www.mdpi.com/aerospace/aerospace-03-00045/article_deploy/html/images/aerospace-03-00045-g002.png" width="800">
+
+(a–c) Stagnation line profiles, and (d–f) surface quantities along the blunted cone; (a) normalised temperature; (b) normalised mass density; (c) normalised velocity; (d) pressure coefficient; (e) friction coefficient; (f) Stanton number.
+</p>
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -25,10 +48,24 @@ The working directory for the 2D axisymmetric blunted cone is located [here](htt
 ---  
 # 3) 2D Cylinder
 
-The working directory for the 2D planar cylinder is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/cylinderReactingMach20). 
++ The working directory for the 2D planar cylinder is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/cylinderReactingMach20). 
+
++ A description can be found in: V. Casseau _et al._, 12/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part Two: Multi-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/45/html), Section _3.2. Mach 20 Cylinder_.  
 
 <div class="paragraph"><p><br>
 <br></p></div>
+
+<p align="center">
+<img src="http://www.mdpi.com/aerospace/aerospace-03-00045/article_deploy/html/images/aerospace-03-00045-g004.png" width="800">
+
+Computational fluid dynamics-direct simulation Monte Carlo (CFD-DSMC) flow-field comparisons for run number 2. In (b–d): the dsmcFoam solution is represented in the upper half and the hy2Foam solution in the lower half. (a) Local gradient-length Knudsen number; (b) Mach number; (c) trans-rotational temperature; and (d) vibrational temperature. 
+</p>
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+
++ Erratum: there is a typo with the integrated wall heat fluxes in Table 5 _Aerothermodynamic coefficients_ that should be multiplied by a factor 2.
 
 ---  
 
