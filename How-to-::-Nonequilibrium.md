@@ -59,7 +59,7 @@ thermalRelaxationModels
 }
 ```
 
-+ The Landau-Teller equation is used for V-T energy exchange and the V-T relaxation time is dictated by the Millikan-White semi-empirical formula with Park's correction. In the example above, the coefficients for the calculation of the relaxation time are colliding-pair specific and read from one of the subsequent subdictionary (since _overwriteDefault_ is _on_).
++ The Landau-Teller equation is used for V-T energy exchange and the V-T relaxation time is dictated by the Millikan-White semi-empirical formula with Park's correction. In the example above, the coefficients for the calculation of the relaxation time are colliding-pair specific and read from one of the subsequent subdictionaries (since _overwriteDefault_ is _on_).
 
 + The h-e energy transfer process from Appleton & Bray (1963) does not require any input. It can be disabled using a _relaxationType_ defined as _noHEEnergyTransfer_.
 
