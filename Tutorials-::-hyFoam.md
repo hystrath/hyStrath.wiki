@@ -24,7 +24,7 @@ Available by the end of May 2017.
 ---  
 # 3) hyPulse
 
-Available by the end of May 2017.
+Available by the end of July 2017.
 
 
 <div class="paragraph"><p><br>
