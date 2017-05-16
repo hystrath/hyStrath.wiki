@@ -98,7 +98,7 @@ These how-tos are based on the working folder located [here](https://github.com/
 
 ### [2) Species mass fractions](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#2-species-mass-fractions)  
 + **[2.1 Non-catalytic wall](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#21-non-catalytic-wall)**  
-+ **[2.2 Fully-catalytic wall](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#22-fully-catalytic-wall)**
++ **[2.2 Super-catalytic wall](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#22-super-catalytic-wall)**
 
 ### [3) Temperature fields](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#3-temperature-fields)  
 + **[3.1 Trans-rotational temperature](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#31-trans-rotational-temperature)**  
