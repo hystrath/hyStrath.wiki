@@ -9,6 +9,32 @@ Referencing for the different models cited will be added in due time.
 + Within the _0/_ folder should be specified all mass fractions of species appearing in the [_**species()**_ list](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#12-addingdeleting-species) located in the _**constant/hTCReactions#name**_ dictionary  
 + Naming convention for mass-fraction in OpenFOAM avoids the prefix _Y\__, which means the mass-fraction of _N2_ is simply called _**N2**_.
 
+### 1.1 Non-catalytic wall
++ For a non-catalytic wall, a _zeroGradient_ BC can be used:
+```c++
+    wall
+    {
+        type            zeroGradient;
+    }
+```
+
+### 1.2 Fully-catalytic wall
++ For a fully-catalytic wall, the mixture composition at the wall is that of the free-stream and the current implementation is as follows:  
+```c++
+    inlet
+    {
+        type            fixedValue;
+        value           uniform $Y_#species;
+    }
+
+    wall
+    {
+        type            fixedValue;
+        value           uniform $Y_#species;
+    }
+```
+
+
 <div class="paragraph"><p><br>
 <br></p></div>
 
