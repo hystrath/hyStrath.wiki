@@ -151,7 +151,7 @@ Y_O       0;
 ```
 
 
-#### 2.2.2 Multiple vibro-electronic energy pools formulation  
+#### 3.2.2 Multiple vibro-electronic energy pools formulation  
 + Please refer to [D. §2.2](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#22-two-temperature-solver-multiple-vibro-electronic-energy-pools) if you are not familiar with this code feature  
 + The species vibro-electronic temperature fields are called _**Tv\_#nameSpecies**_. There are as many _**Tv\_#nameSpecies**_ fields to define in the _0/_ folder as there are species in the _**species()**_ list.  
 + The Smoluchowski temperature jump boundary condition for the species (molecule) vibro-electronic temperature writes as follows
