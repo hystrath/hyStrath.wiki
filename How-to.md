@@ -94,17 +94,21 @@ These how-tos are based on the working folder located [here](https://github.com/
 ---  
 ## [F. How-to :: Initial conditions](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions)
 
-### [1) Species mass fractions](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#1-species-mass-fractions)  
+### [1) The _include/_ sub-folder](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#1-the-include-sub-folder)
 
-### [2) Temperature fields](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#2-temperature-fields)  
-+ **[2.1 Trans-rotational temperature](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#21-trans-rotational-temperature)**  
-+ **[2.2 Vibro-electronic temperature](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#22-vibro-electronic-temperature)**  
-      - [2.2.1 Single vibro-electronic energy pool formulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#221-single-vibro-electronic-energy-pool-formulation)  
-      - [2.2.2 Multiple vibro-electronic energy pools formulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#222-multiple-vibro-electronic-energy-pools-formulation)   
+### [2) Species mass fractions](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#2-species-mass-fractions)  
++ **[2.1 Non-catalytic wall](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#21-non-catalytic-wall)**  
++ **[2.2 Fully-catalytic wall](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#22-fully-catalytic-wall)**
+
+### [3) Temperature fields](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#3-temperature-fields)  
++ **[3.1 Trans-rotational temperature](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#31-trans-rotational-temperature)**  
++ **[3.2 Vibro-electronic temperature](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#32-vibro-electronic-temperature)**  
+      - [3.2.1 Single vibro-electronic energy pool formulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#321-single-vibro-electronic-energy-pool-formulation)  
+      - [3.2.2 Multiple vibro-electronic energy pools formulation](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#322-multiple-vibro-electronic-energy-pools-formulation)   
  
-### [3) Velocity field](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#3-velocity-field)  
+### [4) Velocity field](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#4-velocity-field)  
 
-### [4) The _include/_ sub-folder](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#4-the-include-sub-folder)
+
 
 <div class="paragraph"><p><br>
 <br></p></div>
