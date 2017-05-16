@@ -96,8 +96,8 @@ Y_O       0;
     }
 ```
 
-### 2.2 Fully-catalytic wall
-+ For a fully-catalytic wall, the mixture composition at the wall is that of the free-stream and the current implementation is as follows:  
+### 2.2 Super-catalytic wall
++ For a super-catalytic wall, the mixture composition at the wall is that of the free-stream and the current implementation is as follows:  
 ```c++
     inlet
     {
