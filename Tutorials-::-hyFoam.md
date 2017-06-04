@@ -8,7 +8,7 @@
 ---  
 # 1) Laminar flat plate
 
-Available by the end of May 2017.
+Available by the end of June 2017.
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -16,7 +16,7 @@ Available by the end of May 2017.
 ---  
 # 2) Lorrain geometry
 
-Available by the end of May 2017.
+Available by the end of June 2017.
 
 <div class="paragraph"><p><br>
 <br></p></div>
