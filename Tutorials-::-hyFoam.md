@@ -22,15 +22,6 @@ Available by the end of June 2017.
 <br></p></div>
 
 ---  
-# 3) hyPulse
-
-Available by the end of July 2017.
-
-
-<div class="paragraph"><p><br>
-<br></p></div>
-
----  
 
 ##### Contributors: Vincent Casseau, Jimmy-John O.E. Hoste, Daniela Puorto
 
