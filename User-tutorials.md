@@ -15,7 +15,7 @@
 ---  
 ## [B. Tutorials :: _hyFoam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam)
 
-
+### [1) Lorrain geometry](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam#1-lorrain-geometry)
 
 
 <div class="paragraph"><p><br>
