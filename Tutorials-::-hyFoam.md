@@ -10,7 +10,7 @@
 
 + The working directory for the Lorrain geometry case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/LorrainStageI).  
 
-+ A description can be found in: J.-J. O.E. Hoste _et al._, 03/2017: [Numerical Modeling and Simulation of Supersonic Flows in Propulsion Systems by Open-Source Solvers](https://arc.aiaa.org/doi/pdf/10.2514/6.2017-2411)  
++ A description can be found in: J.-J. O.E. Hoste _et al._, 03/2017: [Numerical Modeling and Simulation of Supersonic Flows in Propulsion Systems by Open-Source Solvers](http://eprints.gla.ac.uk/140369/1/140369.pdf)  
 
 <div class="paragraph"><p><br>
 <br></p></div>
