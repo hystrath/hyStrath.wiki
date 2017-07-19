@@ -1,5 +1,4 @@
 These how-tos are based on the working folder located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/genericCase).  
-Referencing for the different models cited will be added in due time. 
 
 # Initial conditions: the _0/_ folder
 
@@ -213,4 +212,4 @@ libs ("libstrathFiniteVolume.so");
 
 ---
 
-##### Contributor: Vincent Casseau
+##### Contributor: Dr Vincent Casseau
