@@ -1,5 +1,4 @@
 These how-tos are based on the working folder located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/genericCase).  
-Referencing for the different models cited will be added in due time. 
 
 # Advanced features
 
@@ -114,4 +113,4 @@ to run a minimalistic version of the solver. For instance, quantities like the K
 
 ---
 
-##### Contributor: Vincent Casseau
+##### Contributor: Dr Vincent Casseau
