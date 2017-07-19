@@ -143,4 +143,4 @@ Please refer to [§3.3](https://github.com/vincentcasseau/hyStrath/wiki/How-to-:
 
 ---
 
-##### Contributor: Vincent Casseau
+##### Contributor: Dr Vincent Casseau
