@@ -22,5 +22,5 @@
 <br></p></div>
 
 --- 
-##### Contributor: Vincent Casseau
+##### Contributor: Dr Vincent Casseau
 
