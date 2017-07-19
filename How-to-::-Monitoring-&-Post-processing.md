@@ -1,5 +1,4 @@
 These how-tos are based on the working folder located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/genericCase).  
-Referencing for the different models cited will be added in due time. 
 
 # Monitoring & Post-processing
 
@@ -180,4 +179,4 @@ and this can be executed by typing in:
 
 ---
 
-##### Contributor: Vincent Casseau
+##### Contributor: Dr Vincent Casseau
