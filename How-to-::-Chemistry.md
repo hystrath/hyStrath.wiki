@@ -247,7 +247,7 @@ This aspect is detailed in [How-to :: Nonequilibrium](https://github.com/vincent
 
 ---  
 
-##### Contributor: Vincent Casseau
+##### Contributor: Dr Vincent Casseau
 
 
 
