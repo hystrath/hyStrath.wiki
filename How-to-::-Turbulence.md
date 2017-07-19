@@ -1,5 +1,4 @@
 These how-tos are based on the working folder located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/genericCase).  
-Referencing for the different models cited will be added in due time. 
 
 # Turbulence modelling
 
@@ -29,5 +28,5 @@ Valid _RAS2Model_ entries are _kOmegaSST_, _kEpsilon_, _SpalartAllmaras_.
 
 ---
 
-##### Contributor: Vincent Casseau
+##### Contributor: Dr Vincent Casseau
 
