@@ -147,5 +147,5 @@ These how-tos are based on the working folder located [here](https://github.com/
 <br></p></div>
 
 --- 
-##### Contributor: Vincent Casseau
+##### Contributor: Dr Vincent Casseau
 
