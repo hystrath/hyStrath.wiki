@@ -17,5 +17,5 @@
 
 ---  
 
-##### Contributors: Vincent Casseau, Jimmy-John O.E. Hoste, Daniela Puorto
+##### Contributors: Dr Vincent Casseau, Jimmy-John O.E. Hoste, Daniela Puorto
 
