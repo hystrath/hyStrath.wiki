@@ -35,7 +35,7 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 * boundary conditions: Smoluchowski temperature jump and Maxwell velocity slip BCs were adapted. Possibility to gradually increase the inlet flow velocity (rampInlet).
 * all dictionaries can be re-read on-the-fly: handy on a high-performance computer.
 
-##### Contributors: Vincent Casseau, Daniel E.R. Espinoza and Dr Thomas J. Scanlon
+##### Contributors: Dr Vincent Casseau, Daniel E.R. Espinoza and Dr Thomas J. Scanlon
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -51,7 +51,7 @@ solver that is derived from _hy2Foam_. In the latter code, the trans-rotational 
 * hydrogen compounds added to the thermochemical database
 * transport models: CEA2 (Chemical Equilibrium with Applications, NASA)
 
-##### Contributors: Vincent Casseau, Jimmy-John O.E. Hoste and Dr Thomas J. Scanlon
+##### Contributors: Dr Vincent Casseau, Jimmy-John O.E. Hoste and Dr Thomas J. Scanlon
 
 <div class="paragraph"><p><br>
 <br></p></div>
