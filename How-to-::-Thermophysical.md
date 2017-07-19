@@ -103,4 +103,4 @@ In the following example, the electronic energy mode of the N atom is enabled
 
 ---  
 
-##### Contributor: Vincent Casseau
+##### Contributor: Dr Vincent Casseau
