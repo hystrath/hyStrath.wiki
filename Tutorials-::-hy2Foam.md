@@ -76,5 +76,5 @@
 
 ---  
 
-##### Contributor: Vincent Casseau
+##### Contributor: Dr Vincent Casseau
 
