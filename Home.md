@@ -60,4 +60,4 @@ solver that is derived from _hy2Foam_. In the latter code, the trans-rotational 
 
 
 Acknowledgements: Dr Rodrigo C. Palharini and Prof Richard E. Brown  
-About us: [http://www.jwfl.org.uk/](http://www.jwfl.org.uk/)  
+About us: [http://www.jwfl.ac.uk/](http://www.jwfl.ac.uk/)  
