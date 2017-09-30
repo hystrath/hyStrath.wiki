@@ -27,7 +27,7 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 * customizable chemistry databases (Park 1993, Park 1994, Dunn & Kang 1973, quantum-kinetics: Scanlon 2015) including dissociation, electron impact dissociation, electron impact ionization, associative ionization, exchange and charge exchange reactions
 * capability to handle species with several characteristic vibrational temperatures (_e.g._, CO2) for the Mars atmospheric entry
 * transport models: Blottner and Eucken, power law and Eucken, Sutherland and Eucken, constant
-* species diffusion models: Lewis number, generalised Fick's law, SCEBD model
+* species diffusion models: Lewis number, generalised Fick's law, SCEBD model, inclusion of the effect of the pressure gradient
 * mixing rules: Wilke, Armaly & Sutton
 * turbulence models (no change made to OF 2.3.0): laminar, k-omega SST, k-Epsilon, Spalart Allmaras
 * computation of the convective wall heat flux
