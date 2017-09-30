@@ -9,6 +9,8 @@ These how-tos are based on the working folder located [here](https://github.com/
 
 > Local time stepping is currently inappropriate for axisymmetric and chemically-reacting simulations.  
 
+The [Lorrain scramjet tutorial](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam#1-lorrain-geometry) is a suitable case for running LTS and the aforementioned time discretisation scheme is the only modification to be made.
+
 <div class="paragraph"><p><br>
 <br></p></div>
 
