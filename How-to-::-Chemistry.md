@@ -220,6 +220,7 @@ reactions
     }
 }
 ```
+**NB:** All species present in the _species_() list must be present in the _coeff_() list, no more, no less. 
 
 ### 3.3  Increase robustness
 Backward reaction rates may sometimes cause problems in the low-temperature regions and yield the simulation to crash. A minimum temperature value, _Tmin_, can be introduced into the rate calculations to increase robustness [Scalabrin, 2007]. A switch called _**modifiedTemperature**_ located in the _chemistryProperties_ dictionary is there for this purpose.
