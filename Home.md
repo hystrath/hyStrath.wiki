@@ -4,7 +4,7 @@
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/satelliteMach.png" width="400">
 </p>
 
-#### The _hyStrath_ GitHub repository is the home to OpenFOAM CFD solvers _hyFoam_ (supersonic combusting flows) and _hy2Foam_ (hypersonic reacting flows). It has been developed at the University of Strathclyde, Glasgow, UK. This work was funded by the [Engineering and Physical Sciences Research Council](https://www.epsrc.ac.uk/) (EPSRC).
+#### The _hyStrath_ GitHub repository is hosting the OpenFOAM CFD solvers _hyFoam_ and _hy2Foam_. **_hy_** stands for 'hypersonic' and **_Strath_** for 'wide valley'. The code development was initiated in 2014 at the University of Strathclyde, Glasgow, UK, and was funded by the [Engineering and Physical Sciences Research Council](https://www.epsrc.ac.uk/) (EPSRC) until early 2017.
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -59,5 +59,4 @@ solver that is derived from _hy2Foam_. In the latter code, the trans-rotational 
 ### Enquiries: hy2Foam@gmail.com
 
 
-Acknowledgements: Dr Rodrigo C. Palharini and Prof Richard E. Brown  
-About us: [http://www.jwfl.ac.uk/](http://www.jwfl.ac.uk/)  
+Acknowledgements: Dr Rodrigo C. Palharini and Prof Richard E. Brown 
