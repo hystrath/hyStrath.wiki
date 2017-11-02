@@ -4,7 +4,7 @@
 + [Release history](https://github.com/vincentcasseau/hyStrath/wiki/Release-history)
 + [Publications](https://github.com/vincentcasseau/hyStrath/wiki/Publications)  
 + [Contributions](https://github.com/vincentcasseau/hyStrath/wiki/Contributions)  
-+ [How-tos](https://github.com/vincentcasseau/hyStrath/wiki/CFD -> How to)
++ [How-tos](https://github.com/vincentcasseau/hyStrath/wiki/CFD How to)
   - [Thermophysical](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Thermophysical)
   - [Transport](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport)
   - [Chemistry](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry)
