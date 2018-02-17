@@ -1,12 +1,19 @@
 # Release history
 
-## 13 May 2017: Release 1.1 
+## 17 Feb 2018: 'Concordia' release, Master branch  
++ CFD upgrade  
+
+### 5 Dec 2017: 'Cairn' release, Master branch  
++ Introduction of the _dsmcFoam+_ solver  
+
+---  
+
+#### 13 May 2017: Release 1.1 
 + [How-tos added](https://github.com/vincentcasseau/hyStrath/wiki/How-to) to replace the manuals  
 + Fixes and new diffusion models 
 
-
----  
-### 01 March 2017: First open-source release, version 1.0   
+ 
+#### 01 March 2017: First open-source release, version 1.0   
 - source code  
 - tutorials  
     + hy2Foam  
