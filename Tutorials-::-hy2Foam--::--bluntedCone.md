@@ -37,6 +37,17 @@
 <br></p></div>
 
 
++ Flow visualisation in Paraview:  
+
+<p align="center">
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hy2Foam/tutorial-bluntedCone-fieldTt.gif" width="500">  
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hy2Foam/tutorial-bluntedCone-fieldTv.gif" width="500">  
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hy2Foam/tutorial-bluntedCone-fieldMach.gif" width="500">  
+</p>
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
 + Post-processing:   
 `gnuplot gnuplot/monitorCd`   
 `gnuplot gnuplot/monitorIntegratedWallHeatFlux`  
@@ -45,9 +56,6 @@
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hy2Foam/tutorial-bluntedCone-dragCoefficient.png" width="400">
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hy2Foam/tutorial-bluntedCone-integratedWallHeatFlux.png" width="400">
 </p>
-
-<div class="paragraph"><p><br>
-<br></p></div>
 
 + Solution: stagnation line data and surface coefficients
 <p align="center">
