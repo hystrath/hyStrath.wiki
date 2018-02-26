@@ -37,7 +37,7 @@
 <br></p></div>
 
 
-+ Flow visualisation in Paraview:  
++ Flow visualisations in Paraview:  
 
 <p align="center">
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hy2Foam/tutorial-bluntedCone-fieldTt.gif" width="500">  
