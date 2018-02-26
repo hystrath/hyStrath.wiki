@@ -33,7 +33,7 @@
 
 + A description of the case scenario can be found in: V. Casseau _et al._, 12/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part Two: Multi-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/45/html), Section _3.1. Mach 11.3 Blunted Cone_.  
 
-+ [View more](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-%3A%3A-hy2Foam--%3A%3A--bluntedCone/_edit)
++ [View more](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-%3A%3A-hy2Foam--%3A%3A--bluntedCone)
 
 <div class="paragraph"><p><br>
 <br></p></div>
