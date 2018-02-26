@@ -23,6 +23,9 @@
 `./Allclean`  
 `./Allrun`  
 
+<div class="paragraph"><p><br>
+<br></p></div>
+
 + Solution: stagnation line data and surface coefficients
 <p align="center">
 <img src="http://www.mdpi.com/aerospace/aerospace-03-00045/article_deploy/html/images/aerospace-03-00045-g002.png" width="800">
@@ -30,12 +33,8 @@
 
 > _(a–c) Stagnation line profiles, and (d–f) surface quantities along the blunted cone; (a) normalised temperature; (b) normalised mass density; (c) normalised velocity; (d) pressure coefficient; (e) friction coefficient; (f) Stanton number._
 
-
-
 <div class="paragraph"><p><br>
 <br></p></div>
-
-
 
 ---  
 
