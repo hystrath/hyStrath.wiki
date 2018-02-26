@@ -26,6 +26,17 @@
 <div class="paragraph"><p><br>
 <br></p></div>
 
++ Monitoring:   
+`gnuplot gnuplot/monitorResiduals`    
+
+<p align="center">
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hy2Foam/tutorial-bluntedCone-residuals.png" width="400">
+</p>
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+
 + Post-processing:   
 `gnuplot gnuplot/monitorCd`   
 `gnuplot gnuplot/monitorIntegratedWallHeatFlux`  
