@@ -26,6 +26,18 @@
 <div class="paragraph"><p><br>
 <br></p></div>
 
++ Post-processing:   
+`gnuplot gnuplot/monitorCd`   
+`gnuplot gnuplot/monitorIntegratedWallHeatFlux`  
+
+<p align="center">
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hy2Foam/tutorial-bluntedCone-dragCoefficient.png" width="400">
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hy2Foam/tutorial-bluntedCone-integratedWallHeatFlux.png" width="400">
+</p>
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
 + Solution: stagnation line data and surface coefficients
 <p align="center">
 <img src="http://www.mdpi.com/aerospace/aerospace-03-00045/article_deploy/html/images/aerospace-03-00045-g002.png" width="800">
