@@ -13,14 +13,7 @@
 
 + A description can be found in: V. Casseau _et al._, 10/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part One: Zero-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/34/html), Section _3.4. Relaxation of a Chemically-Reacting Mixture_.  
 
-<div class="paragraph"><p><br>
-<br></p></div>
-
-<p align="center">
-<img src="http://www.mdpi.com/aerospace/aerospace-03-00034/article_deploy/html/images/aerospace-03-00034-g007-550.jpg" width="400">
-</p>
-
-> _Influence of the chemistry-vibration model and chemical rate constants on a chemically-reacting N2−N heat bath. (a)Temperature versus time; (b)Normalised number density versus time._
++ [View more](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-%3A%3A-hy2Foam--%3A%3A--heatBath)
 
 
 <div class="paragraph"><p><br>
@@ -31,7 +24,7 @@
 
 + The working directory for the 2D axisymmetric blunted cone is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hy2Foam/bluntedCone).  
 
-+ A description of the case scenario can be found in: V. Casseau _et al._, 12/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part Two: Multi-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/45/html), Section _3.1. Mach 11.3 Blunted Cone_.  
++ A description can be found in: V. Casseau _et al._, 12/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part Two: Multi-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/45/html), Section _3.1. Mach 11.3 Blunted Cone_.  
 
 + [View more](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-%3A%3A-hy2Foam--%3A%3A--bluntedCone)
 
