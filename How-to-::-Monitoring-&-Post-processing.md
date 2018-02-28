@@ -81,7 +81,7 @@ forceCoeffs
     liftDir (0 1 0);
     pitchAxis (0 0 1);
     lRef 0.05; // edit accordingly, see constant/transportProperties/rarefiedParameters/characteristicLength
-    Aref 1.96646e-05;  // edit accordingly
+    Aref 1.96646e-05; // edit accordingly
 }
 ```
 + Review and edit the relevant entries
