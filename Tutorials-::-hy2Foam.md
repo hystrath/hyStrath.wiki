@@ -38,23 +38,11 @@
 
 + A description can be found in: V. Casseau _et al._, 12/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part Two: Multi-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/45/html), Section _3.2. Mach 20 Cylinder_.  
 
-<div class="paragraph"><p><br>
-<br></p></div>
-
-<p align="center">
-<img src="http://www.mdpi.com/aerospace/aerospace-03-00045/article_deploy/html/images/aerospace-03-00045-g004.png" width="800">
-</p>
-
-> _Computational fluid dynamics-direct simulation Monte Carlo (CFD-DSMC) flow-field comparisons for run number 2. In (b–d): the dsmcFoam solution is represented in the upper half and the hy2Foam solution in the lower half. (a) Local gradient-length Knudsen number; (b) Mach number; (c) trans-rotational temperature; and (d) vibrational temperature._ 
++ [View more](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam-::-2D-Cylinder)
 
 <div class="paragraph"><p><br>
 <br></p></div>
 
-+ Erratum: there is a typo with the integrated wall heat fluxes that should be multiplied by a factor 2 in Table 5: _Aerothermodynamic coefficients_.
-
-+ NB: the simulations shown in this journal article were obtained using a version of _hy2Foam_ dated May 2016. Multi-species diffusion modelling has been improved and the available options now differ. Thus, small inconsistencies might exist in the aerothermodynamic coefficients.
-
-+ When convergence is difficult (e.g., due to steep gradients, flow chemistry, etc), then different strategies can be adopted to get to the desired result: [Mach ramp](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#4-velocity-field) at the inlet, [inviscid vs viscous flow](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#transport-modelling), [non-reacting vs reacting](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry#2-non-reacting-flow), [no diffusion vs species diffusion](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport#3-mass-diffusion), [no-slip boundaries vs slip and jump boundaries](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#3-temperature-fields), progressive increase in the [degree of rarefaction](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium#32-knudsen-number), different levels of mesh refinement as the simulation progresses, [bounding the temperature field](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Advanced#3-bounding-the-temperature-field), etc.
 
 ---  
 
