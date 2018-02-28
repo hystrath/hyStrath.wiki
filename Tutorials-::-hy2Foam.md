@@ -13,7 +13,7 @@
 
 + A description can be found in: V. Casseau _et al._, 10/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part One: Zero-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/34/html), Section _3.4. Relaxation of a Chemically-Reacting Mixture_.  
 
-+ [View more](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-%3A%3A-hy2Foam--%3A%3A--heatBath)
++ [View more](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam-::-heatBath)
 
 
 <div class="paragraph"><p><br>
@@ -26,7 +26,7 @@
 
 + A description can be found in: V. Casseau _et al._, 12/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part Two: Multi-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/45/html), Section _3.1. Mach 11.3 Blunted Cone_.  
 
-+ [View more](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-%3A%3A-hy2Foam--%3A%3A--bluntedCone)
++ [View more](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam--::--bluntedCone)
 
 <div class="paragraph"><p><br>
 <br></p></div>
