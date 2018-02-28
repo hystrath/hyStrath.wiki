@@ -28,11 +28,11 @@ set output "gnuplot/integratedWallHeatFlux.eps"
 
 set size 0.95,0.47
 set origin 0.03,0.53
-set xlabel "Write time"
-set ylabel "Integrated wall heat flux [kW]"
+set xlabel "Time  [sec]"
+set ylabel "Integrated wall heat flux  [kW]"
 
 plot \
-"< cat log.hy2Foam | grep 'named #nameOfPatch:' | cut -d ':' -f 2" u 0:($1/1000) w l ls 1 not
+"< cat log.hy2Foam | grep -e 'named cone:' -e '^Time =' | awk '/^Time =/,/^Time =/ {lastc = $0; next}{ if ( lastc != \"\") { print lastc; lastc = \"\"; } print }' $1 | cut -d ':' -f 2 | cut -d '=' -f 2 | paste -d ' ' - -" u 1:($2/1000.0) w l ls 1 lw 1.8 not
 ```
 
 ### 1.2 Forces
