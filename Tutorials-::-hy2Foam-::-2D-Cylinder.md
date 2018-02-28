@@ -5,7 +5,7 @@
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/hy2FoamLogo.png" width="210">
 </p>
 
-#2D Cylinder
+# 2D Cylinder
 
 + The working directory for the 2D planar cylinder is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hy2Foam/cylinderReactingMach20). 
 
