@@ -18,7 +18,7 @@
 <div class="paragraph"><p><br>
 <br></p></div>
 
-+ Solution: Flow-field comparisons and stagnation line data
++ Solution: CFD-DSMC flow-field comparisons
 
 <p align="center">
 <img src="http://www.mdpi.com/aerospace/aerospace-03-00045/article_deploy/html/images/aerospace-03-00045-g004.png" width="800">
