@@ -15,10 +15,8 @@ These how-tos are based on the working folder located [here](https://github.com/
 
 ## 2) Turbulent flow simulation
 
-+ In the _turbulenceProperties_ dictionary, edit the _simulationType_ entry to __*RAS2Model*__  
-+ In the _RASProperties_ dictionary, edit the _RAS2Model_ entry to the desired turbulence model and switch the _turbulence_ boolean to __*on*__
-
-Valid _RAS2Model_ entries are _kOmegaSST_, _kEpsilon_, _SpalartAllmaras_.
++ In the _turbulenceProperties_ dictionary, edit the _simulationType_ entry to __*RAS*__  
++ In the _turbulenceProperties_ dictionary, __*RAS*__ sub-dictionary, edit the _RASModel_ entry to the desired turbulence model and the _turbulence_ switch to __*on*__
 
 + Depending on which model is chosen, some fields may have to be added to the _0/_ directory.
 
