@@ -2,11 +2,11 @@
 
 ---  
 ## [A. Tutorials :: _hy2Foam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam)  
-### [1) Adiabatic heat bath](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam#1-adiabatic-heat-bath)  
+### [1) Adiabatic heat bath](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam-::-heatBath)  
 
-### [2) Blunted cone](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam#2-blunted-cone)  
+### [2) Blunted cone](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam--::--bluntedCone)  
 
-### [3) 2D Cylinder](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam#3-2d-cylinder)
+### [3) 2D Cylinder](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam-::-2D-Cylinder)
 
 
 <div class="paragraph"><p><br>
