@@ -6,22 +6,9 @@
 </p>
 
 ---  
-# 1) Anderson's Mach 2 laminar flat plate
+# 1) Anderson's Mach 2 laminar flat plate (LTS)
 
-+ The working directory for the 2D planar laminar flat plate is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hyFoam/laminarFlatPlate-Anderson).  
-
-+ An on-line description of the case scenario will soon be added.  
-
-+ [View more](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam-::-laminarFlatPlate)
-
-<div class="paragraph"><p><br>
-<br></p></div>
-
----  
-
-# 2) Anderson's Mach 2 laminar flat plate, with LTS
-
-+ The working directory for the 2D planar laminar flat plate is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hyFoam/laminarFlatPlateLTS-Anderson).  
++ The working directory for the 2D planar laminar flat plate is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hyFoam/laminarFlatPlateLTS).  
 
 + An on-line description of the case scenario will soon be added.  
 
@@ -32,7 +19,7 @@
 
 ---  
 
-# 3) Lorrain geometry
+# 2) Lorrain geometry
 
 + The working directory for the Lorrain geometry case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hyFoam/LorrainStageI).  
 
