@@ -58,13 +58,12 @@
 <div class="paragraph"><p><br>
 <br></p></div>
 
-+ Solution: Sampling temperature, pressure, velocity and density along a line normal to the plate and located at _x_ = 0.01 m away from the leading edge  
++ Solution: Sampling temperature, pressure, and velocity along a line normal to the plate and located at _x_ = 0.01 m away from the leading edge  
 
 <p align="center">
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-temperature.png" width="450">
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-pressure.png" width="450">  
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-velocity.png" width="450">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-density.png" width="450">
 </p>
 
 > The small shift in normalised pressure is the result of having 2 distinct species (N2 and O2) as opposed to modelling air with a single species.
