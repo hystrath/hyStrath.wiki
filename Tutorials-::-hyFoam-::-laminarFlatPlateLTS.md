@@ -71,6 +71,13 @@
 <div class="paragraph"><p><br>
 <br></p></div>
 
++ Testing that the results are matching the solution within a given tolerance:  
+`./Alltest` 
+
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
 
 ---  
 
