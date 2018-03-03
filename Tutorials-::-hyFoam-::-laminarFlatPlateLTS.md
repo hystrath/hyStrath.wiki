@@ -66,7 +66,7 @@
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-velocity.png" width="450">
 </p>
 
-> The small shift in normalised pressure is the result of having 2 distinct species (N2 and O2) as opposed to modelling air with a single species.
+> The small shift in normalised pressure is the result of having 2 distinct species (N2 and O2) as opposed to modelling air as being a single species.
 
 <div class="paragraph"><p><br>
 <br></p></div>
