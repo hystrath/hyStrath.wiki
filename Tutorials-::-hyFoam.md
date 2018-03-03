@@ -8,6 +8,10 @@
 ---  
 # 1) Mach 2 laminar flat plate (LTS)
 
+<p align="center">
+Attached shock wave | Laminar 
+</p>
+
 + The working directory for the 2D planar laminar flat plate is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hyFoam/laminarFlatPlateLTS).  
 
 + An on-line description of the case scenario will soon be added.  
@@ -20,6 +24,10 @@
 ---  
 
 # 2) Lorrain geometry
+
+<p align="center">
+Scramjet flowfield | RAS turbulence modelling  
+</p>
 
 + The working directory for the Lorrain geometry case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hyFoam/LorrainStageI).  
 
