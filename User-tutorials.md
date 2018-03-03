@@ -15,7 +15,7 @@
 ---  
 ## [B. Tutorials :: _hyFoam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam)
 
-### [1) Anderson's Mach 2 laminar flat plate (LTS)](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam-::-laminarFlatPlateLTS)
+### [1) Mach 2 laminar flat plate (LTS)](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam-::-laminarFlatPlateLTS)
 
 ### [2) Lorrain geometry](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam#1-lorrain-geometry)
 
