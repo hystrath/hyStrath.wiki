@@ -39,7 +39,7 @@
 + Flow visualisations using Paraview:  
 
 <p align="center">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-fieldTt.gif" width="450">  
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-fieldTt.gif" width="450">
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-fieldMach.gif" width="450">  
 </p>
 
@@ -51,16 +51,23 @@
 `gnuplot gnuplot/monitorIntegratedWallHeatFlux`  
 
 <p align="center">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-dragCoefficient.png" width="400">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-integratedWallHeatFlux.png" width="400">
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-dragCoefficient.png" width="450">
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-integratedWallHeatFlux.png" width="450">
 </p>
 
-+ Solution: IN PROGRESS
+<div class="paragraph"><p><br>
+<br></p></div>
+
++ Solution: Sampling temperature, pressure, velocity and density along a line normal to the plate and located at _x_ = 0.01 m away from the leading edge  
+
 <p align="center">
-<img src="" width="800">
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-temperature.png" width="400">
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-pressure.png" width="400">  
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-velocity.png" width="400">
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-density.png" width="400">
 </p>
 
-> _IN PROGRESS_
+> The small shift in normalised pressure is the result of having 2 distinct species (N2 and O2) as opposed to modelling air with a single species.
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -68,4 +75,4 @@
 
 ---  
 
-##### Contributors: Jimmy-John O.E. Hoste, Dr Vincent Casseau
+##### Contributors: Jimmy-John O.E. Hoste, Daniel E.R. Espinoza, Dr Vincent Casseau
