@@ -5,7 +5,7 @@
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/hyFoamLogo.png" width="210">
 </p>
 
-# Anderson's Mach 2 laminar flat plate, with LTS
+# Mach 2 laminar flat plate (LTS)
 
 + The working directory for the 2D planar laminar flat plate is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hyFoam/laminarFlatPlateLTS).  
 
@@ -39,8 +39,8 @@
 + Flow visualisations using Paraview:  
 
 <p align="center">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-fieldTt.gif" width="500">  
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-fieldMach.gif" width="500">  
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-fieldTt.gif" width="450">  
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-fieldMach.gif" width="450">  
 </p>
 
 <div class="paragraph"><p><br>
