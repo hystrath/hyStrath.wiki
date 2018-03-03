@@ -9,7 +9,7 @@
 # 1) Mach 2 laminar flat plate (LTS)
 
 <p align="center">
-Attached shock wave | Laminar 
+Attached shock wave | Laminar flow  
 </p>
 
 + The working directory for the 2D planar laminar flat plate is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hyFoam/laminarFlatPlateLTS).  
