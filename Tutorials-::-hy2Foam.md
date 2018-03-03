@@ -10,7 +10,7 @@
 # 1) Adiabatic heat bath
 
 <p align="center">
-Vibrational excitation | Thermal non-equilibrium | Chemically reacting flow | Chemistry-vibration coupling  
+Vibrational excitation | Thermal non-equilibrium | Chemistry-vibration coupling  
 </p>
 
 + The working directory for the heat bath case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hy2Foam/heatBath).  
