@@ -7,7 +7,7 @@
 
 # Anderson's Mach 2 laminar flat plate, with LTS
 
-+ The working directory for the 2D planar laminar flat plate is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hyFoam/laminarFlatPlateLTS-Anderson).  
++ The working directory for the 2D planar laminar flat plate is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hyFoam/laminarFlatPlateLTS).  
 
 + An on-line description of the case scenario will soon be added.  
 
