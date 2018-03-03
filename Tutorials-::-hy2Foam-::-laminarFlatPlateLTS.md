@@ -68,4 +68,4 @@
 
 ---  
 
-##### Contributor: Jimmy-John O.E. Hoste, Dr Vincent Casseau
+##### Contributors: Jimmy-John O.E. Hoste, Dr Vincent Casseau
