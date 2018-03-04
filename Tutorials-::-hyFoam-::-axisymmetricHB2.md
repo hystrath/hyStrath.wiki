@@ -35,10 +35,7 @@
 
 + Flow visualisations using Paraview:  
 
-<p align="center">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-fieldTt.gif" width="600">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-laminarFlatPlateLTS-fieldMach.gif" width="600">  
-</p>
+IN PROGRESS
 
 <div class="paragraph"><p><br>
 <br></p></div>
