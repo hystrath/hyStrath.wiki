@@ -17,7 +17,7 @@
 
 ### [1) Mach 2 laminar flat plate (LTS)](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam-::-laminarFlatPlateLTS)
 
-### [2) Mach 9.3 HB2 configuration](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam-::-axisymmetricHB2)
+### [2) Mach 9.59 HB2 configuration](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam-::-axisymmetricHB2)
 
 ### [3) Lorrain geometry](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam#1-lorrain-geometry)
 
