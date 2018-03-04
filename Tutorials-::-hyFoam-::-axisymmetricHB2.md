@@ -5,7 +5,7 @@
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/hyFoamLogo.png" width="210">
 </p>
 
-# Mach 9.3 HB2 configuration  
+# Mach 9.59 HB2 configuration  
 
 + The working directory for the ogive-cylinder-flare HB2 configuration is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hyFoam/axisymmetric-HB2).  
 
