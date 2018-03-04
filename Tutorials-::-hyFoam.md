@@ -23,7 +23,24 @@ Attached shock wave | Laminar flow
 
 ---  
 
-# 2) Lorrain geometry
+# 2) Mach 9.3 HB2 configuration
+
+<p align="center">
+Axially-symmetric flow-field | Cold hypersonics
+</p>
+
++ The working directory for the ogive-cylinder-flare HB2 configuration is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hyFoam/axisymmetric-HB2).  
+
++ An on-line description of the case scenario will soon be added.  
+
++ [View more](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam-::-axisymmetricHB2)
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
+
+# 3) Lorrain geometry
 
 <p align="center">
 Scramjet flowfield | RAS turbulence modelling  
