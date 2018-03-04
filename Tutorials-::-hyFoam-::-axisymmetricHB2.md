@@ -36,8 +36,8 @@
 + Flow visualisations using Paraview:  
 
 <p align="center">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-axisymmetricHB2-fieldMac.png" width="600">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-axisymmetricHB2-fieldT.png" width="600">
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-axisymmetricHB2-fieldMach.png" width="600">
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-axisymmetricHB2-fieldTt.png" width="600">
 </p>
 
 <div class="paragraph"><p><br>
