@@ -14,7 +14,7 @@
 + Views of the mesh (in full and zoomed in on the nose region)
 
 <p align="center">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-axisymmetricHB2-meshFull.png" width="380"><img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-axisymmetricHB2-meshNose.png" width="350">
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-axisymmetricHB2-meshFull.png" width="400"><img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-axisymmetricHB2-meshNose.png" width="370">
 </p>
 
 
