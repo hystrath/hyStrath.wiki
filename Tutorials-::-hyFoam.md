@@ -23,7 +23,7 @@ Attached shock wave | Laminar flow
 
 ---  
 
-# 2) Mach 9.3 HB2 configuration
+# 2) Mach 9.59 HB2 configuration
 
 <p align="center">
 Axially-symmetric flow-field | Cold hypersonics
