@@ -11,7 +11,7 @@
 
 + An on-line description of the case scenario will soon be added.  
 
-+ View of the mesh created using _blockMesh_    
++ View of the mesh  
 
 <p align="center">
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-axisymmetricHB2-mesh.png" width="400">
