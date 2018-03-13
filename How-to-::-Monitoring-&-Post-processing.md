@@ -169,7 +169,7 @@ and this can be executed by typing in:
 
 In a terminal window, type in:  
 ```c++
-    hy2Foam -postProcess -dict 'system/surfaceCoefficients' -latestTime
+hy2Foam -postProcess -dict 'system/surfaceCoefficients' -latestTime
 ```  
 where _system/surfaceCoefficients_ is a dictionary that contains the desired surface coefficients. Their implementation in the _**functions**_ sub-dictionary is shown below.
 
