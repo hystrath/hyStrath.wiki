@@ -35,7 +35,34 @@ plot \
 "< cat log.hy2Foam | grep -e 'named #patchName:' -e '^Time =' | awk '/^Time =/,/^Time =/ {lastc = $0; next}{ if ( lastc != \"\") { print lastc; lastc = \"\"; } print }' $1 | cut -d ':' -f 2 | cut -d '=' -f 2 | paste -d ' ' - -" u 1:($2/1000.0) w l ls 1 lw 1.8 not
 ```
 
-### 1.2 Forces
+### 1.2 Wall shear stress
+
++ In the _system/controlDict_ dictionary, uncomment the correct include statement:  
+```c++
+functions
+{
+    //#include "probes"
+    
+    //#include "forces"
+
+    #include "surfaceQuantities"
+}
+```
+
+and review/edit the entries in the _system/surfaceQuantities_ dictionary
+
+```c++
+wallShearStress
+{
+    type            wallShearStress;
+    libs            ("libstrathFieldFunctionObjects.so");
+    patches         ("cylinder");
+    writeControl    outputTime;
+    log             no;
+}
+```
+
+### 1.3 Forces
 
 + In the _system/controlDict_ dictionary, uncomment the correct include statement:  
 ```c++
@@ -44,6 +71,8 @@ functions
     //#include "probes"
     
     #include "forces"
+
+    //#include "surfaceQuantities"
 }
 ```
 + Open the _system/forces_ dictionary  
@@ -101,7 +130,7 @@ plot \
 ```
 
 
-### 1.3 Residuals
+### 1.4 Residuals
 
 + An example is given below for monitoring the residuals. The fields (_**Ux**_, _**Uy**_, _**e\_{ve, N2}**_, _**e**_) may be edited depending on the simulation set-up.
 
@@ -138,11 +167,43 @@ and this can be executed by typing in:
 ---  
 ## 2) Post-processing
 
++ In a terminal window, type in:  
+```c++
+    hy2Foam -postProcess -dict 'system/surfaceCoefficients' -latestTime
+```
+
 ### 2.1 Pressure coefficient
 
 + In a terminal window, type in:  
 ```c++
-    pressureCoeff -latestTime
+functions
+{
+    StantonNumber
+    {
+        type            StantonNo;
+        //- see constant/transportProperties/transportModels: writeWallHeatFlux
+        wallHeatFlux    "wallHeatFlux"; 
+        libs            ("libstrathFieldFunctionObjects.so");
+        writeControl    outputTime;
+        log             no;
+    }
+
+    frictionCoefficient
+    {
+        type            frictionCoefficient;
+        libs            ("libstrathFieldFunctionObjects.so");
+        writeControl    outputTime;
+        log             no;
+    }
+
+    pressureCoefficient
+    {
+        type            pressureCoefficient;
+        libs            ("libstrathFieldFunctionObjects.so");
+        writeControl    outputTime;
+        log             no;
+    }
+}
 ```
 
 ### 2.2 Stanton number
@@ -150,29 +211,57 @@ and this can be executed by typing in:
 + The _**wallHeatFlux**_ field is required as an input.  
 + In a terminal window, type in:  
 ```c++
-    StantonNumber -latestTime
+functions
+{
+    StantonNumber
+    {
+        type            StantonNo;
+        //- see constant/transportProperties/transportModels: writeWallHeatFlux
+        wallHeatFlux    "wallHeatFlux"; 
+        libs            ("libstrathFieldFunctionObjects.so");
+        writeControl    outputTime;
+        log             no;
+    }
+}
 ```
 
 ### 2.3 Skin-friction coefficient
 
++ The _**wallShearStress**_ field is required as an input.  
 + In a terminal window, type in:  
 ```c++
-    frictionCoeff2T -latestTime
+functions
+{
+    frictionCoefficient
+    {
+        type            frictionCoefficient;
+        libs            ("libstrathFieldFunctionObjects.so");
+        writeControl    outputTime;
+        log             no;
+    }
+}
 ```
-
-> You might need to temporarily turn the Smoluchowski temperature jump BC into a non-uniform fixedValue BC before running this application. This limitation will be dealt with soon.
 
 ### 2.4 y+
 
 + In a terminal window, type in:  
 ```c++
-    yPlus2T -latestTime
+functions
+{
+    yPlus
+    {
+        type            yPlus;
+        libs            ("libstrathFieldFunctionObjects.so");
+        writeControl    outputTime;
+        log             no;
+    }
+}
 ```
 
 ### 2.5 ParaView
 
 + Open ParaView and load wall patches in _Mesh Regions_  
-+ Plot any of these wall quantities using the _**plotData**_ filter 
++ Plot any of these surface quantities/coefficients using the _**plotData**_ filter 
 
 <div class="paragraph"><p><br>
 <br></p></div>
