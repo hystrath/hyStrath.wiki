@@ -167,94 +167,65 @@ and this can be executed by typing in:
 ---  
 ## 2) Post-processing
 
-+ In a terminal window, type in:  
+In a terminal window, type in:  
 ```c++
     hy2Foam -postProcess -dict 'system/surfaceCoefficients' -latestTime
-```
+```  
+where _system/surfaceCoefficients_ is a dictionary that contains the desired surface coefficients. Their implementation in the _**functions**_ sub-dictionary is shown below.
 
 ### 2.1 Pressure coefficient
 
-+ In a terminal window, type in:  
++ Within the _**functions**_ sub-dictionary, add:  
 ```c++
-functions
+pressureCoefficient
 {
-    StantonNumber
-    {
-        type            StantonNo;
-        //- see constant/transportProperties/transportModels: writeWallHeatFlux
-        wallHeatFlux    "wallHeatFlux"; 
-        libs            ("libstrathFieldFunctionObjects.so");
-        writeControl    outputTime;
-        log             no;
-    }
-
-    frictionCoefficient
-    {
-        type            frictionCoefficient;
-        libs            ("libstrathFieldFunctionObjects.so");
-        writeControl    outputTime;
-        log             no;
-    }
-
-    pressureCoefficient
-    {
-        type            pressureCoefficient;
-        libs            ("libstrathFieldFunctionObjects.so");
-        writeControl    outputTime;
-        log             no;
-    }
+    type            pressureCoefficient;
+    libs            ("libstrathFieldFunctionObjects.so");
+    writeControl    outputTime;
+    log             no;
 }
 ```
 
 ### 2.2 Stanton number
 
 + The _**wallHeatFlux**_ field is required as an input.  
-+ In a terminal window, type in:  
++ Within the _**functions**_ sub-dictionary, add:  
 ```c++
-functions
+StantonNumber
 {
-    StantonNumber
-    {
-        type            StantonNo;
-        //- see constant/transportProperties/transportModels: writeWallHeatFlux
-        wallHeatFlux    "wallHeatFlux"; 
-        libs            ("libstrathFieldFunctionObjects.so");
-        writeControl    outputTime;
-        log             no;
-    }
+    type            StantonNo;
+    //- see constant/transportProperties/transportModels: writeWallHeatFlux
+    wallHeatFlux    "wallHeatFlux"; 
+    libs            ("libstrathFieldFunctionObjects.so");
+    writeControl    outputTime;
+    log             no;
 }
 ```
 
 ### 2.3 Skin-friction coefficient
 
 + The _**wallShearStress**_ field is required as an input.  
-+ In a terminal window, type in:  
++ Within the _**functions**_ sub-dictionary, add:  
 ```c++
-functions
+frictionCoefficient
 {
-    frictionCoefficient
-    {
-        type            frictionCoefficient;
-        libs            ("libstrathFieldFunctionObjects.so");
-        writeControl    outputTime;
-        log             no;
-    }
+    type            frictionCoefficient;
+    libs            ("libstrathFieldFunctionObjects.so");
+    writeControl    outputTime;
+    log             no;
 }
 ```
 
 ### 2.4 y+
 
-+ In a terminal window, type in:  
++ Within the _**functions**_ sub-dictionary, add:  
 ```c++
-functions
+yPlus
 {
-    yPlus
-    {
-        type            yPlus;
-        libs            ("libstrathFieldFunctionObjects.so");
-        writeControl    outputTime;
-        log             no;
-    }
+    type            yPlus;
+    libs            ("libstrathFieldFunctionObjects.so");
+    writeControl    outputTime;
+    log             no;
 }
 ```
 
