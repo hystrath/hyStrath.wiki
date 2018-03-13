@@ -133,8 +133,9 @@ These how-tos are based on the working folder located [here](https://github.com/
 
 ### [1) Monitoring](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing#1-monitoring)  
 + **[1.1 Wall heat flux](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing#11-wall-heat-flux)**  
-+ **[1.2 Forces](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing#12-forces)**  
-+ **[1.3 Residuals](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing#13-residuals)**  
++ **[1.2 Wall shear stress](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing#12-wall-shear-stress)**
++ **[1.3 Forces](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing#13-forces)**  
++ **[1.4 Residuals](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing#14-residuals)**  
 
 ### [2) Post-processing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing#2-post-processing)  
 + **[2.1 Pressure coefficient](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing#21-pressure-coefficient)**  
