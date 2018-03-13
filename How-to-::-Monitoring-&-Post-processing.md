@@ -175,7 +175,7 @@ where _system/surfaceCoefficients_ is a dictionary that contains the desired sur
 
 ### 2.1 Pressure coefficient
 
-+ Within the _**functions**_ sub-dictionary, add:  
++ Within the _functions_ sub-dictionary, add:  
 ```c++
 pressureCoefficient
 {
@@ -189,7 +189,7 @@ pressureCoefficient
 ### 2.2 Stanton number
 
 + The _**wallHeatFlux**_ field is required as an input.  
-+ Within the _**functions**_ sub-dictionary, add:  
++ Within the _functions_ sub-dictionary, add:  
 ```c++
 StantonNumber
 {
@@ -205,7 +205,7 @@ StantonNumber
 ### 2.3 Skin-friction coefficient
 
 + The _**wallShearStress**_ field is required as an input.  
-+ Within the _**functions**_ sub-dictionary, add:  
++ Within the _functions_ sub-dictionary, add:  
 ```c++
 frictionCoefficient
 {
@@ -218,7 +218,7 @@ frictionCoefficient
 
 ### 2.4 y+
 
-+ Within the _**functions**_ sub-dictionary, add:  
++ Within the _functions_ sub-dictionary, add:  
 ```c++
 yPlus
 {
