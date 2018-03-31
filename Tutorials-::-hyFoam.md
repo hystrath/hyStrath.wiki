@@ -43,7 +43,7 @@ Axially-symmetric flow-field | Cold hypersonics
 # 3) Lorrain geometry
 
 <p align="center">
-Scramjet flowfield | RAS turbulence modelling  
+Scramjet flow-field | RAS turbulence modelling  
 </p>
 
 + The working directory for the Lorrain geometry case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hyFoam/LorrainStageI).  
