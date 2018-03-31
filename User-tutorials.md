@@ -19,7 +19,7 @@
 
 ### [2) Mach 9.59 HB2 configuration](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam-::-axisymmetricHB2)
 
-### [3) Lorrain geometry](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam#1-lorrain-geometry)
+### [3) Lorrain geometry](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam#3-lorrain-geometry)
 
 
 <div class="paragraph"><p><br>
