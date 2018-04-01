@@ -34,9 +34,9 @@
 
 ### [3) Hypersonic flat plate](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+)  
 
-### [3) Orion capsule, non-reacting (107 km)](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+)  
+### [4) Orion capsule, non-reacting (107 km)](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+)  
 
-### [4) Axially-symmetric blunt cylinder](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+)  
+### [5) Axially-symmetric blunt cylinder](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+)  
 
 
 <div class="paragraph"><p><br>
