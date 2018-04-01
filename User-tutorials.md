@@ -26,17 +26,17 @@
 <br></p></div>
 
 ---  
-## [C. Tutorials :: _dsmcFoam+_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam)  
+## [C. Tutorials :: _dsmcFoam+_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam-)  
 
-### [1) Freespace periodic](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+)  
+### [1) Freespace periodic](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+-)  
 
-### [2) Supersonic corner](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+)  
+### [2) Supersonic corner](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+-)  
 
-### [3) Hypersonic flat plate](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+)  
+### [3) Hypersonic flat plate](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+-)  
 
-### [4) Orion capsule (non-reacting, 107 km altitude)](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+)  
+### [4) Orion capsule (non-reacting, 107 km altitude)](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+-)  
 
-### [5) Axially-symmetric blunt cylinder](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+)  
+### [5) Axially-symmetric blunt cylinder](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+-)  
 
 
 <div class="paragraph"><p><br>
