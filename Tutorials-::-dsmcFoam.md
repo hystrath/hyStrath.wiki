@@ -45,7 +45,7 @@ dsmcFoam+
 
 ---  
 
-# 4) Orion capsule (non-reacting, 107 km altitude)
+# 4) Orion capsule (non-reacting, 107 km)
 
 <p align="center">
 
