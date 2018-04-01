@@ -26,7 +26,7 @@
 <br></p></div>
 
 ---  
-## [C. Tutorials :: _dsmcFoam+_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+)  
+## [C. Tutorials :: _dsmcFoam+_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam)  
 
 ### [1) Freespace periodic](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+)  
 
