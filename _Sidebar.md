@@ -16,4 +16,5 @@
 + [User tutorials](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials)  
   - [_hy2Foam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam)  
   - [_hyFoam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam)  
+  - [_dsmcFoam+_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam-)  
 + [License](https://github.com/vincentcasseau/hyStrath/wiki/License)  
