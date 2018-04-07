@@ -2,6 +2,7 @@
 
 ## 17 Feb 2018: 'Concordia' release, Master branch  
 + CFD upgrade  
++ DSMC update  
 
 ### 5 Dec 2017: 'Cairn' release, Master branch  
 + Introduction of the _dsmcFoam+_ solver  
