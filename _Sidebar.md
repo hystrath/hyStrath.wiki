@@ -2,7 +2,7 @@
 
 + [Home](https://github.com/vincentcasseau/hyStrath/wiki)  
 + [Release history](https://github.com/vincentcasseau/hyStrath/wiki/Release-history)
-+ [Compatibility, Maintenance, Installation & Updates](https://github.com/vincentcasseau/hyStrath/wiki/Compatibility,-Maintenance,-Installation-and-Updates)
++ [Compatibility, Maintenance, Installation & Sync](https://github.com/vincentcasseau/hyStrath/wiki/Compatibility,-Maintenance,-Installation-and-Sync)
 + [Publications](https://github.com/vincentcasseau/hyStrath/wiki/Publications)  
 + [Contributions](https://github.com/vincentcasseau/hyStrath/wiki/Contributions)  
 + [CFD - How-tos](https://github.com/vincentcasseau/hyStrath/wiki/CFD:-How-to)
