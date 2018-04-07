@@ -31,16 +31,29 @@ A 4-month notice will be issued when the **Master** branch is to be upgraded to 
 
 # Installation  
 #### OF-v1612+:  
-+ git clone https://github.com/vincentcasseau/hyStrath.git --branch master --single-branch && cd hyStrath/   
-+ CFD & DSMC: ./install-all.sh $nCPUs > logInstall &
-+ CFD: ./install-CFD.sh $nCPUs > logInstall &
-+ DSMC: ./install-DSMC.sh $nCPUs > logInstall &   
+```sh
+git clone https://github.com/vincentcasseau/hyStrath.git --branch master --single-branch && cd hyStrath/
+```   
++ CFD & DSMC:
+```sh 
+./install-all.sh $nCPUs > logInstall &
+```
++ CFD:
+```sh 
+./install-CFD.sh $nCPUs > logInstall &
+```
++ DSMC:
+```sh 
+./install-DSMC.sh $nCPUs > logInstall &   
+```
  
 where _nCPUs_ is the number of processors to be used during the installation.  
 
 #### OF-2.4.0-MNF, OF-2.4.0, OF-2.3.0:  
-+ git clone https://github.com/vincentcasseau/hyStrath.git --branch OF-2.4.0 --single-branch && cd hyStrath/   
-+ CFD: ./install.sh  
+```sh
+git clone https://github.com/vincentcasseau/hyStrath.git --branch OF-2.4.0 --single-branch && cd hyStrath/  
+./install.sh   
+```
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -49,11 +62,22 @@ where _nCPUs_ is the number of processors to be used during the installation.
 
 # Synchronisation
 #### OF-v1612+:  
-+ git pull origin master   
-+ CFD & DSMC: ./resync-all.sh $nCPUs > logSync &
-+ CFD: ./resync-CFD.sh $nCPUs > logSync &
-+ DSMC: ./resync-DSMC.sh $nCPUs > logSync & 
-
+```sh
+git pull origin master 
+```  
++ CFD & DSMC:
+```sh
+./resync-all.sh $nCPUs > logSync &
+```
++ CFD: 
+```sh
+./resync-CFD.sh $nCPUs > logSync &
+```
++ DSMC: 
+```sh
+./resync-DSMC.sh $nCPUs > logSync & 
+```
+where _nCPUs_ is the number of processors to be used during the installation.  
 
 <div class="paragraph"><p><br>
 <br></p></div>
