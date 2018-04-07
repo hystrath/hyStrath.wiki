@@ -12,6 +12,22 @@
 <div class="paragraph"><p><br>
 <br></p></div>
 
+---  
+
+# Maintenance  
+
+A 4-month notice will be issued when the **Master** branch is to be upgraded to a newer OpenFOAM version.
+
+| OpenFOAM version | _hyStrath_ branch | Release date | Code updates until | Bug fixes until |
+|:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
+| OF-2.4.0-MNF, OF-2.4.0, OF-2.3.0 | OF-2.4.0 | 5 Dec. 2016 | 4 Dec. 2017 | 31 Mar. 2018 |
+| OF-v1612+ | Master | 5 Dec. 2017 | - | - |
+
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
 
 # Installation  
 #### OF-v1612+:  
@@ -29,6 +45,7 @@ where _nCPUs_ is the number of processors to be used during the installation.
 <div class="paragraph"><p><br>
 <br></p></div>
 
+---  
 
 # Synchronisation
 #### OF-v1612+:  
