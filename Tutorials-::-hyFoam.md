@@ -50,11 +50,13 @@ Scramjet flow-field | RAS turbulence modelling
 
 + A description can be found in: J.-J. O.E. Hoste _et al._, 03/2017: [Numerical Modeling and Simulation of Supersonic Flows in Propulsion Systems by Open-Source Solvers](http://eprints.gla.ac.uk/140369/1/140369.pdf)  
 
++ Contributors: Jimmy-John O.E. Hoste, Daniela Puorto, Dr Vincent Casseau
+
 
 <div class="paragraph"><p><br>
 <br></p></div>
 
 ---  
 
-##### Contributors: Dr Vincent Casseau, Jimmy-John O.E. Hoste, Daniel E.R. Espinoza, Daniela Puorto
+##### Contributors: Dr Vincent Casseau
 
