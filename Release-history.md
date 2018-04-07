@@ -6,6 +6,10 @@
 ### 5 Dec 2017: 'Cairn' release, Master branch  
 + Introduction of the _dsmcFoam+_ solver  
 
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
 ---  
 
 #### 13 May 2017: Release 1.1 
@@ -16,13 +20,19 @@
 #### 01 March 2017: First open-source release, version 1.0   
 - source code  
 - tutorials  
-    + hy2Foam  
+    + _hy2Foam_  
         * generic case  
         * 2D axisymmetric blunted cone  
         * 2D planar cylinder  
 - Manuals (deleted in Release 1.1)
 - [Latest conference presentation](https://github.com/vincentcasseau/hyStrath/blob/master/doc/Casseau_Espinoza_2016__Final_Stardust_Conference.pdf) (03 Nov. 2016, Final Stardust Conference at ESA ESTEC)
 
+<div class="paragraph"><p><br>
+<br></p></div>
+
 ---  
 
 #### 05 December 2016: Beta release (version 0.0)
+
+<div class="paragraph"><p><br>
+<br></p></div>
