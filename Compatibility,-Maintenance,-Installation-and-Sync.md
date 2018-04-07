@@ -78,7 +78,7 @@ git pull origin master
 ```sh
 ./resync-DSMC.sh $nCPUs > logSync & 
 ```
-where _nCPUs_ is the number of processors to be used during the installation.  
+where _nCPUs_ is the number of processors to be used during the synchronisation.  
 
 <div class="paragraph"><p><br>
 <br></p></div>
