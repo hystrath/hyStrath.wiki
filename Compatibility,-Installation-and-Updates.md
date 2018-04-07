@@ -1,0 +1,45 @@
+# Compatibility
+
+#### Master branch (CFD and DSMC)  
++ OF-v1612+: https://www.openfoam.com/releases/openfoam-v1612+  
+
+#### OF-2.4.0 branch (CFD only)   
++ OF-2.4.0-MNF: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF  
++ OF-2.4.0: http://openfoam.org/download/2-4-0-ubuntu  
++ OF-2.3.0: http://openfoam.org/download/2-3-0-ubuntu  
+
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+
+# Installation  
+#### OF-v1612+:  
++ git clone https://github.com/vincentcasseau/hyStrath.git --branch master --single-branch && cd hyStrath/   
++ CFD & DSMC: ./install-all.sh $nCPUs > logInstall &
++ CFD: ./install-CFD.sh $nCPUs > logInstall &
++ DSMC: ./install-DSMC.sh $nCPUs > logInstall &   
+ 
+where _nCPUs_ is the number of processors to be used during the installation.  
+
+#### OF-2.4.0-MNF, OF-2.4.0, OF-2.3.0:  
++ git clone https://github.com/vincentcasseau/hyStrath.git --branch OF-2.4.0 --single-branch && cd hyStrath/   
++ CFD: ./install.sh  
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+
+# Synchronisation
+#### OF-v1612+:  
++ git pull origin master   
++ CFD & DSMC: ./resync-all.sh $nCPUs > logSync &
++ CFD: ./resync-CFD.sh $nCPUs > logSync &
++ DSMC: ./resync-DSMC.sh $nCPUs > logSync & 
+
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+
+
