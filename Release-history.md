@@ -18,7 +18,7 @@
 + Fixes and new diffusion models 
 
  
-#### 01 March 2017: First open-source release, version 1.0   
+#### 1 March 2017: First open-source release, version 1.0   
 - source code  
 - tutorials  
     + _hy2Foam_  
@@ -33,7 +33,7 @@
 
 ---  
 
-#### 05 December 2016: Beta release (version 0.0)
+#### 5 December 2016: Beta release (version 0.0)
 
 <div class="paragraph"><p><br>
 <br></p></div>
