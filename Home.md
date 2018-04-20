@@ -4,11 +4,16 @@
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/satelliteMach.png" width="400">
 </p>
 
-#### The _hyStrath_ GitHub repository is hosting the OpenFOAM CFD solvers _hyFoam_ and _hy2Foam_. **_hy_** stands for 'hypersonic' and **_Strath_** for 'wide valley'. The code development was initiated in 2014 at the University of Strathclyde, Glasgow, UK, and was funded by the [Engineering and Physical Sciences Research Council](https://www.epsrc.ac.uk/) (EPSRC) until early 2017.
+#### The _hyStrath_ (literally 'hypersonic valley') GitHub repository is featuring hypersonic and rarefied gas dynamics code developments released under license GPL-3.0. It is the only platform to conjointly host open-source CFD and DSMC codes designed for atmospheric entry analysis.   
+Implementation of the OpenFOAM CFD solvers _hyFoam_ and _hy2Foam_ was initiated in 2014 at the University of Strathclyde, Glasgow, UK, and was funded by the [Engineering and Physical Sciences Research Council](https://www.epsrc.ac.uk/) (EPSRC) until early 2017. A modified version of the _dsmcFoam+_ code was added end of 2017 as part of a European Space Agency project and was funded by [Fluid Gravity Engineering](http://www.fluidgravity.co.uk/fgewebsite/).
 
-<div class="paragraph"><p><br>
-<br></p></div>
+[CFD how-tos](https://github.com/vincentcasseau/hyStrath/wiki/CFD:-How-to) and a [collection of tutorials](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials) of increasing complexity can also be found on _hyStrath_. The platform is meant to be collaborative: if you would like to contribute or use it for educational purposes, then please get in touch.
+
+#### Enquiries: hy2Foam@gmail.com
+
+<br><br>
   
+---  
 <p align="center">
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/hy2FoamLogo.png" width="200">
 </p>
@@ -37,9 +42,9 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 
 ##### Contributors: Dr Vincent Casseau, Daniel E.R. Espinoza and Dr Thomas J. Scanlon
 
-<div class="paragraph"><p><br>
-<br></p></div>
+<br><br>
  
+---  
 <p align="center"> 
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/hyFoamLogo.png" width="190">
 </p>
@@ -53,7 +58,23 @@ solver that is derived from _hy2Foam_. In the latter code, the trans-rotational 
 
 ##### Contributors: Dr Vincent Casseau, Jimmy-John O.E. Hoste and Dr Thomas J. Scanlon
 
-<div class="paragraph"><p><br>
-<br></p></div>
 
-### Enquiries: hy2Foam@gmail.com
+<br><br>
+
+---  
+  
+<p align="center">
+<i><b>dsmcFoam+<\b><\i>
+</p>
+
+_dsmcFoam+_ is a modified version of the direct simulation Monte Carlo solver located at [MicroNanoFlows/OpenFOAM-2.4.0-MNF/tree/devel-craig](https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/tree/devel-craig). The new features are as follows
+
+* improved load balancing feature
+* improved axially-symmetric capability
+* re-arranged 'patch' boundary conditions and addition of the absorption & adsorption/desorption mechanisms
+* measurement of the mean square displacement (thus effective diffusivity) and transit time calculations for porous media computations
+* added capability to run steady normal shock wave computations
+* layer functions for a future hybrid CFD-DSMC code
+* adaptive mesh refinement (AMR) - ongoing  
+
+##### Contributors: Dr Vincent Casseau, Daniel E.R. Espinoza, Dr Craig White and Dr Thomas J. Scanlon 
