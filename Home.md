@@ -34,7 +34,7 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 * transport models: Blottner and Eucken, power law and Eucken, Sutherland and Eucken, constant
 * species diffusion models: Lewis number, generalised Fick's law, SCEBD model, inclusion of the effect of the pressure gradient
 * mixing rules: Wilke, Armaly & Sutton
-* turbulence models (no change made to OF 2.3.0): laminar, k-omega SST, k-Epsilon, Spalart Allmaras
+* turbulence models (no change made to OF-v1612+): laminar, k-omega SST, k-Epsilon, Spalart Allmaras, etc
 * computation of the convective wall heat flux
 * computation of the mean-free-path and the breakdown parameter
 * boundary conditions: Smoluchowski temperature jump and Maxwell velocity slip BCs were adapted. Possibility to gradually increase the inlet flow velocity (rampInlet).
@@ -50,7 +50,7 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 </p>
 
 _hyFoam_ is an open-source computational fluid dynamics (CFD)
-solver that is derived from _hy2Foam_. In the latter code, the trans-rotational and vibro-electronic energy modes are considered to be in thermal equilibrium at all times, thus producing a single-temperature CFD solver. _hyFoam_ has the capability to model the high-speed chemically-reacting environment inside a scramjet. Most of _hy2Foam_ features remain accessible and _hyFoam_ further receives the addition of
+solver that is derived from _hy2Foam_. In the latter code, the trans-rotational and vibro-electronic energy modes are considered to be in thermal equilibrium, thus producing a single-temperature CFD solver. _hyFoam_ has the capability to model the high-speed chemically-reacting environment inside a scramjet. Most of _hy2Foam_ features remain accessible and _hyFoam_ further receives the addition of
 
 * customizable chemistry databases (Evans & Schexnayder 1980, Jachimowski 1992)
 * hydrogen compounds added to the thermochemical database
@@ -67,12 +67,12 @@ solver that is derived from _hy2Foam_. In the latter code, the trans-rotational 
 <i><b>dsmcFoam+<\b><\i>
 </p>
 
-_dsmcFoam+_ is a modified version of the direct simulation Monte Carlo solver located at [MicroNanoFlows/OpenFOAM-2.4.0-MNF/tree/devel-craig](https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/tree/devel-craig). The new features are as follows
+_dsmcFoam+_ is a modified version of the direct simulation Monte Carlo solver located at [MicroNanoFlows/OpenFOAM-2.4.0-MNF/tree/devel-craig](https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/tree/devel-craig). The new features are the following
 
 * improved load balancing feature
 * improved axially-symmetric capability
 * re-arranged 'patch' boundary conditions and addition of the absorption & adsorption/desorption mechanisms
-* measurement of the mean square displacement (thus effective diffusivity) and transit time calculations for porous media computations
+* measurement of the mean square displacement (thus effective diffusivity) and particle transit time calculations for porous media computations
 * added capability to run steady normal shock wave computations
 * layer functions for a future hybrid CFD-DSMC code
 * adaptive mesh refinement (AMR) - ongoing  
