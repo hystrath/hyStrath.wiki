@@ -37,8 +37,9 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 * turbulence models (no change made to OF-v1612+): laminar, k-omega SST, k-Epsilon, Spalart Allmaras, etc
 * computation of the convective wall heat flux
 * computation of the mean-free-path and the breakdown parameter
-* boundary conditions: Smoluchowski temperature jump and Maxwell velocity slip BCs were adapted. Possibility to gradually increase the inlet flow velocity (rampInlet).
-* all dictionaries can be re-read on-the-fly: handy on a high-performance computer.
+* boundary conditions: Smoluchowski temperature jump and Maxwell velocity slip BCs were adapted. Possibility to gradually increase the inlet flow velocity (rampInlet)  
+* all dictionaries can be re-read on-the-fly: handy on a high-performance computer  
+* layer functions for a future hybrid CFD-DSMC code
 
 ##### Contributors: Dr Vincent Casseau, Daniel E.R. Espinoza and Dr Thomas J. Scanlon
 
