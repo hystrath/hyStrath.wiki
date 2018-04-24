@@ -72,7 +72,7 @@ _dsmcFoam+_ is a modified version of the direct simulation Monte Carlo solver lo
 
 * improved load balancing feature
 * improved axially-symmetric capability
-* constant vibrational collision number
+* constant vibrational collision number is an option
 * re-arranged 'patch' boundary conditions and addition of the absorption & adsorption/desorption mechanisms
 * measurement of the mean squared displacement (thus effective diffusivity) and particle transit time for porous media computations
 * added capability to run steady normal shock wave computations
