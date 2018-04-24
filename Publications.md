@@ -18,7 +18,7 @@
 
 ## Journal articles:
   - C. White _et al._, 03/2018: [dsmcFoam+: An OpenFOAM based direct simulation Monte Carlo solver](https://www.sciencedirect.com/science/article/pii/S0010465517303375)  
-  - C. J. Capon _et al._, /2017: [pdFOAM: A PIC-DSMC code for near-Earth plasma-body interactions](https://www.sciencedirect.com/science/article/pii/S0045793017301019?via%3Dihub)
+  - C. J. Capon _et al._, 06/2017: [pdFOAM: A PIC-DSMC code for near-Earth plasma-body interactions](https://www.sciencedirect.com/science/article/pii/S0045793017301019?via%3Dihub)
   - T. J. Scanlon _et al._, 06/2015: [Open-Source Direct Simulation Monte Carlo Chemistry
 Modeling for Hypersonic Flows](https://pdfs.semanticscholar.org/5819/1acfdf18b4c0ca3905b161fb65829aadd89c.pdf)  
   - T. J. Scanlon _et al._, 12/2010: [An open source, parallel DSMC code for rarefied gas flows in arbitrary geometries](https://www.sciencedirect.com/science/article/pii/S0045793010001891?via%3Dihub)  
