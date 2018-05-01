@@ -1,15 +1,19 @@
 # Publications
 
 ## Journal articles:
-  - V. Casseau _et al._, 12/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part Two: Multi-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/45/html)  
-  - V. Casseau _et al._, 10/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part One: Zero-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/34/html)
+  - [*__hy2Foam__*] V. Casseau _et al._, 12/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part Two: Multi-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/45/html)  
+  - [*__hy2Foam__*] V. Casseau _et al._, 10/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part One: Zero-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/34/html)
 
 ## Latest conference papers:
-  - J.-J. O.E. Hoste _et al._, 03/2017: [Numerical Modeling and Simulation of Supersonic Flows in Propulsion Systems by Open-Source Solvers](http://eprints.gla.ac.uk/140369/1/140369.pdf)  
-  - D. E.R. Espinoza _et al._, 07/2016: [An open-source hybrid CFD-DSMC solver for high speed flows](http://strathprints.strath.ac.uk/59955/14/Espinoza_etal_SRGD2016_An_open_source_hybrid_CFD_DSMC_solver_for_high_speed_flows.pdf)  
+  - [*__ARC__*] V. Renato _et al._, 09/2017: [Multi-dimensional Ablation and Thermal Response Program for Martian Entry
+Analysis](https://strathprints.strath.ac.uk/62926/1/Renato_Scanlon_IAC_2017_Multi_dimensional_ablation_and_thermal_response_program_for_Martian_entry_analysis.pdf)
+  - [*__ARC__*] V. Renato _et al._, 06/2017: [Multi-dimensional Ablation and Thermal Response Program for
+Re-entry Analysis](https://pure.strath.ac.uk/portal/files/72079768/Renato_etal_ISTS_2017_Multi_dimensional_ablation_and_thermal_response_program_for_re_entry_analysis.pdf)
+  - [*__hyFoam__*] J.-J. O.E. Hoste _et al._, 03/2017: [Numerical Modeling and Simulation of Supersonic Flows in Propulsion Systems by Open-Source Solvers](http://eprints.gla.ac.uk/140369/1/140369.pdf)  
+  - [*__hy2Foam__*, *__dsmcFoam+__*, *__hyperFoam__*] D. E.R. Espinoza _et al._, 07/2016: [An open-source hybrid CFD-DSMC solver for high speed flows](http://strathprints.strath.ac.uk/59955/14/Espinoza_etal_SRGD2016_An_open_source_hybrid_CFD_DSMC_solver_for_high_speed_flows.pdf)  
 
 ## PhD thesis:
-  - V. Casseau, 07/2017: [An Open-Source CFD Solver for Planetary Entry](https://github.com/vincentcasseau/hyStrath/blob/master/doc/PhDthesis-vincentcasseau.pdf)
+  - [*__hy2Foam__*] V. Casseau, 07/2017: [An Open-Source CFD Solver for Planetary Entry](https://github.com/vincentcasseau/hyStrath/blob/master/doc/PhDthesis-vincentcasseau.pdf)
 
 <br></br>  
 <br></br>  
