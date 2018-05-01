@@ -13,7 +13,7 @@ Re-entry Analysis](https://pure.strath.ac.uk/portal/files/72079768/Renato_etal_I
   - [*__hy2Foam__*, *__dsmcFoam+__*, *__hyperFoam__*] D. E.R. Espinoza _et al._, 07/2016: [An open-source hybrid CFD-DSMC solver for high speed flows](http://strathprints.strath.ac.uk/59955/14/Espinoza_etal_SRGD2016_An_open_source_hybrid_CFD_DSMC_solver_for_high_speed_flows.pdf)  
 
 ## PhD thesis:
-  - [*__hy2Foam__*] V. Casseau, 07/2017: [An Open-Source CFD Solver for Planetary Entry](https://github.com/vincentcasseau/hyStrath/blob/master/doc/PhDthesis-vincentcasseau.pdf)
+  - [*__hyFoam__*, *__hy2Foam__*] V. Casseau, 07/2017: [An Open-Source CFD Solver for Planetary Entry](https://github.com/vincentcasseau/hyStrath/blob/master/doc/PhDthesis-vincentcasseau.pdf)
 
 <br></br>  
 <br></br>  
