@@ -78,5 +78,6 @@ _dsmcFoam+_ is a modified version of the direct simulation Monte Carlo solver lo
 * added capability to run steady normal shock wave computations
 * layer functions for a future hybrid CFD-DSMC code
 * adaptive mesh refinement (AMR) - ongoing  
+* variable time-step method - ongoing  
 
 ##### Contributors: Dr Vincent Casseau, Daniel E.R. Espinoza, Dr Craig White and Dr Thomas J. Scanlon 
