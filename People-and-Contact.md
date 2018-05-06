@@ -10,9 +10,8 @@ Acknowledgements: Dr Rodrigo C. Palharini and Prof Richard E. Brown
   
    
 ### DSMC        
-Current developers: Dr Craig White and Dr Vincent Casseau    
-Contributors: Daniel E.R. Espinoza and Dr Thomas J. Scanlon  
-Acknowledgements: Dr Rodrigo C. Palharini  
+Current developers: Dr Vincent Casseau    
+Contributors: Daniel E.R. Espinoza, Dr Craig White and Dr Thomas J. Scanlon  
 
 <div class="paragraph"><p><br>
 <br></p></div>
