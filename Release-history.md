@@ -5,7 +5,7 @@
 + DSMC update (the new features are listed [here](https://github.com/vincentcasseau/hyStrath/wiki)) 
 
 ### 5 Dec 2017: 'Cairn' release, Master branch  
-+ Introduction of a modified version of the _dsmcFoam+_ solver  
++ Modified _dsmcFoam+_ solver added to the platform 
 
 
 <div class="paragraph"><p><br>
