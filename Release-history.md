@@ -1,11 +1,11 @@
 # Release history
 
 ## 17 Feb 2018: 'Concordia' release, Master branch  
-+ CFD upgrade  
-+ DSMC update  
++ CFD upgrade to OpenFOAM v1612+  
++ DSMC update (the new features are listed [here](https://github.com/vincentcasseau/hyStrath/wiki)) 
 
 ### 5 Dec 2017: 'Cairn' release, Master branch  
-+ Introduction of the _dsmcFoam+_ solver  
++ Introduction of a modified version of the _dsmcFoam+_ solver  
 
 
 <div class="paragraph"><p><br>
@@ -23,7 +23,7 @@
 - tutorials  
     + _hy2Foam_  
         * generic case  
-        * 2D axisymmetric blunted cone  
+        * 2D axially-symmetric blunted cone  
         * 2D planar cylinder  
 - Manuals (deleted in Release 1.1)
 - [Latest conference presentation](https://github.com/vincentcasseau/hyStrath/blob/master/doc/Casseau_Espinoza_2016__Final_Stardust_Conference.pdf) (03 Nov. 2016, Final Stardust Conference at ESA ESTEC)
