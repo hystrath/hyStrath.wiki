@@ -6,4 +6,5 @@ Every contribution is welcome whether that is:
 - an update to a more recent version of OpenFOAM
 - an additional documented tutorial
 - a bug report/fix
+- a correction to be made to the _How-tos_ 
 - etc
