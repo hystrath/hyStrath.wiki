@@ -10,8 +10,11 @@ Acknowledgements: Dr Rodrigo C. Palharini and Prof Richard E. Brown
   
    
 ### DSMC        
-Current developers: Dr Vincent Casseau    
+Current developer: Dr Vincent Casseau    
 Contributors: Daniel E.R. Espinoza, Dr Craig White and Dr Thomas J. Scanlon  
+
+### ARC  
+Lead developer: Dr Viola Renato      
 
 <div class="paragraph"><p><br>
 <br></p></div>
