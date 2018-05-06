@@ -1,7 +1,8 @@
 # Contributions
 
 Every contribution is welcome whether that is:
-- a new/revised library/solver
+- an open-source tool useful for hypersonic / rarefied gas dynamics calculations
+- a new/revised OpenFOAM library/solver
 - an update to a more recent version of OpenFOAM
 - an additional tutorial
 - a bug report/fix
