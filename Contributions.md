@@ -8,3 +8,10 @@ Every contribution is welcome whether that is:
 - a bug report/fix
 - a correction to be made to the _How-tos_ 
 - etc
+
+<br><br>
+## List of contributors
+
++ [R.Tech Engineering](http://rtech-engineering.com/): [Update to OpenFOAM v1706](), 14 May 2018.
+
+<br><br>
