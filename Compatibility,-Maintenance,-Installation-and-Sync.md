@@ -5,6 +5,9 @@ The OpenFOAM versions listed below are the only ones that are supported by this 
 #### Master branch (CFD and DSMC)  
 + OF-v1612+: https://www.openfoam.com/releases/openfoam-v1612+  
 
+#### OF-v1706 branch (CFD and DSMC)  
++ OF-v1706: https://www.openfoam.com/releases/openfoam-v1706  
+
 #### OF-2.4.0 branch (CFD only)   
 + OF-2.4.0-MNF: https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF  
 + OF-2.4.0: http://openfoam.org/download/2-4-0-ubuntu  
@@ -22,7 +25,8 @@ A 4-month notice will be issued when the **Master** branch is to be upgraded to 
 | OpenFOAM version | _hyStrath_ branch | Initial release | Code updates until | Support until |
 |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 | OF-2.4.0-MNF, OF-2.4.0, OF-2.3.0 | OF-2.4.0 | 5 Dec. 2016 | 4 Dec. 2017 | 31 Mar. 2018 |
-| OF-v1612+ | Master | 5 Dec. 2017 | - | - |
+| OF-v1612+ | **Master** | 5 Dec. 2017 | - | - |
+| OF-v1706[*](https://github.com/vincentcasseau/hyStrath/wiki/Contributions#list-of-contributors) | OF-v1706 | 14 May 2018 | - | - |
 
 
 <div class="paragraph"><p><br>
@@ -49,6 +53,12 @@ git clone https://github.com/vincentcasseau/hyStrath.git --branch master --singl
 ```
  
 where _nCPUs_ is the number of processors to be used during the installation.  
+
+#### OF-v1706:  
+```sh
+git clone https://github.com/vincentcasseau/hyStrath.git --branch OF-v1706 --single-branch && cd hyStrath/
+``` 
+Other installation commands are identical to that of the Master branch.
 
 #### OF-2.4.0-MNF, OF-2.4.0, OF-2.3.0:  
 ```sh
@@ -79,6 +89,12 @@ git pull origin master
 ./resync-DSMC.sh nCPUs > logSync & 
 ```
 where _nCPUs_ is the number of processors to be used during the synchronisation.  
+
+#### OF-v1706:  
+```sh
+git pull origin OF-v1706  
+``` 
+Other sync commands are identical to that of the Master branch.
 
 <div class="paragraph"><p><br>
 <br></p></div>
