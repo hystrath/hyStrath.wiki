@@ -14,13 +14,14 @@ Current developer: Dr Vincent Casseau
 Contributors: Daniel E.R. Espinoza, Dr Craig White and Dr Thomas J. Scanlon  
 
 ### ARC  
-Lead developer: Dr Viola Renato      
+Lead developer: Dr Viola Renato 
 
-<div class="paragraph"><p><br>
-<br></p></div>
+### External contributors
+[View more](https://github.com/vincentcasseau/hyStrath/wiki/Contributions#list-of-external-contributors)     
+
+<br><br>
 
 ### Enquiries: hy2Foam@gmail.com  
 ### Consultancy services: [MTS-CFD](https://www.mts-cfd.com/)  
 
-<div class="paragraph"><p><br>
-<br></p></div>
+<br><br>
