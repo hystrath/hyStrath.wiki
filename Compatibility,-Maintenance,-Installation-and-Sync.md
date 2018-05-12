@@ -26,7 +26,7 @@ A 4-month notice will be issued when the **Master** branch is to be upgraded to 
 |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 | OF-2.4.0-MNF, OF-2.4.0, OF-2.3.0 | OF-2.4.0 | 5 Dec. 2016 | 4 Dec. 2017 | 31 Mar. 2018 |
 | OF-v1612+ | **Master** | 5 Dec. 2017 | - | - |
-| OF-v1706[*](https://github.com/vincentcasseau/hyStrath/wiki/Contributions#list-of-contributors) | OF-v1706 | 14 May 2018 | - | - |
+| OF-v1706[*](https://github.com/vincentcasseau/hyStrath/wiki/Contributions#list-of-contributors) | OF-v1706 | 12 May 2018 | - | - |
 
 
 <br><br>
