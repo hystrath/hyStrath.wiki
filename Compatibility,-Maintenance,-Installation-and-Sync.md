@@ -29,8 +29,7 @@ A 4-month notice will be issued when the **Master** branch is to be upgraded to 
 | OF-v1706[*](https://github.com/vincentcasseau/hyStrath/wiki/Contributions#list-of-contributors) | OF-v1706 | 14 May 2018 | - | - |
 
 
-<div class="paragraph"><p><br>
-<br></p></div>
+<br><br>
 
 ---  
 
