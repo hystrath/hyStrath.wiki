@@ -20,14 +20,15 @@ The OpenFOAM versions listed below are the only ones that are supported by this 
 
 # Maintenance  
 
-A 4-month notice will be issued when the **Master** branch is to be upgraded to a newer OpenFOAM version.
+A 4-month notice will be issued when the **Master** branch is to be updated to a newer OpenFOAM version.
 
 | OpenFOAM version | _hyStrath_ branch | Initial release | Code updates until | Support until |
 |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 | OF-2.4.0-MNF, OF-2.4.0, OF-2.3.0 | OF-2.4.0 | 5 Dec. 2016 | 4 Dec. 2017 | 31 Mar. 2018 |
-| OF-v1612+ | **Master** | 5 Dec. 2017 | - | - |
+| OF-v1612+ | **Master** | 5 Dec. 2017 | 15 Sept. 2018 | - |
 | OF-v1706[*](https://github.com/vincentcasseau/hyStrath/wiki/Contributions#list-of-contributors) | OF-v1706 | 12 May 2018 | - | - |
 
+> **The Master branch will be using OF-v1706 on 15 Sept. 2018. A specific branch for the OF-v1612+ version will be created on that day.**
 
 <br><br>
 
