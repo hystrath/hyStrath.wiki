@@ -1,7 +1,7 @@
 # People and Contact
 
 ### _hyStrath_ platform  
-GitHub coordinator: Dr Vincent Casseau  
+GitHub coordinator: Dr Vincent Casseau <a style="text-decoration: none" href="https://uk.linkedin.com/in/vincentcasseau" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>
 
 ### CFD  
 Lead developer: Dr Vincent Casseau    
