@@ -1,4 +1,4 @@
-# People and Contact
+# Contributors
 
 ### _hyStrath_ platform  
 GitHub coordinator: Dr Vincent Casseau <a style="text-decoration: none" href="https://uk.linkedin.com/in/vincentcasseau" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>
@@ -20,6 +20,8 @@ Lead developer: Dr Viola Renato
 [View more](https://github.com/vincentcasseau/hyStrath/wiki/Contributions#list-of-external-contributors)     
 
 <br><br>
+
+# Contact
 
 ### Enquiries: hy2Foam@gmail.com  
 ### Consultancy services: [MTS-CFD](https://www.mts-cfd.com/)  
