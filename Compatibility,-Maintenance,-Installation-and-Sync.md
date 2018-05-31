@@ -28,7 +28,7 @@ A 4-month notice will be issued when the **Master** branch is to be updated to a
 | OF-v1612+ | **Master** | 5 Dec. 2017 | 15 Sept. 2018 | - |
 | OF-v1706[*](https://github.com/vincentcasseau/hyStrath/wiki/Contributions#list-of-contributors) | OF-v1706 | 12 May 2018 | - | - |
 
-> **The Master branch will be using OF-v1706 on 15 Sept. 2018. A specific branch for the OF-v1612+ version will be created on that day.**
+> **The Master branch will be using OF-v1706 from 15 Sept. 2018 onwards. A specific branch for the OF-v1612+ version will be created on that day.**
 
 <br><br>
 
