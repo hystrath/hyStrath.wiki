@@ -107,7 +107,7 @@ Attempt to use rho2ReactionThermo out of temperature range 3197 times during thi
 ## 4) The _hyLight_ switch
 
 The _**hyLight**_ switch located into the _thermophysicalProperties_ dictionary disables some of the code features
-to run a minimalistic version of the solver. For instance, quantities like the Knudsen number will not be calculated at each time-step when this boolean is switched on (even when the set-up of the _transportProperties_ dictionary is telling otherwise). The solution should not be affected by the state of the _hyLight_ switch, only the number of fields to be printed might differ.
+to run a minimalistic version of the solver. For instance, quantities like the Knudsen number or the overall temperature will not be calculated at each time-step when this boolean is switched on (even when the set-up of the _transportProperties_ dictionary is telling otherwise). The solution should not be affected by the state of the _hyLight_ switch, only the number of fields to be printed might differ.
 
 
 <div class="paragraph"><p><br>
