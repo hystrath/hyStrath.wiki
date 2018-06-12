@@ -50,7 +50,7 @@ Scramjet flow-field | RAS turbulence modelling
 
 + A description can be found in: J.-J. O.E. Hoste _et al._, 03/2017: [Numerical Modeling and Simulation of Supersonic Flows in Propulsion Systems by Open-Source Solvers](http://eprints.gla.ac.uk/140369/1/140369.pdf)  
 
-+ See also: [Eilmer3](http://cfcfd.mechmining.uq.edu.au/eilmer3.html), from  Peter Jacobs, Rowan Gollan, Daniel Potter and others (University of Queensland).
++ See also: [Eilmer3](http://cfcfd.mechmining.uq.edu.au/eilmer3.html), from  Dr Peter Jacobs, Dr Rowan Gollan, Dr Daniel Potter and others (University of Queensland).
 
 + Contributors: Jimmy-John O.E. Hoste, Daniela Puorto, Dr Vincent Casseau
 
