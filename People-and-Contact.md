@@ -24,7 +24,7 @@ Lead developer: Dr Viola Renato
 
 # Contact
 
-### Enquiries: hy2Foam@gmail.com  
+### Enquiries: hystrath@gmail.com  
 ### Consultancy services: [MTS-CFD](https://www.mts-cfd.com/)  
 
 <br><br>
