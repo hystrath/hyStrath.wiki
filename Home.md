@@ -9,7 +9,7 @@ Implementation of the OpenFOAM CFD solvers _hyFoam_ and _hy2Foam_ was initiated 
 
 [CFD how-tos](https://github.com/vincentcasseau/hyStrath/wiki/CFD:-How-to) and a [collection of tutorials](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials) of increasing complexity can also be found on _hyStrath_. The platform is meant to be collaborative: if you would like to [contribute](https://github.com/vincentcasseau/hyStrath/wiki/Contributions) or use it for educational purposes, then please get in touch.
 
-#### Enquiries: hy2Foam@gmail.com
+#### Enquiries: hystrath@gmail.com
 
 <br><br>
   
