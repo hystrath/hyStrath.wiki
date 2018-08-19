@@ -6,7 +6,7 @@ GitHub coordinator: Dr Vincent Casseau <a style="text-decoration: none" href="ht
 
 ### CFD  
 Lead developer: Dr Vincent Casseau    
-Contributors: Daniel E.R. Espinoza, Jimmy-John O.E. Hoste and Dr Thomas J. Scanlon              
+Contributors: Daniel E.R. Espinoza, Dr Jimmy-John O.E. Hoste and Dr Thomas J. Scanlon              
 Acknowledgements: Dr Rodrigo C. Palharini and Prof Richard E. Brown
   
    
