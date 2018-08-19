@@ -1,3 +1,19 @@
+# How to cite our work
+
+You should cite the [publication(s)](https://github.com/vincentcasseau/hyStrath/wiki/Publications#publications) related to the solver you are using __and__ make a reference to this website:  
+```
+@MISC{Github_hyStrath,  
+title = {Github repository of the hyStrath platform},  
+month = {MM},  
+year = {YYYY},  
+note = {Release `Concordia', commit <commit tag>},
+howpublished={\url{https://github.com/vincentcasseau/hyStrath/}}  
+} 
+```
+
+<br></br>  
+<br></br>  
+
 # Publications
 
 ## Journal articles:
