@@ -41,7 +41,7 @@ Re-entry Analysis](https://pure.strath.ac.uk/portal/files/72079768/Renato_etal_I
   - C. J. Capon _et al._, 06/2017: [pdFOAM: A PIC-DSMC code for near-Earth plasma-body interactions](http://eprints.gla.ac.uk/138700/7/138700.pdf)
   - T. J. Scanlon _et al._, 06/2015: [Open-Source Direct Simulation Monte Carlo Chemistry
 Modeling for Hypersonic Flows](https://pdfs.semanticscholar.org/5819/1acfdf18b4c0ca3905b161fb65829aadd89c.pdf)  
-  - T. J. Scanlon _et al._, 12/2010: [An open source, parallel DSMC code for rarefied gas flows in arbitrary geometries](https://www.sciencedirect.com/science/article/pii/S0045793010001891?via%3Dihub)  
+  - T. J. Scanlon _et al._, 12/2010: [An open source, parallel DSMC code for rarefied gas flows in arbitrary geometries](https://www.research.ed.ac.uk/portal/files/17079048/ScanlonEtAlCandF2010.pdf)  
 
 <br></br>  
 
