@@ -37,7 +37,7 @@ Re-entry Analysis](https://pure.strath.ac.uk/portal/files/72079768/Renato_etal_I
 # Other relevant publications
 
 ## Journal articles:
-  - C. White _et al._, 03/2018: [dsmcFoam+: An OpenFOAM based direct simulation Monte Carlo solver](https://www.sciencedirect.com/science/article/pii/S0010465517303375)  
+  - C. White _et al._, 03/2018: [dsmcFoam+: An OpenFOAM based direct simulation Monte Carlo solver](https://pure.strath.ac.uk/portal/files/81235392/White_etal_CPC_2017_an_OpenFOAM_based_direct_simulation_Monte_Carlo_solver.pdf)  
   - C. J. Capon _et al._, 06/2017: [pdFOAM: A PIC-DSMC code for near-Earth plasma-body interactions](http://eprints.gla.ac.uk/138700/7/138700.pdf)
   - T. J. Scanlon _et al._, 06/2015: [Open-Source Direct Simulation Monte Carlo Chemistry
 Modeling for Hypersonic Flows](https://pdfs.semanticscholar.org/5819/1acfdf18b4c0ca3905b161fb65829aadd89c.pdf)  
