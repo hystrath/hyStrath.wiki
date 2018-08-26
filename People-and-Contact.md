@@ -47,6 +47,15 @@ _Lead developer_:
 
 # Contact
 
-## Enquiries: hystrath@gmail.com    
+**Enquiries: hystrath@gmail.com**    
+
+This e-mail address may be used if  
+1. you would like to [contribute](https://github.com/vincentcasseau/hyStrath/wiki/Contributions)
+2. you would like to use the hyStrath platform for educational purposes
+3. you need support in the form of consulting services   
+
+This e-mail address should not be used to
+1. report bugs, the [Issues](https://github.com/vincentcasseau/hyStrath/issues) page is there for this purpose  
+2. seek for free OpenFOAM advice
 
 <br><br>
