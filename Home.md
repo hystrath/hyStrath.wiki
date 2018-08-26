@@ -57,7 +57,7 @@ solver that is derived from _hy2Foam_. In the latter code, the trans-rotational 
 * hydrogen compounds added to the thermochemical database
 * transport models: CEA2 (Chemical Equilibrium with Applications, NASA)
 
-##### Contributors: Dr Vincent Casseau, Jimmy-John O.E. Hoste and Dr Thomas J. Scanlon
+##### Contributors: Dr Vincent Casseau, Dr Jimmy-John O.E. Hoste and Dr Thomas J. Scanlon
 
 
 <br><br>
