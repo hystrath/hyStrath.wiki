@@ -14,7 +14,7 @@ Every contribution is welcome whether that is:
 ---  
 ## List of external contributors
 
-| Contributor | _hyStrath_ branch | Contribution | Initial release |  
+| Contributor | _hyStrath_ branch | Contribution | Date |  
 |:-------------:|:-------------:|:-------------:|:-------------:|
 | [R.Tech Engineering](http://rtech-engineering.com/) | OF-v1706 | [Update to OpenFOAM v1706](https://github.com/vincentcasseau/hyStrath/wiki/Compatibility,-Maintenance,-Installation-and-Sync#maintenance), v1706 branch created | 12 May 2018 |
 
