@@ -52,7 +52,7 @@ Scramjet flow-field | RAS turbulence modelling
 
 + See also: [Eilmer3](http://cfcfd.mechmining.uq.edu.au/eilmer3.html), from  Dr Peter Jacobs, Dr Rowan Gollan, Dr Daniel Potter and others (University of Queensland).
 
-+ Contributors: Jimmy-John O.E. Hoste, Daniela Puorto, Dr Vincent Casseau
++ Contributors: Dr Jimmy-John O.E. Hoste, Daniela Puorto, Dr Vincent Casseau
 
 
 <div class="paragraph"><p><br>
