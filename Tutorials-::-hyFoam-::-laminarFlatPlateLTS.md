@@ -81,4 +81,4 @@
 
 ---  
 
-##### Contributors: Jimmy-John O.E. Hoste, Daniel E.R. Espinoza, Dr Vincent Casseau
+##### Contributors: Dr Jimmy-John O.E. Hoste, Daniel E.R. Espinoza, Dr Vincent Casseau
