@@ -55,10 +55,5 @@ Scramjet flow-field | RAS turbulence modelling
 + Contributors: Dr Jimmy-John O.E. Hoste, Daniela Puorto, Dr Vincent Casseau
 
 
-<div class="paragraph"><p><br>
-<br></p></div>
-
----  
-
-##### Contributors: Dr Vincent Casseau
+<br>
 
