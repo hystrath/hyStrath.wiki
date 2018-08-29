@@ -2,13 +2,10 @@
 
 The OpenFOAM versions listed below are the only ones that are supported by this platform.  
 
-#### Master branch (CFD & DSMC modules)  
-+ OF-v1612+: https://www.openfoam.com/releases/openfoam-v1612+  (soon OF-v1706)
+#### Master branch  
++ OF-v1706: https://www.openfoam.com/releases/openfoam-v1706  
 
-#### OF-v1706 branch (CFD & DSMC modules)  
-+ OF-v1706: https://www.openfoam.com/releases/openfoam-v1706  (soon Master)
-
-#### OF-v1612+ branch (CFD & DSMC modules)  
+#### OF-v1612+ branch  
 + OF-v1612+: https://www.openfoam.com/releases/openfoam-v1612+ 
 
 #### OF-2.4.0 branch (CFD module)   
@@ -37,7 +34,7 @@ The OpenFOAM versions listed below are the only ones that are supported by this 
 # Installation  
 #### OF-v1706    
 ```sh
-git clone https://github.com/vincentcasseau/hyStrath.git --branch OF-v1706 --single-branch && cd hyStrath/
+git clone https://github.com/vincentcasseau/hyStrath.git --branch master --single-branch && cd hyStrath/
 ```
 + CFD & DSMC:
 ```sh 
@@ -61,7 +58,7 @@ where 8 is the number of processors to be used during the installation.
 git clone https://github.com/vincentcasseau/hyStrath.git --branch OF-v1612+ --single-branch && cd hyStrath/
 ```   
 
-Other installation commands are identical to that of the OF-v1706 branch.
+Other installation commands are identical to that of the master branch.
 
 #### OF-2.4.0-MNF, OF-2.4.0, OF-2.3.0    
 ```sh
@@ -76,7 +73,7 @@ git clone https://github.com/vincentcasseau/hyStrath.git --branch OF-2.4.0 --sin
 # Synchronisation
 #### OF-v1706    
 ```sh
-git pull origin OF-v1706  
+git pull origin master  
 ``` 
 + CFD & DSMC:
 ```sh
@@ -98,7 +95,7 @@ git pull origin OF-v1706
 git pull origin OF-v1612+ 
 ```  
 
-Other sync commands are identical to that of the OF-v1706 branch.
+Other sync commands are identical to that of the master branch.
 
 <br>
 
