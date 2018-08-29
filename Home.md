@@ -41,7 +41,6 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 * all dictionaries can be re-read on-the-fly: handy on a high-performance computer  
 * layer functions for a future hybrid CFD-DSMC code
 
-##### Contributors: Dr Vincent Casseau, Daniel E.R. Espinoza and Dr Thomas J. Scanlon
 
 <br><br>
  
@@ -55,9 +54,7 @@ solver that is derived from _hy2Foam_. In the latter code, the trans-rotational 
 
 * customizable chemistry databases (Evans & Schexnayder 1980, Jachimowski 1992)
 * hydrogen compounds added to the thermochemical database
-* transport models: CEA2 (Chemical Equilibrium with Applications, NASA)
-
-##### Contributors: Dr Vincent Casseau, Dr Jimmy-John O.E. Hoste and Dr Thomas J. Scanlon
+* transport models: CEA2 (Chemical Equilibrium with Applications, NASA
 
 
 <br><br>
@@ -79,5 +76,3 @@ _dsmcFoam+_ is a modified version of the direct simulation Monte Carlo solver lo
 * layer functions for a future hybrid CFD-DSMC code
 * adaptive mesh refinement (AMR) - ongoing  
 * variable time-step method - ongoing  
-
-##### Contributors: Dr Vincent Casseau, Daniel E.R. Espinoza, Dr Craig White and Dr Thomas J. Scanlon 
