@@ -5,8 +5,8 @@ Every contribution is welcome whether that is:
 - a new/revised OpenFOAM library/solver
 - an update to a more recent version of OpenFOAM
 - an additional documented tutorial
-- a bug report/fix
-- a correction to be made to the _How-tos_ 
+- a bug report/fix, using the [Issues](https://github.com/vincentcasseau/hyStrath/issues) page
+- an addition to be made to the _How-tos_ 
 - etc
 
 <br><br>
