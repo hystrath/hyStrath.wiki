@@ -42,18 +42,18 @@ git clone https://github.com/vincentcasseau/hyStrath.git --branch OF-v1706 --sin
 ```
 + CFD & DSMC:
 ```sh 
-./install-all.sh nCPUs > logInstall 2>&1 &
+./install-all.sh 8 > logInstall 2>&1 &
 ```
 + CFD:
 ```sh 
-./install-CFD.sh nCPUs > logInstall 2>&1 &
+./install-CFD.sh 8 > logInstall 2>&1 &
 ```
 + DSMC:
 ```sh 
-./install-DSMC.sh nCPUs > logInstall 2>&1 &   
+./install-DSMC.sh 8 > logInstall 2>&1 &   
 ```
  
-where _nCPUs_ is the number of processors to be used during the installation.
+where 8 is the number of processors to be used during the installation.
 
 <br>
 
@@ -81,18 +81,16 @@ git pull origin OF-v1706
 ``` 
 + CFD & DSMC:
 ```sh
-./resync-all.sh nCPUs > logSync 2>&1 &
+./resync-all.sh 8 > logSync 2>&1 &
 ```
 + CFD: 
 ```sh
-./resync-CFD.sh nCPUs > logSync 2>&1 &
+./resync-CFD.sh 8 > logSync 2>&1 &
 ```
 + DSMC: 
 ```sh
-./resync-DSMC.sh nCPUs > logSync 2>&1 & 
+./resync-DSMC.sh 8 > logSync 2>&1 & 
 ```
-
-where _nCPUs_ is the number of processors to be used during the synchronisation. 
 
 <br>   
 
