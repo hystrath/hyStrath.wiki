@@ -1,15 +1,18 @@
 # Release history
 
-## 17 Feb 2018: 'Concordia' release, Master branch  
+## 29 Aug 2018: 'Concordia' release, Master branch  
++ Master branch ported to OpenFOAM v1706   
++ Minor DSMC corrections  
++ CFD and DSMC rearrangements for future integration of the hybrid solver  
+
+### 17 Feb 2018: 'Concordia' release, Master branch  
 + CFD upgrade to OpenFOAM v1612+  
 + DSMC update (the new features are listed [here](https://github.com/vincentcasseau/hyStrath/wiki)) 
 
 ### 5 Dec 2017: 'Cairn' release, Master branch  
 + Modified _dsmcFoam+_ solver added to the platform 
 
-
-<div class="paragraph"><p><br>
-<br></p></div>
+<br>
 
 ---  
 
@@ -28,12 +31,10 @@
 - Manuals (deleted in Release 1.1)
 - [Latest conference presentation](https://github.com/vincentcasseau/hyStrath/blob/master/doc/Casseau_Espinoza_2016__Final_Stardust_Conference.pdf) (03 Nov. 2016, Final Stardust Conference at ESA ESTEC)
 
-<div class="paragraph"><p><br>
-<br></p></div>
+<br>
 
 ---  
 
 #### 5 December 2016: Beta release (version 0.0)
 
-<div class="paragraph"><p><br>
-<br></p></div>
+<br>
