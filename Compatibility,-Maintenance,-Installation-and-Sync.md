@@ -76,7 +76,7 @@ git clone https://github.com/vincentcasseau/hyStrath.git --branch master --singl
 ./install-DSMC.sh 8 > logInstall 2>&1 &   
 ```
  
-where 8 is the number of processors to be used during the installation.
+where _8_ is the number of processors to be used during the installation.
 
 <br>
 
