@@ -22,8 +22,6 @@ The OpenFOAM versions listed below are the only ones that are supported by this 
 
 # Maintenance  
 
-A 4-month notice will be issued when the **Master** branch is to be updated to a newer OpenFOAM version.
-
 | OpenFOAM version | _hyStrath_ branch | Initial release | Code updates until | Support until |
 |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 | OF-2.4.0-MNF, OF-2.4.0, OF-2.3.0 | OF-2.4.0 | 5 Dec. 2016 | 4 Dec. 2017 | 31 Mar. 2018 |
