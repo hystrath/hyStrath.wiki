@@ -2,8 +2,8 @@
 
 ## _hyStrath_ platform  
 _GitHub coordinator_:  
-* **Dr Vincent Casseau** <a style="text-decoration: none" href="https://uk.linkedin.com/in/vincentcasseau" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>
-<a style="text-decoration: none" href="https://www.researchgate.net/profile/Vincent_Casseau" target="_blank"><img src="https://www.wur.nl/upload_mm/2/8/5/9f59698c-e156-4f33-9520-405cb7f4d9c6_researchgate_56f72ad6_490x330.png" alt="ResearchGate profile" width="22"></a>, Freelancer
+* **Dr Vincent Casseau**, Freelancer &nbsp; <a style="text-decoration: none" href="https://uk.linkedin.com/in/vincentcasseau" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a> 
+<a style="text-decoration: none" href="https://www.researchgate.net/profile/Vincent_Casseau" target="_blank"><img src="https://www.wur.nl/upload_mm/2/8/5/9f59698c-e156-4f33-9520-405cb7f4d9c6_researchgate_56f72ad6_490x330.png" alt="ResearchGate profile" width="22"></a>  
 
 <br>
 
@@ -12,14 +12,19 @@ _Lead developer_:
 * **Dr Vincent Casseau**  
 
 _Contributors_:  
-* **Daniel E.R. Espinoza**, PhD student at the [University of Strathclyde](https://www.strath.ac.uk/)  
-* **Dr Jimmy-John O.E. Hoste**, Research Associate at [DLR Göttingen](https://www.dlr.de/dlr/en/desktopdefault.aspx/tabid-10256)  
-* **Dr Thomas J. Scanlon** BEng PhD CEng MIMechE, Lead Consultant at [MTS-CFD](https://www.mts-cfd.com/) 
-* **Dr Richard E. Brown** CEng FIMechE FRAeS, Specialist Mathematical Modeller at [Sophrodyne Ltd](http://www.sophrodyne.com/)  
+* **Daniel E.R. Espinoza**, PhD student at the [University of Strathclyde](https://www.strath.ac.uk/) &nbsp;
+<a style="text-decoration: none" href="https://www.linkedin.com/in/daniel-espinoza-52862452/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>  
+* **Dr Jimmy-John O.E. Hoste**, Research Associate at [DLR Göttingen](https://www.dlr.de/dlr/en/desktopdefault.aspx/tabid-10256) &nbsp;
+<a style="text-decoration: none" href="https://www.linkedin.com/in/jimmy-john-hoste-17278644/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>   
+* **Dr Thomas J. Scanlon** BEng PhD CEng MIMechE, Lead Consultant at [MTS-CFD](https://www.mts-cfd.com/) &nbsp;
+<a style="text-decoration: none" href="https://www.researchgate.net/profile/Thomas_Scanlon" target="_blank"><img src="https://www.wur.nl/upload_mm/2/8/5/9f59698c-e156-4f33-9520-405cb7f4d9c6_researchgate_56f72ad6_490x330.png" alt="ResearchGate profile" width="22"></a>  
+* **Dr Richard E. Brown** CEng FIMechE FRAeS, Specialist Mathematical Modeller at [Sophrodyne Ltd](http://www.sophrodyne.com/) &nbsp;
+<a style="text-decoration: none" href="https://www.linkedin.com/in/richard-brown-05520726/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>  
 
 _Acknowledgements_:  
-* **Dr Rodrigo C. Palharini**, Postdoctoral Research Fellow in the [Institute of Aeronautics and Space](http://www.iae.cta.br/), Brazilian Air Force  
-
+* **Dr Rodrigo C. Palharini**, Postdoctoral Research Fellow in the [Institute of Aeronautics and Space](http://www.iae.cta.br/), Brazilian Air Force &nbsp;
+<a style="text-decoration: none" href="https://www.linkedin.com/in/rodrigo-palharini-59316775/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a> 
+<a style="text-decoration: none" href="https://www.researchgate.net/profile/Rodrigo_Palharini" target="_blank"><img src="https://www.wur.nl/upload_mm/2/8/5/9f59698c-e156-4f33-9520-405cb7f4d9c6_researchgate_56f72ad6_490x330.png" alt="ResearchGate profile" width="22"></a>  
 
 <br>
    
@@ -36,7 +41,8 @@ _Contributors_:
 
 ## ARC  
 _Lead developer_: 
-* **Dr Viola Renato**
+* **Dr Viola Renato** &nbsp;
+<a style="text-decoration: none" href="https://www.linkedin.com/in/viola-renato-bbbb18102/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>  
 
 <br>   
 
