@@ -23,7 +23,7 @@ The OpenFOAM versions listed below are the only ones that are supported by this 
 |:-------------:|:-------------:|:-------------:|:-------------:|:-------------:|
 | OF-2.4.0-MNF, OF-2.4.0, OF-2.3.0 | OF-2.4.0 | 5 Dec. 2016 | 4 Dec. 2017 | 31 Mar. 2018 |
 | OF-v1612+ | OF-v1612+ | 5 Dec. 2017 | 31 Aug. 2018 |   |
-| OF-v1706[*](https://github.com/vincentcasseau/hyStrath/wiki/Contributions#list-of-contributors) | OF-v1706 | 12 May 2018 |   |   |
+| OF-v1706[*](https://github.com/vincentcasseau/hyStrath/wiki/Contributions#list-of-contributors) | OF-v1706 | 12 May 2018 | 29 Aug. 2018 <br> Merged with **Master**  |   |
 | OF-v1706 | **Master** |   |   |   |
 
 
