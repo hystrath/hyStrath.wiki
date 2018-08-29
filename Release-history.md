@@ -1,7 +1,8 @@
 # Release history
 
 ## 29 Aug 2018: 'Concordia' release, Master branch  
-+ Master branch ported to OpenFOAM v1706   
++ Master branch ported to OpenFOAM v1706  
++ OF-v1706 branch deleted as a result   
 + Minor DSMC corrections  
 + CFD and DSMC rearrangements for future integration of the hybrid solver  
 
