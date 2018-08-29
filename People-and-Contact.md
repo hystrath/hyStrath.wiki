@@ -7,7 +7,7 @@ _GitHub coordinator_:
 
 <br>
 
-## CFD  
+## CFD module &nbsp;—&nbsp; __*hyFoam*__, __*hy2Foam*__  
 _Lead developer_:   
 * **Dr Vincent Casseau**  
 
@@ -29,7 +29,7 @@ _Acknowledgements_:
 
 <br>
    
-## DSMC        
+## DSMC module &nbsp;—&nbsp; __*dsmcFoam+*__        
 _Current developer_: 
 * **Dr Vincent Casseau**   
  
