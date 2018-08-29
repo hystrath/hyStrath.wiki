@@ -50,7 +50,7 @@ _Lead developer_:
 <br>   
 
 ## External contributors
-[View more](https://github.com/vincentcasseau/hyStrath/wiki/Contributions#list-of-external-contributors)     
+**[View more](https://github.com/vincentcasseau/hyStrath/wiki/Contributions#list-of-external-contributors)**   
 
 <br><br>
 
