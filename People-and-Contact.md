@@ -42,7 +42,7 @@ _Contributors_:
 
 <br>
 
-## Ablation module &nbsp;—&nbsp; ARC  
+## Ablation module &nbsp;—&nbsp; __*ARC*__  
 _Lead developer_: 
 * **Dr Viola Renato** &nbsp;
 <a style="text-decoration: none" href="https://www.linkedin.com/in/viola-renato-bbbb18102/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>  
