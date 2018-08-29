@@ -52,11 +52,5 @@ Hypervelocity flow | Thermal non-equilibrium | Chemically reacting flow
 
 + [View more](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam-::-2D-Cylinder)
 
-<div class="paragraph"><p><br>
-<br></p></div>
 
-
----  
-
-##### Contributor: Dr Vincent Casseau
-
+<br>
