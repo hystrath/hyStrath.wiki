@@ -66,9 +66,5 @@ dsmcFoam+
 
 + The working directory for the axially-symmetric blunt cylinder case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/dsmcFoam%2B/axisymmetricBluntCylinder).  
 
-<div class="paragraph"><p><br>
-<br></p></div>
 
----  
-
-##### Contributors: Dr Craig White and Dr Vincent Casseau
+<br>
