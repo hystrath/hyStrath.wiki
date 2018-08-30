@@ -17,19 +17,19 @@ howpublished={\url{https://github.com/vincentcasseau/hyStrath/}}
 # Publications
 
 ## Journal articles:
-  - [*__hy2Foam__*] V. Casseau _et al._, 12/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part Two: Multi-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/45/html)  
-  - [*__hy2Foam__*] V. Casseau _et al._, 10/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part One: Zero-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/34/html)
+  - [*__hy2Foam__*] &nbsp; V. Casseau _et al._, 12/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part Two: Multi-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/45/html)  
+  - [*__hy2Foam__*] &nbsp; V. Casseau _et al._, 10/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part One: Zero-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/34/html)
 
 ## Latest conference papers:
-  - [*__ARC__*] V. Renato _et al._, 09/2017: [Multi-dimensional Ablation and Thermal Response Program for Martian Entry
+  - [*__ARC__*] &nbsp; V. Renato _et al._, 09/2017: [Multi-dimensional Ablation and Thermal Response Program for Martian Entry
 Analysis](https://strathprints.strath.ac.uk/62926/1/Renato_Scanlon_IAC_2017_Multi_dimensional_ablation_and_thermal_response_program_for_Martian_entry_analysis.pdf)
-  - [*__ARC__*] V. Renato _et al._, 06/2017: [Multi-dimensional Ablation and Thermal Response Program for
+  - [*__ARC__*] &nbsp; V. Renato _et al._, 06/2017: [Multi-dimensional Ablation and Thermal Response Program for
 Re-entry Analysis](https://pure.strath.ac.uk/portal/files/72079768/Renato_etal_ISTS_2017_Multi_dimensional_ablation_and_thermal_response_program_for_re_entry_analysis.pdf)
-  - [*__hyFoam__*] J.-J. O.E. Hoste _et al._, 03/2017: [Numerical Modeling and Simulation of Supersonic Flows in Propulsion Systems by Open-Source Solvers](http://eprints.gla.ac.uk/140369/1/140369.pdf)  
-  - [*__hy2Foam__*, *__dsmcFoam+__*, *__hyperFoam__*] D. E.R. Espinoza _et al._, 07/2016: [An open-source hybrid CFD-DSMC solver for high speed flows](http://strathprints.strath.ac.uk/59955/14/Espinoza_etal_SRGD2016_An_open_source_hybrid_CFD_DSMC_solver_for_high_speed_flows.pdf)  
+  - [*__hyFoam__*] &nbsp; J.-J. O.E. Hoste _et al._, 03/2017: [Numerical Modeling and Simulation of Supersonic Flows in Propulsion Systems by Open-Source Solvers](http://eprints.gla.ac.uk/140369/1/140369.pdf)  
+  - [*__hy2Foam__*, *__dsmcFoam+__*, *__hyperFoam__*] &nbsp; D. E.R. Espinoza _et al._, 07/2016: [An open-source hybrid CFD-DSMC solver for high speed flows](http://strathprints.strath.ac.uk/59955/14/Espinoza_etal_SRGD2016_An_open_source_hybrid_CFD_DSMC_solver_for_high_speed_flows.pdf)  
 
-## PhD thesis:
-  - [*__hyFoam__*, *__hy2Foam__*] V. Casseau, 07/2017: [An Open-Source CFD Solver for Planetary Entry](https://github.com/vincentcasseau/hyStrath/blob/master/doc/PhDthesis-vincentcasseau.pdf)
+## PhD theses:
+  - [*__hyFoam__*, *__hy2Foam__*] &nbsp; V. Casseau, 07/2017: [An Open-Source CFD Solver for Planetary Entry](https://github.com/vincentcasseau/hyStrath/blob/master/doc/PhDthesis-vincentcasseau.pdf)
 
 <br></br>  
 <br></br>  
@@ -37,12 +37,14 @@ Re-entry Analysis](https://pure.strath.ac.uk/portal/files/72079768/Renato_etal_I
 # Other relevant publications
 
 ## Journal articles:
-  - C. White _et al._, 03/2018: [dsmcFoam+: An OpenFOAM based direct simulation Monte Carlo solver](https://pure.strath.ac.uk/portal/files/81235392/White_etal_CPC_2017_an_OpenFOAM_based_direct_simulation_Monte_Carlo_solver.pdf)  
-  - C. J. Capon _et al._, 06/2017: [pdFOAM: A PIC-DSMC code for near-Earth plasma-body interactions](http://eprints.gla.ac.uk/138700/7/138700.pdf)
-  - T. J. Scanlon _et al._, 06/2015: [Open-Source Direct Simulation Monte Carlo Chemistry
+  - [*__dsmcFoam+__*] &nbsp; C. White _et al._, 03/2018: [dsmcFoam+: An OpenFOAM based direct simulation Monte Carlo solver](https://pure.strath.ac.uk/portal/files/81235392/White_etal_CPC_2017_an_OpenFOAM_based_direct_simulation_Monte_Carlo_solver.pdf)  
+  - [*__pdFoam__*] &nbsp; C. J. Capon _et al._, 06/2017: [pdFOAM: A PIC-DSMC code for near-Earth plasma-body interactions](http://eprints.gla.ac.uk/138700/7/138700.pdf)
+  - [*__dsmcFoam__*] &nbsp; T. J. Scanlon _et al._, 06/2015: [Open-Source Direct Simulation Monte Carlo Chemistry
 Modeling for Hypersonic Flows](https://pdfs.semanticscholar.org/5819/1acfdf18b4c0ca3905b161fb65829aadd89c.pdf)  
-  - T. J. Scanlon _et al._, 12/2010: [An open source, parallel DSMC code for rarefied gas flows in arbitrary geometries](https://www.research.ed.ac.uk/portal/files/17079048/ScanlonEtAlCandF2010.pdf)  
+  - [*__dsmcFoam__*] &nbsp; T. J. Scanlon _et al._, 12/2010: [An open source, parallel DSMC code for rarefied gas flows in arbitrary geometries](https://www.research.ed.ac.uk/portal/files/17079048/ScanlonEtAlCandF2010.pdf)  
 
-<br></br>  
+## PhD theses:  
+  - [*__Eilmer 3__*, *__Eilmer 4__*] &nbsp; J.-J. O.E. Hoste, 08/2018: [Scramjet Combustion Modeling using Eddy Dissipation Model](https://github.com/vincentcasseau/hyStrath/blob/master/doc/PhDthesis-jimmyjohnhoste.pdf)  
+[Eilmer3](http://cfcfd.mechmining.uq.edu.au/eilmer3.html) is a research and educational simulation code for 2D and 3D gas dynamics designed by  Dr Peter Jacobs, Dr Rowan Gollan, Dr Daniel Potter and others (University of Queensland, Australia). See also the [tutorial case available on hyStrath](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam#3-lorrain-geometry) that uses *__hyFoam__*.
 
-
+<br> 
