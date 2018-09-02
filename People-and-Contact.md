@@ -38,7 +38,6 @@ _Contributors_:
 * **Dr Rodrigo C. Palharini**  
 * **Dr Craig White**, Lecturer in Aerospace Sciences at the [University of Glasgow](https://www.gla.ac.uk/schools/engineering/staff/craigwhite/)  
 * **Dr Thomas J. Scanlon**  
-* **[the Micro & Nano Flows Group](http://www.micronanoflows.ac.uk/)**
 
 <br>
 
@@ -50,6 +49,10 @@ _Lead developer_:
 <br>   
 
 ## External contributors
+
+* the Micro & Nano Flows Group  
+* R.Tech Engineering  
+
 **[View more](https://github.com/vincentcasseau/hyStrath/wiki/Contributions#list-of-external-contributors)**   
 
 <br><br>
