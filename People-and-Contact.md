@@ -62,7 +62,7 @@ _Contributors_:
 
 #### PIC-DSMC  
 _Lead developer_:  
-* **Dr Christopher Capon**, Research Associate at [UNSW Canberra Space](https://www.unsw.adfa.edu.au/space-research/mr-christopher-capon) &nbsp; <a style="text-decoration: none" href="https://www.linkedin.com/in/c-capon/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a> 
+* **Dr Christopher J. Capon**, Research Associate at [UNSW Canberra Space](https://www.unsw.adfa.edu.au/space-research/mr-christopher-capon) &nbsp; <a style="text-decoration: none" href="https://www.linkedin.com/in/c-capon/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a> 
 
 _Contributors_:  
 * **Prof Russell R. Boyce**, Chair for Space Engineering at [UNSW Canberra Space](https://research.unsw.edu.au/people/professor-russell-robert-boyce)  
