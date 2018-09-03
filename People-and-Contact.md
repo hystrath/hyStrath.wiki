@@ -37,13 +37,13 @@ _Lead developer_:
 <br> 
    
 ## DSMC module &nbsp;—&nbsp; __*dsmcFoam+*__        
-_Current developer_: 
-* **Dr Vincent Casseau**   
+_Current developers_: 
+* **Dr Vincent Casseau**  
+* **Daniel E.R. Espinoza** 
+* **Dr Craig White**, Lecturer in Aerospace Sciences at the [University of Glasgow](https://www.gla.ac.uk/schools/engineering/staff/craigwhite/) 
  
 _Contributors_:  
-* **Daniel E.R. Espinoza**   
 * **Dr Rodrigo C. Palharini**  
-* **Dr Craig White**, Lecturer in Aerospace Sciences at the [University of Glasgow](https://www.gla.ac.uk/schools/engineering/staff/craigwhite/)  
 * **Dr Thomas J. Scanlon**  
 * **Dr Richard E. Brown**  
 
