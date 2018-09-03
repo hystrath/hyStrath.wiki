@@ -28,6 +28,13 @@ _Acknowledgements_:
 <a style="text-decoration: none" href="https://www.researchgate.net/profile/Rodrigo_Palharini" target="_blank"><img src="https://www.wur.nl/upload_mm/2/8/5/9f59698c-e156-4f33-9520-405cb7f4d9c6_researchgate_56f72ad6_490x330.png" alt="ResearchGate profile" width="22"></a>  
 
 <br>
+
+## Ablation module &nbsp;—&nbsp; __*ARC*__  
+_Lead developer_: 
+* **Dr Viola Renato** &nbsp;
+<a style="text-decoration: none" href="https://www.linkedin.com/in/viola-renato-bbbb18102/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>  
+
+<br> 
    
 ## DSMC module &nbsp;—&nbsp; __*dsmcFoam+*__        
 _Current developer_: 
@@ -38,13 +45,31 @@ _Contributors_:
 * **Dr Rodrigo C. Palharini**  
 * **Dr Craig White**, Lecturer in Aerospace Sciences at the [University of Glasgow](https://www.gla.ac.uk/schools/engineering/staff/craigwhite/)  
 * **Dr Thomas J. Scanlon**  
+* **Dr Richard E. Brown**  
 
 <br>
 
-## Ablation module &nbsp;—&nbsp; __*ARC*__  
-_Lead developer_: 
-* **Dr Viola Renato** &nbsp;
-<a style="text-decoration: none" href="https://www.linkedin.com/in/viola-renato-bbbb18102/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>  
+## Hybrid modules &nbsp;—&nbsp; __*hyperFoam*__, __*pdFoam*__  
+
+#### CFD-DSMC  
+_Lead developer_:  
+* **Daniel E.R. Espinoza** 
+
+_Contributors_:  
+* **Dr Vincent Casseau**  
+* **Dr Thomas J. Scanlon**  
+* **Dr Richard E. Brown** 
+
+#### PIC-DSMC  
+_Lead developer_:  
+* **Dr Christopher Capon**, Research Associate at [UNSW Canberra Space](https://www.unsw.adfa.edu.au/space-research/mr-christopher-capon) &nbsp; <a style="text-decoration: none" href="https://www.linkedin.com/in/c-capon/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a> 
+
+_Contributors_:  
+* **Prof Russell R. Boyce**, Chair for Space Engineering at [UNSW Canberra Space](https://research.unsw.edu.au/people/professor-russell-robert-boyce)  
+* **Dr Melrose Brown**, Lecturer at [UNSW Canberra Space](https://www.unsw.adfa.edu.au/space-research/dr-melrose-brown)    
+* **Dr Craig White**  
+* **Dr Thomas J. Scanlon**  
+* **Dr Richard E. Brown**
 
 <br>   
 
