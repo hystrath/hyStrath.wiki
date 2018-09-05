@@ -45,7 +45,7 @@ Modeling for Hypersonic Flows](https://pdfs.semanticscholar.org/5819/1acfdf18b4c
   - [*__dsmcFoam__*] &nbsp; T. J. Scanlon _et al._, 12/2010: [An open source, parallel DSMC code for rarefied gas flows in arbitrary geometries](https://www.research.ed.ac.uk/portal/files/17079048/ScanlonEtAlCandF2010.pdf)  
 
 ## PhD theses:  
-  - [*__Eilmer 3__*, *__Eilmer 4__*] &nbsp; J.-J. O.E. Hoste, 08/2018: [Scramjet Combustion Modeling using Eddy Dissipation Model](https://github.com/vincentcasseau/hyStrath/blob/master/doc/PhDthesis-jimmyjohnhoste.pdf)  
+  - [*__Eilmer3__*, *__Eilmer4__*] &nbsp; J.-J. O.E. Hoste, 08/2018: [Scramjet Combustion Modeling using Eddy Dissipation Model](https://github.com/vincentcasseau/hyStrath/blob/master/doc/PhDthesis-jimmyjohnhoste.pdf)  
 [Eilmer3](http://cfcfd.mechmining.uq.edu.au/eilmer3.html) is a research and educational simulation code for 2D and 3D gas dynamics designed by  Dr Peter Jacobs, Dr Rowan Gollan, Dr Daniel Potter and others (University of Queensland, Australia). See also the [tutorial case available on hyStrath](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam#3-lorrain-geometry) that uses *__hyFoam__*.
 
 <br> 
