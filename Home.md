@@ -39,7 +39,7 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 * computation of the mean-free-path and the breakdown parameter
 * boundary conditions: Smoluchowski temperature jump and Maxwell velocity slip BCs were adapted. Possibility to gradually increase the inlet flow velocity (rampInlet)  
 * all dictionaries can be re-read on-the-fly: handy on a high-performance computer  
-* layer functions for a future hybrid CFD-DSMC code
+* layer functions for the strongly-coupled hybrid CFD-DSMC code _hyperFoam_
 
 
 <br><br>
@@ -62,17 +62,18 @@ solver that is derived from _hy2Foam_. In the latter code, the trans-rotational 
 ---  
   
 <p align="center">
-<i><b>dsmcFoam+<\b><\i>
+<i><b>modified dsmcFoam+<\b><\i>
 </p>
 
-_dsmcFoam+_ is a modified version of the direct simulation Monte Carlo solver located at [MicroNanoFlows/OpenFOAM-2.4.0-MNF/tree/devel-craig](https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/tree/devel-craig). The new features are the following
+A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver located at [MicroNanoFlows/OpenFOAM-2.4.0-MNF/tree/devel-craig](https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/tree/devel-craig). The new features are the following
 
 * improved load balancing feature
 * improved axially-symmetric capability
 * constant vibrational collision number is an option
+* corrections made to the calculationderivation of macroscopic properties
 * re-arranged 'patch' boundary conditions and addition of the absorption & adsorption/desorption mechanisms
 * measurement of the mean squared displacement (thus effective diffusivity) and particle transit time for porous media computations
 * added capability to run steady normal shock wave computations
-* layer functions for a future hybrid CFD-DSMC code
+* layer functions for the strongly-coupled hybrid CFD-DSMC code _hyperFoam_
 * adaptive mesh refinement (AMR) - ongoing  
 * variable time-step method - ongoing  
