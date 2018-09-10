@@ -62,7 +62,7 @@ solver that is derived from _hy2Foam_. In the latter code, the trans-rotational 
 ---  
   
 <p align="center">
-<i><b>modified dsmcFoam+<\b><\i>
+<i><b>dsmcFoam+<\b><\i>
 </p>
 
 A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver located at [MicroNanoFlows/OpenFOAM-2.4.0-MNF/tree/devel-craig](https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/tree/devel-craig). The new features are the following
