@@ -93,6 +93,6 @@ This e-mail address may be used if
 
 This e-mail address should not be used to
 1. report bugs, the [Issues](https://github.com/vincentcasseau/hyStrath/issues) page is there for this purpose  
-2. seek for free OpenFOAM advice
+2. seek for free OpenFOAM advice, please visit [CFD-Online](https://www.cfd-online.com/Forums/openfoam/) instead
 
 <br><br>
