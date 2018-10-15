@@ -28,7 +28,7 @@
 ---  
 ## [C. Tutorials :: _dsmcFoam+_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam)  
 
-### [1) Freespace periodic](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+-)  
+### [1) Freespace periodic](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam#1-freespace-periodic)  
 
 ### [2) Supersonic corner](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+-)  
 
