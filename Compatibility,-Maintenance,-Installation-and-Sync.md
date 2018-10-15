@@ -5,7 +5,7 @@ The OpenFOAM versions listed below are the only ones that are supported by this 
 #### Master branch  
 + OF-v1706: https://www.openfoam.com/releases/openfoam-v1706  
 
-#### OF-v1612+ branch  
+#### OF-v1612+ branch (CFD and DSMC modules)
 + OF-v1612+: https://www.openfoam.com/releases/openfoam-v1612+ 
 
 #### OF-2.4.0 branch (CFD module)   
@@ -75,6 +75,11 @@ git clone https://github.com/vincentcasseau/hyStrath.git --branch master --singl
 ```sh 
 ./install-DSMC.sh 8 > logInstall 2>&1 &   
 ```
++ Hybrid PIC-DSMC:
+```sh
+./install-all.sh 8 > logInstall 2>&1 & 
+./install-hybridPICDSMC.sh 8 >> logInstall 2>&1 &   
+```
  
 where _8_ is the number of processors to be used during the installation.
 
@@ -85,7 +90,7 @@ where _8_ is the number of processors to be used during the installation.
 git clone https://github.com/vincentcasseau/hyStrath.git --branch OF-v1612+ --single-branch && cd hyStrath/
 ```   
 
-Other installation commands are identical to that of the master branch.
+Other installation commands for the CFD and DSMC modules are identical to that of the master branch.
 
 #### OF-2.4.0-MNF, OF-2.4.0, OF-2.3.0    
 ```sh
@@ -114,6 +119,13 @@ git pull origin master
 ```sh
 ./resync-DSMC.sh 8 > logSync 2>&1 & 
 ```
++ Hybrid PIC-DSMC:
+```sh
+./resync-all.sh 8 > logSync 2>&1 &
+./resync-hybridPICDSMC.sh 8 >> logSync 2>&1 &   
+```
+
+where _8_ is the number of processors to be used during the synchronisation.
 
 <br>   
 
@@ -122,7 +134,7 @@ git pull origin master
 git pull origin OF-v1612+ 
 ```  
 
-Other sync commands are identical to that of the master branch.
+Other sync commands for the CFD and DSMC modules are identical to that of the master branch.
 
 <br>
 
