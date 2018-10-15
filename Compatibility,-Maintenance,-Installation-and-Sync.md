@@ -77,7 +77,7 @@ git clone https://github.com/vincentcasseau/hyStrath.git --branch master --singl
 ```
 + Hybrid PIC-DSMC:
 ```sh
-./install-all.sh 8 > logInstall 2>&1 & 
+./install-all.sh 8 > logInstall 2>&1
 ./install-hybridPICDSMC.sh 8 >> logInstall 2>&1 &   
 ```
  
@@ -121,7 +121,7 @@ git pull origin master
 ```
 + Hybrid PIC-DSMC:
 ```sh
-./resync-all.sh 8 > logSync 2>&1 &
+./resync-all.sh 8 > logSync 2>&1
 ./resync-hybridPICDSMC.sh 8 >> logSync 2>&1 &   
 ```
 
