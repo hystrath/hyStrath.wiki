@@ -1,21 +1,24 @@
 # Release history
 
-## 29 Aug 2018: 'Concordia' release, Master branch  
+## 15 Oct 2018: 'Concordia' release, Master branch  
++ First release on the PIC-DSMC solver _pdFoam_ with two tutorials
+
+### 29 Aug 2018: 'Concordia' release, Master branch  
 + Master branch ported to OpenFOAM v1706  
 + OF-v1706 branch deleted as a result   
 + Minor DSMC corrections  
 + CFD and DSMC rearrangements for future integration of the hybrid solver  
 
-### 17 Feb 2018: 'Concordia' release, Master branch  
+#### 17 Feb 2018: 'Concordia' release, Master branch  
 + CFD upgrade to OpenFOAM v1612+  
 + DSMC update (the new features are listed [here](https://github.com/vincentcasseau/hyStrath/wiki)) 
 
-### 5 Dec 2017: 'Cairn' release, Master branch  
-+ Modified _dsmcFoam+_ solver added to the platform 
-
 <br>
 
----  
+---
+
+#### 5 Dec 2017: 'Cairn' release, Master branch  
++ Modified _dsmcFoam+_ solver added to the platform   
 
 #### 13 May 2017: Release 1.1 
 + [How-tos added](https://github.com/vincentcasseau/hyStrath/wiki/CFD:-How-to) to replace the manuals  
