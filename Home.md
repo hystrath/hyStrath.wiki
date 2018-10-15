@@ -77,3 +77,15 @@ A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver locat
 * layer functions for the strongly-coupled hybrid CFD-DSMC code _hyperFoam_
 * adaptive mesh refinement (AMR) - ongoing  
 * variable time-step method - ongoing  
+
+<br><br>
+
+---  
+  
+<p align="center">
+<i><b>pdFoam<\b><\i>
+</p>
+
+More information to follow soon.
+
+<br>
