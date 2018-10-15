@@ -38,4 +38,9 @@
 
 ### [5) Axially-symmetric blunt cylinder](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam+-)  
 
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
+## [D. Tutorials :: _pdFoam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-pdFoam-)  
 <br>
