@@ -9,13 +9,13 @@ pdFoam
 
 **More information to follow soon.**
 
-# 1) 1-D Sheath
+# 1) 2-D Sheath
 
 <p align="center">
  
 </p>
 
-+ The working directory for the 1-D Sheath case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/).  
++ The working directory for the 2-D Sheath case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/pdFoam/2D_sheath).  
 
 <div class="paragraph"><p><br>
 <br></p></div>
