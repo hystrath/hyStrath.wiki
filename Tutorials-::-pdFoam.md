@@ -28,6 +28,6 @@ pdFoam
 
 </p>
 
-+ The working directory for the two-stream instability case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/).  
++ The working directory for the two-stream instability case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/pdFoam/twoStream).  
 
 <br>
