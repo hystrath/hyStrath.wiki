@@ -63,7 +63,7 @@ The OpenFOAM versions listed below are the only ones that are supported by this 
 ```sh
 git clone https://github.com/vincentcasseau/hyStrath.git --branch master --single-branch && cd hyStrath/
 ```
-+ CFD & DSMC:
++ CFD, DSMC and hybrid PIC-DSMC:
 ```sh 
 ./install-all.sh 8 > logInstall 2>&1 &
 ```
@@ -74,11 +74,6 @@ git clone https://github.com/vincentcasseau/hyStrath.git --branch master --singl
 + DSMC:
 ```sh 
 ./install-DSMC.sh 8 > logInstall 2>&1 &   
-```
-+ Hybrid PIC-DSMC:
-```sh
-./install-all.sh 8 > logInstall 2>&1
-./install-hybridPICDSMC.sh 8 >> logInstall 2>&1 &   
 ```
  
 where _8_ is the number of processors to be used during the installation.
@@ -107,7 +102,7 @@ git clone https://github.com/vincentcasseau/hyStrath.git --branch OF-2.4.0 --sin
 ```sh
 git pull origin master  
 ``` 
-+ CFD & DSMC:
++ CFD, DSMC and hybrid PIC-DSMC:
 ```sh
 ./resync-all.sh 8 > logSync 2>&1 &
 ```
@@ -118,11 +113,6 @@ git pull origin master
 + DSMC: 
 ```sh
 ./resync-DSMC.sh 8 > logSync 2>&1 & 
-```
-+ Hybrid PIC-DSMC:
-```sh
-./resync-all.sh 8 > logSync 2>&1
-./resync-hybridPICDSMC.sh 8 >> logSync 2>&1 &   
 ```
 
 where _8_ is the number of processors to be used during the synchronisation.
