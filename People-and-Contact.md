@@ -14,7 +14,7 @@ _Lead developer_:
 _Contributors_:  
 * **Daniel E.R. Espinoza**, PhD student at the [University of Strathclyde](https://www.strath.ac.uk/) &nbsp;
 <a style="text-decoration: none" href="https://www.linkedin.com/in/daniel-espinoza-52862452/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>  
-* **Dr Jimmy-John O.E. Hoste**, &nbsp;
+* **Dr Jimmy-John O.E. Hoste**, Research Associate at [DLR Göttingen](https://www.dlr.de/dlr/en/desktopdefault.aspx/tabid-10256) &nbsp;
 <a style="text-decoration: none" href="https://www.linkedin.com/in/jimmy-john-hoste-17278644/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>
 <a style="text-decoration: none" href="https://www.researchgate.net/profile/Jimmy_John_Hoste" target="_blank"><img src="https://www.wur.nl/upload_mm/2/8/5/9f59698c-e156-4f33-9520-405cb7f4d9c6_researchgate_56f72ad6_490x330.png" alt="ResearchGate profile" width="22"></a>  
 * **Dr Thomas J. Scanlon** BEng PhD CEng MIMechE, Lead Consultant at [MTS-CFD](https://www.mts-cfd.com/) &nbsp;
