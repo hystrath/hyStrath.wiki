@@ -70,11 +70,12 @@ A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver locat
 * improved load balancing feature
 * improved axially-symmetric capability
 * constant vibrational collision number is an option
-* corrections made to the calculationderivation of macroscopic properties
+* corrections made to the calculation of macroscopic properties
 * re-arranged 'patch' boundary conditions and addition of the absorption & adsorption/desorption mechanisms
 * measurement of the mean squared displacement (thus effective diffusivity) and particle transit time for porous media computations
 * added capability to run steady normal shock wave computations
 * layer functions for the strongly-coupled hybrid CFD-DSMC code _hyperFoam_
+* re-arranged chemical reaction classes for Earth and Martian entry problems - ongoing
 * adaptive mesh refinement (AMR) - ongoing  
 * variable time-step method - ongoing  
 
