@@ -19,7 +19,7 @@ dsmcFoam+
 <p align="center">
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/dsmcFoam+/tutorial-dsmcFoam+-freespace-fieldTtmix.gif" width="500">  
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/dsmcFoam+/tutorial-dsmcFoam+-freespace-fieldUxmix.gif" width="500">  
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hy2Foam/tutorial-dsmcFoam+-freespace-fieldrhoNmix.gif" width="500">  
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/dsmcFoam+/tutorial-dsmcFoam+-freespace-fieldrhoNmix.gif" width="500">  
 </p>
 
 <div class="paragraph"><p><br>
