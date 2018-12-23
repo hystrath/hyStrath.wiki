@@ -16,15 +16,11 @@ dsmcFoam+
 + Monitoring:   
 `gnuplot gnuplot/monitor`  
 
-<div class="paragraph"><p><br>
-<br></p></div>
-
 + Flow visualisations using Paraview:  
-
 <p align="center">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/dsmcFoam+/tutorial-dsmcFoam+-freespace-fieldTtmix.gif" width="500">  
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/dsmcFoam+/tutorial-dsmcFoam+-freespace-fieldUxmix.gif" width="500">  
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/dsmcFoam+/tutorial-dsmcFoam+-freespace-fieldrhoNmix.gif" width="500">  
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/dsmcFoam+/tutorial-dsmcFoam+-freespace-fieldTtmix.gif" width="800">  
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/dsmcFoam+/tutorial-dsmcFoam+-freespace-fieldUxmix.gif" width="800">  
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/dsmcFoam+/tutorial-dsmcFoam+-freespace-fieldrhoNmix.gif" width="800">  
 </p>
 
 ---  
