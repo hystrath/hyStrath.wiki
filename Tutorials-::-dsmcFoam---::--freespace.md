@@ -13,9 +13,6 @@ dsmcFoam+
 `./Allclean`  
 `./Allrun`  
 
-<div class="paragraph"><p><br>
-<br></p></div>
-
 + Monitoring:   
 `gnuplot gnuplot/monitor`  
 
