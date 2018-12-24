@@ -15,6 +15,7 @@
   - [Initial conditions](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions)
   - [Advanced](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Advanced)
   - [Monitoring & Post-processing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing)  
++ [DSMC - How-tos](https://github.com/vincentcasseau/hyStrath/wiki/DSMC:-How-to)
 + [User tutorials](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials)  
   - [_hy2Foam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam)  
   - [_hyFoam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam)  
