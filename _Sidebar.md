@@ -22,7 +22,7 @@
   - Initialisation
   - Load balancing
   - Adaptive Mesh Refinement
-  - Monitoring, Sampling, and Post-processing
+  - Monitoring, Sampling, & Post-processing
 + [User tutorials](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials)  
   - [_hy2Foam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam)  
   - [_hyFoam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam)  
