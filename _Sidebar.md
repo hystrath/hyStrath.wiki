@@ -18,7 +18,11 @@
 + [DSMC - How-tos](https://github.com/vincentcasseau/hyStrath/wiki/DSMC:-How-to)
   - Thermophysical
   - Chemistry
-  - ...
+  - Boundary conditions
+  - Initialisation
+  - Load balancing
+  - Adaptive Mesh Refinement
+  - Monitoring, Sampling, and Post-processing
 + [User tutorials](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials)  
   - [_hy2Foam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam)  
   - [_hyFoam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam)  
