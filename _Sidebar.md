@@ -17,6 +17,7 @@
   - [Monitoring & Post-processing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing)  
 + [DSMC - How-tos](https://github.com/vincentcasseau/hyStrath/wiki/DSMC:-How-to)
   - Thermophysical
+  - Collisions
   - Chemistry
   - Boundary conditions
   - Initialisation
