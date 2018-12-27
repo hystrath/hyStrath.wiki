@@ -20,10 +20,12 @@
   - Collisions
   - Chemistry
   - Boundary conditions
+  - Coordinate system
   - Initialisation
   - Load balancing
   - Adaptive Mesh Refinement
   - Monitoring, Sampling, & Post-processing
+  - Advanced  
 + [User tutorials](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials)  
   - [_hy2Foam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam)  
   - [_hyFoam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam)  
