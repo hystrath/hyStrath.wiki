@@ -34,6 +34,11 @@ Re-entry Analysis](https://pure.strath.ac.uk/portal/files/72079768/Renato_etal_I
 - [*__pdFoam__*] &nbsp; C. J. Capon, 09/2017: [Ionospheric Aerodynamics in Low Earth Orbit](http://unsworks.unsw.edu.au/fapi/datastream/unsworks:46528/SOURCE01?view=true)
 - [*__hyFoam__*, *__hy2Foam__*] &nbsp; V. Casseau, 07/2017: [An Open-Source CFD Solver for Planetary Entry](https://github.com/vincentcasseau/hyStrath/blob/master/doc/PhDthesis-vincentcasseau.pdf)
 
+## Extended abstracts:
+- [*__hy2Foam__*, *__dsmcFoam+__*, *__hyperFoam__*] &nbsp; V. Casseau _et al._, 11/2016: [Open-source High-fidelity Solvers Dedicated to Re-entry Analysis and Design for Demise](https://github.com/vincentcasseau/hyStrath/blob/master/doc/CasseauEspinoza_Extended_Abstract_Stardust_2016.pdf), Final Stardust Conference, 31st Oct - 4th Nov 2016, ESA-ESTEC, Noordwijk, The Netherlands
+- [*__dsmcFoam__*] &nbsp; T. J. Scanlon _et al._, 03/2015: [Simulations of rarefied
+and continuum hypersonic flow over re-entry objects](https://strathprints.strath.ac.uk/51961/), 8th European Symposium on Aerothermodynamics for Space Vehicles, 2nd - 6th Mar 2015, IST Congress Centre, Lisbon, Portugal
+
 <br></br>  
 <br></br>  
 
