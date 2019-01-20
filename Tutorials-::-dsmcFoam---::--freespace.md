@@ -18,9 +18,9 @@ dsmcFoam+
 
 + Flow visualisations using Paraview:  
 <p align="center">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/dsmcFoam+/tutorial-dsmcFoam+-freespace-fieldTtmix.gif" width="800">  
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/dsmcFoam+/tutorial-dsmcFoam+-freespace-fieldUxmix.gif" width="800">  
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/dsmcFoam+/tutorial-dsmcFoam+-freespace-fieldrhoNmix.gif" width="800">  
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/dsmcFoam+/freespacePeriodic/tutorial-dsmcFoam+-freespace-fieldTtmix.gif" width="800">  
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/dsmcFoam+/freespacePeriodic/tutorial-dsmcFoam+-freespace-fieldUxmix.gif" width="800">  
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/dsmcFoam+/freespacePeriodic/tutorial-dsmcFoam+-freespace-fieldrhoNmix.gif" width="800">  
 </p>
 
 ---  
