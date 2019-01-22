@@ -84,9 +84,9 @@ A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver locat
 * re-arranged 'patch' boundary conditions and addition of the absorption & adsorption/desorption mechanisms
 * measurement of the mean squared displacement (thus effective diffusivity) and particle transit time for porous media computations
 * complete re-arrangement of the QK reaction classes
+* extension of the QK reaction classes to Martian entry problems - ongoing
 * added capability to run steady normal shock wave computations
 * layer functions for the strongly-coupled hybrid CFD-DSMC code _hyperFoam_
-* re-arranged chemical reaction classes for Earth and Martian entry problems - ongoing
 * adaptive mesh refinement (AMR) - ongoing  
 * variable time-step method - ongoing  
 
