@@ -29,6 +29,13 @@ _Acknowledgements_:
 
 <br>
 
+## CFD-MHD module &nbsp;—&nbsp; __*hy2MhdFoam*__  
+_Lead developer_:   
+* **Alexey Ryakhovskiy**, Lecturer at [Peter the Great St. Petersburg Polytechnic University](https://english.spbstu.ru/science/) (SPbPU) &nbsp;
+<a style="text-decoration: none" href="https://www.researchgate.net/profile/Alexey_Ryakhovskiy" target="_blank"><img src="https://www.wur.nl/upload_mm/2/8/5/9f59698c-e156-4f33-9520-405cb7f4d9c6_researchgate_56f72ad6_490x330.png" alt="ResearchGate profile" width="22"></a>  
+
+<br> 
+
 ## Ablation module &nbsp;—&nbsp; __*ARC*__  
 _Lead developer_: 
 * **Dr Viola Renato** &nbsp;
