@@ -97,7 +97,7 @@ A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver locat
 <i><b>pdFoam<\b><\i>
 </p>
 
-By: C. Capon, UNSW, Canberra, Australia
+By: C. Capon, UNSW, Canberra, Australia  
 More information to follow soon.
 
 <br>
