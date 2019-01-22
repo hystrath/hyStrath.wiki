@@ -56,6 +56,16 @@ solver that is derived from _hy2Foam_. In the latter code, the trans-rotational 
 * hydrogen compounds added to the thermochemical database
 * transport models: CEA2 (Chemical Equilibrium with Applications, NASA
 
+<br><br>
+
+---  
+  
+<p align="center">
+<i><b>hy2MhdFoam<\b><\i>
+</p>
+
+By: A. Ryakhovskiy, Ioffe Institute, St Petersburg, Russia  
+More information to follow soon.
 
 <br><br>
 
@@ -87,6 +97,9 @@ A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver locat
 <i><b>pdFoam<\b><\i>
 </p>
 
+By: C. Capon, UNSW, Canberra, Australia
 More information to follow soon.
 
 <br>
+
+
