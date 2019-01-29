@@ -54,7 +54,7 @@ solver that derives from _hy2Foam_. In the latter code, the trans-rotational and
 
 * customizable chemistry databases (Evans & Schexnayder 1980, Jachimowski 1992)
 * hydrogen compounds added to the thermochemical database
-* transport models: CEA2 (Chemical Equilibrium with Applications, NASA
+* transport models: CEA2 (Chemical Equilibrium with Applications, NASA)
 
 <br><br>
 
