@@ -26,7 +26,7 @@ You will need to fill a _pull request_ and this can be achieved as follows:
 4. Add your files to the project  
 5. Track the changes that you have made at any time using  
 `git status`
-6. In a terminal window, type in:  
+6. In a terminal window, in the parent directory, type in:  
 `git add PATH/TO/NEW/CONTENTS/`  
 `git commit -m 'SOLVER_NAME: AN_EXPLICIT_DESCRIPTION_OF_THE_CHANGES'`  
 `git push origin master`  
