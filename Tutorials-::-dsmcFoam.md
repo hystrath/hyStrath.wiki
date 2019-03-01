@@ -12,7 +12,7 @@ dsmcFoam+
 Sampling | Periodic boundaries
 </p>
 
-+ The working directory for the freespace periodic case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/dsmcFoam%2B/freeSpacePeriodic).  
++ The working directory for the freespace periodic case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/dsmcFoam%2B/threeDimensional/freeSpacePeriodic).  
 
 + [View more](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam---::--freespace)
 
@@ -21,26 +21,26 @@ Sampling | Periodic boundaries
 
 ---  
 
-# 2) Supersonic corner
+# 2) Hypersonic corner
 
 <p align="center">
 
 </p>
 
-+ The working directory for the supersonic corner case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/dsmcFoam%2B/supersonicCorner).  
++ The working directory for the hypersonic corner case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/dsmcFoam%2B/threeDimensional/hypersonicCorner).  
 
 <div class="paragraph"><p><br>
 <br></p></div>
 
 ---  
 
-# 3) Hypersonic flat plate
+# 3) Supersonic flat plate
 
 <p align="center">
 
 </p>
 
-+ The working directory for the hypersonic flat plate case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/dsmcFoam%2B/hypersonicFlatPlate).  
++ The working directory for the supersonic flat plate case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/dsmcFoam%2B/twoDimensional/supersonicFlatPlate).  
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -53,7 +53,7 @@ Sampling | Periodic boundaries
 
 </p>
 
-+ The working directory for the Orion capsule case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/dsmcFoam%2B/orion107kmNonReactingFlow).  
++ The working directory for the Orion capsule case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/dsmcFoam%2B/threeDimensional/orion107kmNR).  
 
 <div class="paragraph"><p><br>
 <br></p></div>
@@ -66,7 +66,7 @@ Sampling | Periodic boundaries
 
 </p>
 
-+ The working directory for the axially-symmetric blunt cylinder case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/dsmcFoam%2B/axisymmetricBluntCylinder).  
++ The working directory for the axially-symmetric blunt cylinder case is located [here](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/dsmcFoam%2B/axisymmetric/axisymmetricFlatnosedCylinder).  
 
 
 <br>
