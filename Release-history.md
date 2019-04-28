@@ -23,7 +23,7 @@
 
 ---
 
-### 'Cairn' release, Master branch  
+### 'Cairn' release  
 
 - 05 Dec 2017  
   + Modified _dsmcFoam+_ solver added to the platform   
