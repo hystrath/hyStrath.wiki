@@ -27,7 +27,7 @@ Some of these strategies are listed hereafter:
 
 In the present case, special attention is drawn to points 1, 2, 3, 4, 5 and 7.
 
-**The setup provided in the [working directory](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hy2Foam/cylinderReactingMach20) corresponds to the last stage of the simulation.**
+**NB: The setup provided in the [working directory](https://github.com/vincentcasseau/hyStrath/tree/master/run/hyStrath/hy2Foam/cylinderReactingMach20) corresponds to the last stage of the simulation.**
   
 After deciding what your stages will be and setting up the different working folders accordingly, you can sequentially run    
 `./Allclean`  
