@@ -32,7 +32,7 @@ In the present case, special attention is drawn to points 1, 2, 3, 4, 5 and 7.
 After deciding what your stages will be and setting up the different working folders accordingly, you can sequentially run    
 `./Allclean`  
 `./Allrun`   
-and map results using the *mapFields -consistent* utility that will allow you to start the next stage from the latest printed time folder of the current stage.
+and map results from one stage to the next using the *mapFields -consistent* utility and the latest printed time folder of the current stage.
 
 <div class="paragraph"><p><br>
 <br></p></div>
