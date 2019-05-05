@@ -12,7 +12,7 @@ _Lead developer_:
 * **Dr Vincent Casseau**  
 
 _Contributors_:  
-* **Daniel E.R. Espinoza**, PhD student at the [University of Strathclyde](https://www.strath.ac.uk/) &nbsp;
+* **Dr Daniel E.R. Espinoza** &nbsp;
 <a style="text-decoration: none" href="https://www.linkedin.com/in/daniel-espinoza-52862452/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>  
 * **Dr Jimmy-John O.E. Hoste**, Research Associate at [DLR Göttingen](https://www.dlr.de/dlr/en/desktopdefault.aspx/tabid-10256) &nbsp;
 <a style="text-decoration: none" href="https://www.linkedin.com/in/jimmy-john-hoste-17278644/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>
@@ -46,7 +46,7 @@ _Lead developer_:
 ## DSMC module &nbsp;—&nbsp; __*dsmcFoam+*__        
 _Current developers_: 
 * **Dr Vincent Casseau**  
-* **Daniel E.R. Espinoza** 
+* **Dr Daniel E.R. Espinoza** 
 * **Dr Craig White**, Lecturer in Aerospace Sciences at the [University of Glasgow](https://www.gla.ac.uk/schools/engineering/staff/craigwhite/) 
  
 _Contributors_:  
@@ -60,7 +60,7 @@ _Contributors_:
 
 #### CFD-DSMC  
 _Lead developer_:  
-* **Daniel E.R. Espinoza** 
+* **Dr Daniel E.R. Espinoza** 
 
 _Contributors_:  
 * **Dr Vincent Casseau**  
