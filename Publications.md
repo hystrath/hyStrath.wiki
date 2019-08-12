@@ -23,6 +23,7 @@ howpublished={\url{https://github.com/vincentcasseau/hyStrath/}}
   - [*__hy2Foam__*] &nbsp; V. Casseau _et al._, 10/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part One: Zero-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/34/html)
 
 ## Latest conference papers:
+  - [*__dsmcFoam+__*] &nbsp; V. Casseau _et al._, 08/2019: [Effective diffusivity in porous media under rarefied gas conditions](https://aip.scitation.org/doi/abs/10.1063/1.5119641)
   - [*__ARC__*] &nbsp; V. Renato _et al._, 09/2017: [Multi-dimensional Ablation and Thermal Response Program for Martian Entry
 Analysis](https://strathprints.strath.ac.uk/62926/1/Renato_Scanlon_IAC_2017_Multi_dimensional_ablation_and_thermal_response_program_for_Martian_entry_analysis.pdf)
   - [*__ARC__*] &nbsp; V. Renato _et al._, 06/2017: [Multi-dimensional Ablation and Thermal Response Program for
