@@ -71,8 +71,7 @@ solver that derives from _hy2Foam_. In the latter code, the trans-rotational and
 
 ---  
   
-###### &nbsp;  
-<p align="center">
+###### &nbsp; <p align="center">
 <i><b>hy2MhdFoam<\b><\i>
 </p>
 
@@ -99,8 +98,7 @@ _hy2MhdFoam_ supplements _hy2Foam_ with features relative to magnetohydrodynamic
 
 ---  
   
-###### &nbsp;  
-<p align="center">
+###### &nbsp; <p align="center">
 <i><b>dsmcFoam+<\b><\i>
 </p>
 
@@ -125,8 +123,7 @@ A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver locat
 
 ---  
   
-###### &nbsp;  
-<p align="center">
+###### &nbsp; <p align="center">
 <i><b>pdFoam<\b><\i>
 </p>
 
