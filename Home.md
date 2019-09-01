@@ -12,12 +12,15 @@ Implementation of the OpenFOAM CFD solvers _hyFoam_ and _hy2Foam_ was initiated 
 #### View [People and contact](https://github.com/vincentcasseau/hyStrath/wiki/People-and-Contact)
 
 <br><br>
-  
---- 
 
-**Contents**
-  + _hy2Foam_
-  + _hyFoam_
+---  
+
+### Contents
+  + [_**hy2Foam**_](https://github.com/vincentcasseau/hyStrath/wiki#-)  
+  + [_**hyFoam**_](https://github.com/vincentcasseau/hyStrath/wiki#--1)  
+  + [_**hy2MhdFoam**_](https://github.com/vincentcasseau/hyStrath/wiki#--2)
+  + [_**dsmcFoam+**_](https://github.com/vincentcasseau/hyStrath/wiki#--3)
+  + [_**pdFoam**_](https://github.com/vincentcasseau/hyStrath/wiki#--4)
 
 <br><br>
   
