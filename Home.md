@@ -22,7 +22,6 @@ Implementation of the OpenFOAM CFD solvers _hyFoam_ and _hy2Foam_ was initiated 
   + [_**dsmcFoam+**_](https://github.com/vincentcasseau/hyStrath/wiki#--3)
   + [_**pdFoam**_](https://github.com/vincentcasseau/hyStrath/wiki#--4)
 
-<br><br>
   
 --- 
 
