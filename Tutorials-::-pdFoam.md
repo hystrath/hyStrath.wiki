@@ -7,8 +7,6 @@
 
 ---  
 
-**More information to follow soon.**
-
 # 1) 2-D Sheath
 
 <p align="center">
