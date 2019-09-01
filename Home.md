@@ -64,8 +64,20 @@ solver that derives from _hy2Foam_. In the latter code, the trans-rotational and
 <i><b>hy2MhdFoam<\b><\i>
 </p>
 
-By: A. Ryakhovskiy, Ioffe Institute, St Petersburg, Russia  
-More information to follow soon.
+By: A. Ryakhovskiy, Ioffe Institute / Peter the Great St. Petersburg Polytechnic University (SPbPU) , St Petersburg, Russia  
+
+_hy2MhdFoam_ is an open-source two-temperature computational fluid dynamics (CFD)
+solver that has been developed to tackle the highly complex flow physics of the hypersonic planetary
+atmospheric entry. Implemented within the OpenFOAM framework, the code has the capability to model physical phenomena relative to the high-speed chemically-reacting environment surrounding a spacecraft. It supplements _hy2Foam_ with the following features
+
+Develop an open-source solver for hypersonic non-equilibrium flows interacting with applied magnetic field•Implement different electric conductivity models to test their applicability for the MHD flow control simulation•Implement the models for associated phenomena, such as Hall effect, Ion slip and radiative heat transfer 
+
+Studying the interaction between high-speed ionized flow and magnetic field•Investigating feasibility and the potential of MHD flow control technology
+
+* MHD terms for Navier-Stokes equation
+  + Lorentz force
+  + Joule heating
+
 
 <br><br>
 
