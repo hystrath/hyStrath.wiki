@@ -72,7 +72,7 @@ solver that derives from _hy2Foam_. In the latter code, the trans-rotational and
 ---  
   
 ###### &nbsp; <p align="center">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/hy2MhdFoamLogo.png" width="200">
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/hy2MhdFoamLogo.png" width="210">
 </p>
 
 By: A. Ryakhovskiy, Ioffe Institute & Peter the Great St. Petersburg Polytechnic University , St Petersburg, Russia  
@@ -99,7 +99,7 @@ _hy2MhdFoam_ supplements _hy2Foam_ with features relative to magnetohydrodynamic
 ---  
   
 ###### &nbsp; <p align="center">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/dsmcFoamLogo.png" width="200">
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/dsmcFoamPlusLogo.png" width="220">
 </p>
 
 A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver located at [MicroNanoFlows/OpenFOAM-2.4.0-MNF/tree/devel-craig](https://github.com/MicroNanoFlows/OpenFOAM-2.4.0-MNF/tree/devel-craig). The new features are the following
@@ -124,7 +124,7 @@ A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver locat
 ---  
   
 ###### &nbsp; <p align="center">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/pdFoamLogo.png" width="200">
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/pdFoamLogo.png" width="190">
 </p>
 
 By: C. Capon, UNSW, Canberra, Australia  
