@@ -2,7 +2,7 @@
 <br></p></div>
   
 <p align="center">
-dsmcFoam+
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/dsmcFoamPlusLogo.png" width="260">
 </p>
 
 ---  
