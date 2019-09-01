@@ -13,8 +13,17 @@ Implementation of the OpenFOAM CFD solvers _hyFoam_ and _hy2Foam_ was initiated 
 
 <br><br>
   
----  
-<p align="center">
+--- 
+
+**Contents**
+  + _hy2Foam_
+  + _hyFoam_
+
+<br><br>
+  
+--- 
+
+###### &nbsp; <p align="center">
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/hy2FoamLogo.png" width="200">
 </p>
 
@@ -45,7 +54,7 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 <br><br>
  
 ---  
-<p align="center"> 
+###### &nbsp; <p align="center"> 
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/hyFoamLogo.png" width="190">
 </p>
 
@@ -60,7 +69,7 @@ solver that derives from _hy2Foam_. In the latter code, the trans-rotational and
 
 ---  
   
-<p align="center">
+###### &nbsp; <p align="center">
 <i><b>hy2MhdFoam<\b><\i>
 </p>
 
@@ -87,7 +96,7 @@ _hy2MhdFoam_ supplements _hy2Foam_ with features relative to magnetohydrodynamic
 
 ---  
   
-<p align="center">
+###### &nbsp; <p align="center">
 <i><b>dsmcFoam+<\b><\i>
 </p>
 
@@ -112,7 +121,7 @@ A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver locat
 
 ---  
   
-<p align="center">
+###### &nbsp; <p align="center">
 <i><b>pdFoam<\b><\i>
 </p>
 
