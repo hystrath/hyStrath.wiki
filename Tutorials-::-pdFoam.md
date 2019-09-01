@@ -2,7 +2,7 @@
 <br></p></div>
   
 <p align="center">
-pdFoam
+<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/pdFoamLogo.png" width="210">
 </p>
 
 ---  
