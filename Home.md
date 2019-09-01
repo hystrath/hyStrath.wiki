@@ -108,7 +108,7 @@ A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver locat
 * improved axially-symmetric capability
 * several variants for vibrational energy redistribution including a constant vibrational collision number
 * corrections made to the calculation of macroscopic properties
-* re-arranged 'patch' boundary conditions and addition of the absorption & adsorption/desorption mechanisms
+* re-arranged wall boundary conditions and addition of the absorption & adsorption/desorption mechanisms
 * measurement of the mean squared displacement (thus effective diffusivity) and particle transit time for porous media computations
 * complete re-arrangement of the QK reaction classes
 * extension of the QK reaction classes to Martian entry problems
