@@ -56,7 +56,10 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 * all dictionaries can be re-read on-the-fly: handy on a high-performance computer  
 * layer functions for the strongly-coupled hybrid CFD-DSMC code _hyperFoam_  
 
-[**^ Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)
+[**> How-tos**](https://github.com/vincentcasseau/hyStrath/wiki/CFD:-How-to)  
+[**> Tutorials**](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam)  
+[**> Source code**](https://github.com/vincentcasseau/hyStrath/tree/master/applications/solvers/compressible/hy2Foam)  
+[**&#x2191; Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)  
 
 <br><br>
  
@@ -72,7 +75,10 @@ solver that derives from _hy2Foam_. In the latter code, the trans-rotational and
 * hydrogen compounds added to the thermochemical database
 * transport models: CEA2 (Chemical Equilibrium with Applications, NASA)
 
-[**^ Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)
+[**> How-tos**](https://github.com/vincentcasseau/hyStrath/wiki/CFD:-How-to)  
+[**> Tutorials**](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam)  
+[**> Source code**](https://github.com/vincentcasseau/hyStrath/tree/master/applications/solvers/compressible/hy2Foam)  
+[**&#x2191; Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)  
 
 <br><br>
 
@@ -101,7 +107,10 @@ _hy2MhdFoam_ supplements _hy2Foam_ with features relative to magnetohydrodynamic
   + Artificial ionization  
   + P-1 radiation model  
 
-[**^ Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)
+[**> How-tos**](https://github.com/vincentcasseau/hyStrath/wiki/CFD:-How-to)  
+[**> Tutorials**](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2MhdFoam)  
+[**> Source code**](https://github.com/vincentcasseau/hyStrath/tree/master/applications/solvers/compressible/hy2MhdFoam)  
+[**&#x2191; Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)  
 
 <br><br>
 
@@ -128,7 +137,10 @@ A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver locat
   + variable time-step method
   + extension of the QK reaction classes to Martian entry problems  
 
-[**^ Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)
+[**> How-tos**](https://github.com/vincentcasseau/hyStrath/wiki/DSMC:-How-to)  
+[**> Tutorials**](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam)  
+[**> Source code**](https://github.com/vincentcasseau/hyStrath/tree/master/applications/solvers/discreteMethods/dsmc/dsmcFoam%2B)  
+[**&#x2191; Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)
 
 <br><br>
 
@@ -141,7 +153,10 @@ A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver locat
 By: C. Capon, UNSW, Canberra, Australia  
 More information to follow soon.
 
-[**^ Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)
+[**> How-tos**](https://github.com/vincentcasseau/hyStrath/wiki/DSMC:-How-to)  
+[**> Tutorials**](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-pdFoam)  
+[**> Source code**](https://github.com/vincentcasseau/hyStrath/tree/master/applications/solvers/hybridMethods/pdFoam)  
+[**&#x2191; Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)
 
 <br>
 
