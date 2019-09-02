@@ -10,7 +10,19 @@ This command line will create the _0/_ folder. Simulators data is stored into th
 
 ## 2) Simulators data  
 
-In construction
+| File    | Meaning          |
+|:-------------:|-------------|
+| _positions_      | positions in Cartesian space |
+| _U_      | velocity vector |
+| _typeId_ | species index, cf. species list given in the _dsmcProperties_ dictionary |
+| _newParcel_      | -1 if seeded at t = 0 or index of the patch the simulator entered the domain |
+| _origProcId_ | index of the processor dealing with the simulator |
+| _origId_ | local particle index in processor _origProcId_ |
+| _classification_      | not used, to be revised |
+|   |  |
+| ERot      | rotational energy |
+| vibLevel      | vibrational energy level for each vibrational energy mode |
+| ELevel      | electronic energy level |
 
 ## 3) Volume fields  
 + _dsmcSigmaTcRMax_ is a first estimate of the maximum value taken by the product of the collision cross-section by the relative speed. For a gas mixture, it is usually obtained by considering the properties (diameter, omega, alpha) of the most abundant species. As the simulation proceeds, this field is updated as soon as a new local maximum is found. It requires no user intervention.
