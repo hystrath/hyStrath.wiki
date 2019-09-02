@@ -2,9 +2,7 @@
 <h1 align="center">Welcome to the <i>hyStrath</i> GitHub Wiki!</h1>
 
 <p align="center">
-  <a href="https://getbootstrap.com/">
-    <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/satelliteMach.png" width="400">
-  </a>
+  <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/satelliteMach.png" width="400">
 </p>
 
 
