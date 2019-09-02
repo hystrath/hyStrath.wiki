@@ -92,7 +92,7 @@ These how-tos are based on the working folder located [here](https://github.com/
 <br></p></div>
 
 ---  
-## [F. How-to :: Initial conditions](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions)
+## [G. How-to :: Initial conditions](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions)
 
 ### [1) The _include/_ sub-folder](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#1-the-include-sub-folder)
 
@@ -114,7 +114,7 @@ These how-tos are based on the working folder located [here](https://github.com/
 <br></p></div>
 
 ---  
-## [G. How-to :: Advanced](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Advanced)
+## [H. How-to :: Advanced](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Advanced)
 
 ### [1) Local time stepping](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Advanced#1-local-time-stepping)  
 
@@ -129,7 +129,7 @@ These how-tos are based on the working folder located [here](https://github.com/
 <br></p></div>
 
 ---  
-## [H. How-to :: Monitoring & Post-processing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing)
+## [I. How-to :: Monitoring & Post-processing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing)
 
 ### [1) Monitoring](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing#1-monitoring)  
 + **[1.1 Wall heat flux](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing#11-wall-heat-flux)**  
