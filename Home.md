@@ -1,8 +1,12 @@
-# **Welcome to the _hyStrath_ GitHub Wiki!**
+
+<h1 align="center">Welcome to the <i>hyStrath</i> GitHub Wiki!</h1>
 
 <p align="center">
-<img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/satelliteMach.png" width="400">
+  <a href="https://getbootstrap.com/">
+    <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/satelliteMach.png" width="400">
+  </a>
 </p>
+
 
 #### The _hyStrath_ (literally 'hypersonic valley') GitHub repository is featuring hypersonic and rarefied gas dynamics code developments released under license GPL-3.0. It is the only platform to conjointly host open-source CFD and DSMC codes designed for atmospheric entry analysis.   
 Implementation of the OpenFOAM CFD solvers _hyFoam_ and _hy2Foam_ was initiated in 2014 at the University of Strathclyde, Glasgow, UK, and was funded by the [Engineering and Physical Sciences Research Council](https://www.epsrc.ac.uk/) (EPSRC) until early 2017. A modified version of the _dsmcFoam+_ code was added end of 2017 as part of a European Space Agency project and was funded by [Fluid Gravity Engineering](http://www.fluidgravity.co.uk/fgewebsite/).
