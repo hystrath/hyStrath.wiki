@@ -22,7 +22,7 @@
   - Chemistry
   - Boundary conditions
   - Coordinate system
-  - Initialisation
+  - [Initialisation](https://github.com/vincentcasseau/hyStrath/wiki/DSMC:-How-to-::-Initialisation)
   - Load balancing
   - Adaptive Mesh Refinement
   - Monitoring, Sampling, & Post-processing
