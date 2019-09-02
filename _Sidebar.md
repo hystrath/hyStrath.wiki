@@ -27,8 +27,8 @@
   - Monitoring, Sampling, & Post-processing
   - Advanced  
 + [User tutorials](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials)  
-  - [_hy2Foam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam)  
   - [_hyFoam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam)  
+  - [_hy2Foam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam)  
   - [_hy2MhdFoam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2MhdFoam)
   - [_dsmcFoam+_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-dsmcFoam)  
   - [_pdFoam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-pdFoam)  
