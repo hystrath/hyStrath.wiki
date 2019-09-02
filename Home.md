@@ -54,8 +54,9 @@ atmospheric entry. Implemented within the OpenFOAM framework, the code has the c
 * computation of the mean-free-path and the breakdown parameter
 * boundary conditions: Smoluchowski temperature jump and Maxwell velocity slip BCs were adapted. Possibility to gradually increase the inlet flow velocity (rampInlet)  
 * all dictionaries can be re-read on-the-fly: handy on a high-performance computer  
-* layer functions for the strongly-coupled hybrid CFD-DSMC code _hyperFoam_
+* layer functions for the strongly-coupled hybrid CFD-DSMC code _hyperFoam_  
 
+[**^ Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)
 
 <br><br>
  
@@ -70,6 +71,8 @@ solver that derives from _hy2Foam_. In the latter code, the trans-rotational and
 * customizable chemistry databases (Evans & Schexnayder 1980, Jachimowski 1992)
 * hydrogen compounds added to the thermochemical database
 * transport models: CEA2 (Chemical Equilibrium with Applications, NASA)
+
+[**^ Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)
 
 <br><br>
 
@@ -96,7 +99,9 @@ _hy2MhdFoam_ supplements _hy2Foam_ with features relative to magnetohydrodynamic
   + Hall effect  
   + Ion slip  
   + Artificial ionization  
-  + P-1 radiation model
+  + P-1 radiation model  
+
+[**^ Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)
 
 <br><br>
 
@@ -121,7 +126,9 @@ A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver locat
 * Ongoing developments
   + adaptive mesh refinement (AMR)  
   + variable time-step method
-  + extension of the QK reaction classes to Martian entry problems
+  + extension of the QK reaction classes to Martian entry problems  
+
+[**^ Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)
 
 <br><br>
 
@@ -133,6 +140,8 @@ A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver locat
 
 By: C. Capon, UNSW, Canberra, Australia  
 More information to follow soon.
+
+[**^ Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)
 
 <br>
 
