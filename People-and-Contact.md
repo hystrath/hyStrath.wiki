@@ -31,7 +31,8 @@ _Acknowledgements_:
 
 ## CFD-MHD module &nbsp;—&nbsp; __*hy2MhdFoam*__  
 _Lead developer_:   
-* **Alexey Ryakhovskiy**, Lecturer at [Peter the Great St. Petersburg Polytechnic University](https://english.spbstu.ru/science/) (SPbPU) &nbsp;
+* **Alexey Ryakhovskiy**, Lecturer at [Peter the Great St. Petersburg Polytechnic University](https://english.spbstu.ru/science/) (SPbPU) and Scientific Researcher at [Corning Incorporated](https://www.corning.com/worldwide/en.html) &nbsp;
+<a style="text-decoration: none" href="https://www.linkedin.com/in/alexey-ryakhovskiy-4a1b9886/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a> 
 <a style="text-decoration: none" href="https://www.researchgate.net/profile/Alexey_Ryakhovskiy" target="_blank"><img src="https://www.wur.nl/upload_mm/2/8/5/9f59698c-e156-4f33-9520-405cb7f4d9c6_researchgate_56f72ad6_490x330.png" alt="ResearchGate profile" width="22"></a>  
 
 <br> 
