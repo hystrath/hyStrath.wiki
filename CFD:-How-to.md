@@ -92,6 +92,14 @@ These how-tos are based on the working folder located [here](https://github.com/
 <br></p></div>
 
 ---  
+## F. How-to :: MHD
+
+
+
+<div class="paragraph"><p><br>
+<br></p></div>
+
+---  
 ## [G. How-to :: Initial conditions](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions)
 
 ### [1) The _include/_ sub-folder](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions#1-the-include-sub-folder)
