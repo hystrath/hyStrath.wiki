@@ -12,6 +12,7 @@
   - [Chemistry](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Chemistry)
   - [Nonequilibrium](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Nonequilibrium)
   - [Turbulence](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Turbulence)
+  - MHD
   - [Initial conditions](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Initial-conditions)
   - [Advanced](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Advanced)
   - [Monitoring & Post-processing](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Monitoring-&-Post-processing)  
