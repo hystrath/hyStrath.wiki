@@ -2,7 +2,7 @@
 <h1 align="center">Welcome to the <i>hyStrath</i> GitHub Wiki!</h1>
 
 <p align="center">
-  <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/satelliteMachLogo.png" width="400">
+  <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/satelliteMachLogo.png" width="300">
 </p>
 
 
