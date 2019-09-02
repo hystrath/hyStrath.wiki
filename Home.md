@@ -153,7 +153,6 @@ A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver locat
 By: C. Capon, UNSW, Canberra, Australia  
 More information to follow soon.
 
-[**> How-tos**](https://github.com/vincentcasseau/hyStrath/wiki/DSMC:-How-to)  
 [**> Tutorials**](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-pdFoam)  
 [**> Source code**](https://github.com/vincentcasseau/hyStrath/tree/master/applications/solvers/hybridMethods/pdFoam)  
 [**&#x2191; Back to Contents**](https://github.com/vincentcasseau/hyStrath/wiki#contents)
