@@ -26,7 +26,7 @@
   - Load balancing
   - Adaptive Mesh Refinement
   - Advanced
-  - Monitoring, Sampling, & Post-processing  
+  - Monitoring, Sampling & Post-processing  
 + [User tutorials](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials)  
   - [_hyFoam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam)  
   - [_hy2Foam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam)  
