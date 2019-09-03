@@ -59,14 +59,14 @@
 <br></p></div>
 
 ---  
-## I. How-to :: Monitoring, Sampling, & Post-processing
+## I. How-to :: Advanced
 
 
 <div class="paragraph"><p><br>
 <br></p></div>
 
 ---  
-## J. How-to :: Advanced
+## J. How-to :: Monitoring, Sampling, & Post-processing
 
 
 <div class="paragraph"><p><br>
