@@ -2,7 +2,7 @@
 
 ## _hyStrath_ platform  
 _GitHub coordinator_:  
-* **Dr Vincent Casseau**, Postdoctoral Researcher at [McGill University](https://www.cfdlab.mcgill.ca/) &nbsp; <a style="text-decoration: none" href="https://uk.linkedin.com/in/vincentcasseau" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a> 
+* **Dr Vincent Casseau**, Postdoctoral Researcher at [McGill University](https://www.cfdlab.mcgill.ca/), Montreal, Canada &nbsp; <a style="text-decoration: none" href="https://uk.linkedin.com/in/vincentcasseau" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a> 
 <a style="text-decoration: none" href="https://www.researchgate.net/profile/Vincent_Casseau" target="_blank"><img src="https://www.wur.nl/upload_mm/2/8/5/9f59698c-e156-4f33-9520-405cb7f4d9c6_researchgate_56f72ad6_490x330.png" alt="ResearchGate profile" width="22"></a>  
 
 <br>
@@ -14,16 +14,16 @@ _Lead developer_:
 _Contributors_:  
 * **Dr Daniel E.R. Espinoza** &nbsp;
 <a style="text-decoration: none" href="https://www.linkedin.com/in/daniel-espinoza-52862452/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>  
-* **Dr Jimmy-John O.E. Hoste**, Research Associate at [DLR Göttingen](https://www.dlr.de/dlr/en/desktopdefault.aspx/tabid-10256) &nbsp;
+* **Dr Jimmy-John O.E. Hoste**, Research Associate at [DLR Göttingen](https://www.dlr.de/dlr/en/desktopdefault.aspx/tabid-10256), Göttingen, Germany &nbsp;
 <a style="text-decoration: none" href="https://www.linkedin.com/in/jimmy-john-hoste-17278644/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>
 <a style="text-decoration: none" href="https://www.researchgate.net/profile/Jimmy_John_Hoste" target="_blank"><img src="https://www.wur.nl/upload_mm/2/8/5/9f59698c-e156-4f33-9520-405cb7f4d9c6_researchgate_56f72ad6_490x330.png" alt="ResearchGate profile" width="22"></a>  
-* **Dr Thomas J. Scanlon** BEng PhD CEng MIMechE, Lead Consultant at [MTS-CFD](https://www.mts-cfd.com/) &nbsp;
+* **Dr Thomas J. Scanlon** BEng PhD CEng MIMechE, Lead Consultant at [MTS-CFD](https://www.mts-cfd.com/), Glasgow, UK   &nbsp;
 <a style="text-decoration: none" href="https://www.researchgate.net/profile/Thomas_Scanlon" target="_blank"><img src="https://www.wur.nl/upload_mm/2/8/5/9f59698c-e156-4f33-9520-405cb7f4d9c6_researchgate_56f72ad6_490x330.png" alt="ResearchGate profile" width="22"></a>  
-* **Dr Richard E. Brown** CEng FIMechE FRAeS, Specialist Mathematical Modeller at [Sophrodyne Ltd](http://www.sophrodyne.com/) &nbsp;
+* **Dr Richard E. Brown** CEng FIMechE FRAeS, Specialist Mathematical Modeller at [Sophrodyne Ltd](http://www.sophrodyne.com/), Glasgow, UK   &nbsp;
 <a style="text-decoration: none" href="https://www.linkedin.com/in/richard-brown-05520726/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>  
 
 _Acknowledgements_:  
-* **Dr Rodrigo C. Palharini**, Lecturer in Fluid Mechanics at [Universidad Técnica Federico de Santa María](http://www.mecanica.usm.cl/) &nbsp;
+* **Dr Rodrigo C. Palharini**, Lecturer in Fluid Mechanics at [Universidad Técnica Federico de Santa María](http://www.mecanica.usm.cl/), Santiago, Chile &nbsp;
 <a style="text-decoration: none" href="https://www.linkedin.com/in/rodrigo-palharini-59316775/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a> 
 <a style="text-decoration: none" href="https://www.researchgate.net/profile/Rodrigo_Palharini" target="_blank"><img src="https://www.wur.nl/upload_mm/2/8/5/9f59698c-e156-4f33-9520-405cb7f4d9c6_researchgate_56f72ad6_490x330.png" alt="ResearchGate profile" width="22"></a>  
 
@@ -31,7 +31,7 @@ _Acknowledgements_:
 
 ## CFD-MHD module &nbsp;—&nbsp; __*hy2MhdFoam*__  
 _Lead developer_:   
-* **Alexey Ryakhovskiy**, Lecturer at [Peter the Great St. Petersburg Polytechnic University](https://english.spbstu.ru/science/) (SPbPU) and Scientific Researcher at [Corning Incorporated](https://www.corning.com/worldwide/en.html) &nbsp;
+* **Alexey Ryakhovskiy**, Lecturer at [Peter the Great St. Petersburg Polytechnic University](https://english.spbstu.ru/science/) (SPbPU) and Scientific Researcher at [Corning Incorporated](https://www.corning.com/worldwide/en.html), St. Petersburg, Russia   &nbsp;
 <a style="text-decoration: none" href="https://www.linkedin.com/in/alexey-ryakhovskiy-4a1b9886/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a> 
 <a style="text-decoration: none" href="https://www.researchgate.net/profile/Alexey_Ryakhovskiy" target="_blank"><img src="https://www.wur.nl/upload_mm/2/8/5/9f59698c-e156-4f33-9520-405cb7f4d9c6_researchgate_56f72ad6_490x330.png" alt="ResearchGate profile" width="22"></a>  
 
@@ -48,7 +48,8 @@ _Lead developer_:
 _Current developers_: 
 * **Dr Vincent Casseau**  
 * **Dr Daniel E.R. Espinoza** 
-* **Dr Craig White**, Lecturer in Aerospace Sciences at the [University of Glasgow](https://www.gla.ac.uk/schools/engineering/staff/craigwhite/) 
+* **Dr Craig White**, Lecturer in Aerospace Sciences at the [University of Glasgow](https://www.gla.ac.uk/schools/engineering/staff/craigwhite/), Glasgow, UK  &nbsp;
+<a style="text-decoration: none" href="https://www.linkedin.com/in/craig-white-53b70387/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a>   
  
 _Contributors_:  
 * **Dr Rodrigo C. Palharini**  
@@ -70,11 +71,11 @@ _Contributors_:
 
 #### PIC-DSMC  
 _Lead developer_:  
-* **Dr Christopher J. Capon**, Research Associate at [UNSW Canberra Space](https://www.unsw.adfa.edu.au/space-research/mr-christopher-capon) &nbsp; <a style="text-decoration: none" href="https://www.linkedin.com/in/c-capon/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a> 
+* **Dr Christopher J. Capon**, Research Associate at [UNSW Canberra Space](https://www.unsw.adfa.edu.au/space-research/mr-christopher-capon), Canberra, Australia &nbsp; <a style="text-decoration: none" href="https://www.linkedin.com/in/c-capon/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a> 
 
 _Contributors_:  
-* **Prof Russell R. Boyce**, Chair for Space Engineering at [UNSW Canberra Space](https://research.unsw.edu.au/people/professor-russell-robert-boyce)  
-* **Dr Melrose Brown**, Lecturer at [UNSW Canberra Space](https://www.unsw.adfa.edu.au/space-research/dr-melrose-brown)    
+* **Prof Russell R. Boyce**, Chair for Space Engineering at [UNSW Canberra Space](https://research.unsw.edu.au/people/professor-russell-robert-boyce), Canberra, Australia  
+* **Dr Melrose Brown**, Lecturer at [UNSW Canberra Space](https://www.unsw.adfa.edu.au/space-research/dr-melrose-brown), Canberra, Australia    
 * **Dr Craig White**  
 * **Dr Thomas J. Scanlon**  
 * **Dr Richard E. Brown**
