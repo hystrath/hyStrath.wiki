@@ -23,7 +23,7 @@ howpublished={\url{https://github.com/vincentcasseau/hyStrath/}}
   - [*__hy2Foam__*] &nbsp; V. Casseau _et al._, 10/2016: [A Two-Temperature Open-Source CFD Model for Hypersonic Reacting Flows, Part One: Zero-Dimensional Analysis](http://www.mdpi.com/2226-4310/3/4/34/html)
 
 ## Latest conference papers:
-  - [*__dsmcFoam+__*] &nbsp; V. Casseau _et al._, 08/2019: [Effective diffusivity in porous media under rarefied gas conditions](https://aip.scitation.org/doi/abs/10.1063/1.5119641)
+  - [*__dsmcFoam+__*] &nbsp; V. Casseau _et al._, 08/2019: [Effective diffusivity in porous media under rarefied gas conditions](https://github.com/vincentcasseau/hyStrath/blob/master/doc/ConferencePreprint_RGD31_CasseauWhite.pdf)
   - [*__ARC__*] &nbsp; V. Renato _et al._, 09/2017: [Multi-dimensional Ablation and Thermal Response Program for Martian Entry
 Analysis](https://strathprints.strath.ac.uk/62926/1/Renato_Scanlon_IAC_2017_Multi_dimensional_ablation_and_thermal_response_program_for_Martian_entry_analysis.pdf)
   - [*__ARC__*] &nbsp; V. Renato _et al._, 06/2017: [Multi-dimensional Ablation and Thermal Response Program for
@@ -38,9 +38,12 @@ Re-entry Analysis](https://pure.strath.ac.uk/portal/files/72079768/Renato_etal_I
 - [*__hyFoam__*, *__hy2Foam__*] &nbsp; V. Casseau, 07/2017: [An Open-Source CFD Solver for Planetary Entry](https://github.com/vincentcasseau/hyStrath/blob/master/doc/PhDthesis-vincentcasseau.pdf)
 
 ## Extended abstracts:
-- [*__hy2Foam__*, *__dsmcFoam+__*, *__hyperFoam__*] &nbsp; V. Casseau _et al._, 11/2016: [Open-source High-fidelity Solvers Dedicated to Re-entry Analysis and Design for Demise](https://github.com/vincentcasseau/hyStrath/blob/master/doc/CasseauEspinoza_Extended_Abstract_Stardust_2016.pdf), Final Stardust Conference, 31st Oct - 4th Nov 2016, ESA-ESTEC, Noordwijk, The Netherlands
+- [*__hy2Foam__*, *__dsmcFoam+__*, *__hyperFoam__*] &nbsp; V. Casseau _et al._, 11/2016: [Open-source High-fidelity Solvers Dedicated to Re-entry Analysis and Design for Demise](https://github.com/vincentcasseau/hyStrath/blob/master/doc/ExtendedAbstract_Stardust2016_CasseauEspinoza.pdf), Final Stardust Conference, 31st Oct - 4th Nov 2016, ESA-ESTEC, Noordwijk, The Netherlands
 - [*__dsmcFoam__*] &nbsp; T. J. Scanlon _et al._, 03/2015: [Simulations of rarefied
 and continuum hypersonic flow over re-entry objects](https://strathprints.strath.ac.uk/51961/), 8th European Symposium on Aerothermodynamics for Space Vehicles, 2nd - 6th Mar 2015, IST Congress Centre, Lisbon, Portugal
+
+## Presentation slides
+- [*__hy2Foam__*, *__dsmcFoam+__*, *__hyperFoam__*] &nbsp; V. Casseau & D. E.R. Espinoza, 11/2016: [Open-source High-fidelity Solvers Dedicated to Re-entry Analysis and Design for Demis](https://github.com/vincentcasseau/hyStrath/blob/master/doc/Slides_FinalStardustConference2016_CasseauEspinoza.pdf)
 
 <br></br>  
 <br></br>  
