@@ -39,7 +39,7 @@ The OpenFOAM versions listed below are the only ones that are supported by this 
     <td align="center">OF-v1612+</td>
     <td align="center">5 Dec 2017</td>
     <td align="center">29 Aug 2018</td>
-    <td align="center"> </td>
+    <td align="center">30 Nov 2019</td>
   </tr>
   <tr>  
     <td align="center">OF-v1706<a href="https://github.com/vincentcasseau/hyStrath/wiki/Contributions#list-of-contributors">*</a></td>
