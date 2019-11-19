@@ -62,13 +62,14 @@ The OpenFOAM versions listed below are the only ones that are supported by this 
 #### OF-v1706
 1. Download the source [.tgz files](https://www.openfoam.com/releases/openfoam-v1706) for Ubuntu (30/06/2017: OpenFOAM v1706) for both OpenFOAM and the ThirdParty  
 2. Untar them  
-3. Run the `./Allwmake` script in `$HOME/OpenFOAM/OpenFOAM-v1706/`    
-4. Change directory to `$HOME/OpenFOAM/<username>-v1706/`    
-5. Clone the hyStrath Github repository  
+3. Install the [system requirements](https://www.openfoam.com/documentation/system-requirements.php) 
+4. Run the `./Allwmake` script in `$HOME/OpenFOAM/OpenFOAM-v1706/`    
+5. Change directory to `$HOME/OpenFOAM/<username>-v1706/`    
+6. Clone the hyStrath Github repository  
 ```sh
 git clone https://github.com/vincentcasseau/hyStrath.git --branch master --single-branch && cd hyStrath/
 ```
-6. Decide what solver(s) you wish to install
+7. Decide what solver(s) you wish to install
 + CFD, DSMC and hybrid PIC-DSMC:
 ```sh 
 ./install-all.sh 8 > logInstall 2>&1 &
