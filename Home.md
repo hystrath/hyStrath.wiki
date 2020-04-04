@@ -1,5 +1,5 @@
 
-<h1 align="center">Ceud mìle fàilte gu an <i>hyStrath</i> Wiki!</h1>
+<h1 align="center">Ceud mìle fàilte gu <i>hyStrath</i> Wiki!</h1>
 
 <p align="center">
   <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/satelliteMachLogo.png" width="300">
