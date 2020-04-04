@@ -35,7 +35,7 @@
 
 ---  
 
-+ [User tutorials](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials)  
++ [Tutorials](https://github.com/vincentcasseau/hyStrath/wiki/User-tutorials)  
   - [_hyFoam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hyFoam)  
   - [_hy2Foam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2Foam)  
   - [_hy2MhdFoam_](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-hy2MhdFoam)
