@@ -4,8 +4,9 @@
 + [Compatibility, Maintenance, Installation & Sync](https://github.com/vincentcasseau/hyStrath/wiki/Compatibility,-Maintenance,-Installation-and-Sync)
 + [Release history](https://github.com/vincentcasseau/hyStrath/wiki/Release-history)
 + [Publications](https://github.com/vincentcasseau/hyStrath/wiki/Publications)  
-+ [Contributions](https://github.com/vincentcasseau/hyStrath/wiki/Contributions)  
 + [People & Contact](https://github.com/vincentcasseau/hyStrath/wiki/People-and-Contact)
++ [Contributions](https://github.com/vincentcasseau/hyStrath/wiki/Contributions)  
++ [Community](https://github.com/vincentcasseau/hyStrath/wiki/Community) **NEW**  
 + [CFD - How-tos](https://github.com/vincentcasseau/hyStrath/wiki/CFD:-How-to)
   - [Thermophysical](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Thermophysical)
   - [Transport](https://github.com/vincentcasseau/hyStrath/wiki/How-to-::-Transport)
