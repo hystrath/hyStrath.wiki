@@ -60,7 +60,7 @@ The OpenFOAM versions listed below are the only ones that are supported by this 
 
 # Installation  
 #### OF-v1706
-1. Download the source [.tgz files](https://www.openfoam.com/releases/openfoam-v1706) for Ubuntu (30/06/2017: OpenFOAM v1706) for both OpenFOAM and the ThirdParty  
+1. Download the source [.tgz files](https://www.openfoam.com/download/release-history.php) for Ubuntu (30/06/2017: OpenFOAM v1706) for both OpenFOAM and the ThirdParty  
 2. Untar them  
 3. Install the [system requirements](https://www.openfoam.com/documentation/system-requirements.php) 
 4. Run the `./Allwmake` script in `$HOME/OpenFOAM/OpenFOAM-v1706/`    
