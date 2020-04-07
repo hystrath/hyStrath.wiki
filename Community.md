@@ -38,7 +38,7 @@ Then, please describe your goal/vision and how _hyStrath_ fits.
 </p>
 
 _Contact_: Dr. Abderrahmane Zidane  
-_Website_: [https://fgmgp.usthb.dz/index.php/en/recherche/laboratoires-de-recherche](https://fgmgp.usthb.dz/index.php/en/recherche/laboratoires-de-recherche)  
+_Website_: [https://lmesc.usthb.dz/node/1](https://lmesc.usthb.dz/node/1)  
 _Publication_: 
 - [*__hy2Foam__*] &nbsp;  A. Zidane, R. Haoui, M. Sellam, Z. Bouyahiaoui, 02/2019: [Numerical study of a H2-O2  rocket nozzle flow](https://www.sciencedirect.com/science/article/abs/pii/S036031991834151X) 
 
