@@ -50,27 +50,6 @@ _Publication_:
 
 ### Aerospace Propulsion Laboratory, Seoul National University, South Korea  
 
-Please describe the activities of your Lab. 
-<br></br>
-
-<br></br>
-
-<br></br>
-
-<br></br>
-
-Then, please describe your goal/vision and how _hyStrath_ fits.
-
-<br></br>
-
-<br></br>
-
-<p align="center">
-  <img src="" width="700">
-</p>
-
-
-
 _Contact_: Prof. Bok Jik Lee  
 _Website_: [https://apl.snu.ac.kr](https://apl.snu.ac.kr)  
 _Publication_: 
