@@ -18,29 +18,10 @@
 
 ### LMESC, University of Science and Technology – Houari Boumediene, Algeria  
 
-Please describe the activities of your Lab. 
-<br></br>
-
-<br></br>
-
-<br></br>
-
-<br></br>
-
-Then, please describe your goal/vision and how _hyStrath_ fits.
-
-<br></br>
-
-<br></br>
-
-<p align="center">
-  <img src="https://ars.els-cdn.com/content/image/1-s2.0-S036031991834151X-gr17.jpg" width="600">
-</p>
-
 _Contact_: Dr. Abderrahmane Zidane  
 _Website_: [https://lmesc.usthb.dz](https://lmesc.usthb.dz/node/1)  
 _Publication_: 
-- [*__hy2Foam__*] &nbsp;  A. Zidane, R. Haoui, M. Sellam, Z. Bouyahiaoui, 02/2019: [Numerical study of a H2-O2  rocket nozzle flow](https://www.sciencedirect.com/science/article/abs/pii/S036031991834151X) 
+- [*__hy2Foam__*] &nbsp; Z. Bouyahiaoui, R. Haoui, A. Zidane, and A. Nouiri, 11/2019:  [Prediction of the flow field and convective heating during space capsule reentry using an open source solver](https://www.sciencedirect.com/science/article/abs/pii/S0017931019322501)
 
 <br></br>
 
@@ -53,7 +34,7 @@ _Publication_:
 _Contact_: Prof. Bok Jik Lee  
 _Website_: [https://apl.snu.ac.kr](https://apl.snu.ac.kr)  
 _Publication_: 
-- [*__hy2Foam__*] &nbsp;  S. Han, S. Lee, B. J. Lee, 01/2020: [Numerical Analysis of Thermochemical Nonequilibrium Flows in a Model Scramjet Engine](https://www.mdpi.com/1996-1073/13/3/606/htm)
+- [*__hy2Foam__*] &nbsp;  S. Han, S. Lee, and B. J. Lee, 01/2020: [Numerical Analysis of Thermochemical Nonequilibrium Flows in a Model Scramjet Engine](https://www.mdpi.com/1996-1073/13/3/606/htm)
 
 
 
