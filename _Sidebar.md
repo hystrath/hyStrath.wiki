@@ -6,7 +6,6 @@
 + [Publications](https://github.com/vincentcasseau/hyStrath/wiki/Publications)  
 + [People & Contact](https://github.com/vincentcasseau/hyStrath/wiki/People-and-Contact)
 + [Contributions](https://github.com/vincentcasseau/hyStrath/wiki/Contributions)  
-+ [Community](https://github.com/vincentcasseau/hyStrath/wiki/Community) **NEW**  
 + [License](https://github.com/vincentcasseau/hyStrath/wiki/License)  
 
 ---  
