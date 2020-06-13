@@ -34,7 +34,7 @@ You will need to fill a _pull request_ and this can be achieved as follows:
 8. Compare the _base master_ on vincentcasseau/hyStrath with your branch on USERNAME/hyStrath and press _Create pull request_ once you are done
 9. Your contribution to _hyStrath_ will be pending for approval and will be dealt with shortly. Thank you!  
 
-> NB: All entries written in CAPITAL LETTERS in the above list must be edited accordingly.
+> NB: All entries written in CAPITAL LETTERS in the list above must be edited accordingly.
 
 <br><br>
 
