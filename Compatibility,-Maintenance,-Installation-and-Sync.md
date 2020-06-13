@@ -63,8 +63,8 @@ The OpenFOAM versions listed below are the only ones that are supported by this 
 1. Download the source [.tgz files](https://www.openfoam.com/download/release-history.php) for Ubuntu (30/06/2017: OpenFOAM v1706) for both OpenFOAM and the ThirdParty  
 2. Untar them  
 3. Install the [system requirements](https://www.openfoam.com/documentation/system-requirements.php) 
-4. Run the `./Allwmake` script in `$HOME/OpenFOAM/OpenFOAM-v1706/`    
-5. Change directory to `$HOME/OpenFOAM/<username>-v1706/`    
+4. Run the `./Allwmake` script in `$WM_PROJECT_DIR`    
+5. Change directory to `$WM_PROJECT_USER_DIR`    
 6. Clone the hyStrath Github repository  
 ```sh
 git clone https://github.com/vincentcasseau/hyStrath.git --branch master --single-branch && cd hyStrath/
@@ -83,22 +83,8 @@ git clone https://github.com/vincentcasseau/hyStrath.git --branch master --singl
 ./install-DSMC.sh 8 > logInstall 2>&1 &   
 ```
  
-where _8_ is the number of processors to be used during the installation.
+where _8_ is the number of processors to be used during the installation (it can be edited).
 
-<br>
-
-#### OF-v1612+    
-```sh
-git clone https://github.com/vincentcasseau/hyStrath.git --branch OF-v1612+ --single-branch && cd hyStrath/
-```   
-
-Other installation commands for the CFD and DSMC modules are identical to that of the master branch.
-
-#### OF-2.4.0-MNF, OF-2.4.0, OF-2.3.0    
-```sh
-git clone https://github.com/vincentcasseau/hyStrath.git --branch OF-2.4.0 --single-branch && cd hyStrath/  
-./install.sh   
-```
 
 <br><br>
 
@@ -122,16 +108,7 @@ git pull origin master
 ./resync-DSMC.sh 8 > logSync 2>&1 & 
 ```
 
-where _8_ is the number of processors to be used during the synchronisation.
-
-<br>   
-
-#### OF-v1612+    
-```sh
-git pull origin OF-v1612+ 
-```  
-
-Other sync commands for the CFD and DSMC modules are identical to that of the master branch.
+where _8_ is the number of processors to be used during the synchronisation (it can be edited).
 
 <br>
 
