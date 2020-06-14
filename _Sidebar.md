@@ -1,10 +1,10 @@
 **Contents Wiki**
 
 + [Home](https://github.com/vincentcasseau/hyStrath/wiki)  
-+ [Compatibility, Maintenance, Installation & Sync](https://github.com/vincentcasseau/hyStrath/wiki/Compatibility,-Maintenance,-Installation-and-Sync)
-+ [Publications](https://github.com/vincentcasseau/hyStrath/wiki/Publications)  
-+ [People & Contact](https://github.com/vincentcasseau/hyStrath/wiki/People-and-Contact)
++ [Compatibility, Maintenance, Installation & Sync](https://github.com/vincentcasseau/hyStrath/wiki/Compatibility,-Maintenance,-Installation-and-Sync)  
 + [Contributions](https://github.com/vincentcasseau/hyStrath/wiki/Contributions)  
++ [Publications](https://github.com/vincentcasseau/hyStrath/wiki/Publications)  
++ [People & Contact](https://github.com/vincentcasseau/hyStrath/wiki/People-and-Contact)  
 + [License](https://github.com/vincentcasseau/hyStrath/wiki/License)  
 
 ---  
