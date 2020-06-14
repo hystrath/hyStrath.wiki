@@ -75,4 +75,4 @@
 
 ---  
 
-##### Contributor: Dr Vincent Casseau and Daniel E.R. Espinoza
+##### Contributors: Dr Vincent Casseau and Dr Daniel E.R. Espinoza
