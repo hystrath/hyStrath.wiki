@@ -11,7 +11,7 @@
 
 + An on-line description of the case scenario will soon be added.  
 
-+ Views of the mesh (in full and zoomed in on the nose region)
++ Views of the mesh (entire domain and zoomed in on the nose region)
 
 <p align="center">
 <img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-axisymmetricHB2-meshFull.png" width="400"><img src="https://github.com/vincentcasseau/hyStrath/blob/master/doc/images/tutorials/hyFoam/tutorial-axisymmetricHB2-meshNose.png" width="370">
@@ -64,4 +64,4 @@
 
 ---  
 
-##### Contributors: Dr Jimmy-John O.E. Hoste, Daniel E.R. Espinoza, Dr Vincent Casseau
+##### Contributors: Dr Jimmy-John O.E. Hoste, Dr Daniel E.R. Espinoza, Dr Vincent Casseau
