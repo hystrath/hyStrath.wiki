@@ -42,7 +42,7 @@ Re-entry Analysis](https://pure.strath.ac.uk/portal/files/72079768/Renato_etal_I
 - [*__dsmcFoam__*] &nbsp; T. J. Scanlon _et al._, 03/2015: [Simulations of rarefied
 and continuum hypersonic flow over re-entry objects](https://strathprints.strath.ac.uk/51961/), 8th European Symposium on Aerothermodynamics for Space Vehicles, 2nd - 6th Mar 2015, IST Congress Centre, Lisbon, Portugal
 
-## Presentation slides
+## Presentation slides:
 - [*__hy2Foam__*, *__dsmcFoam+__*, *__hyperFoam__*] &nbsp; V. Casseau & D. E.R. Espinoza, 11/2016: [Open-source High-fidelity Solvers Dedicated to Re-entry Analysis and Design for Demis](https://github.com/vincentcasseau/hyStrath/blob/master/doc/Slides_FinalStardustConference2016_CasseauEspinoza.pdf)
 
 <br></br>  
