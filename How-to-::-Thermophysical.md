@@ -2,7 +2,6 @@ These how-tos are based on the working folder located [here](https://github.com/
 
 # Thermophysical modelling
 
----
 
 ## 1) Species thermophysical properties
 
