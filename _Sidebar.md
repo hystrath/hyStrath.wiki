@@ -2,7 +2,6 @@
 
 + [Home](https://github.com/vincentcasseau/hyStrath/wiki)  
 + [Compatibility, Maintenance, Installation & Sync](https://github.com/vincentcasseau/hyStrath/wiki/Compatibility,-Maintenance,-Installation-and-Sync)
-+ [Release history](https://github.com/vincentcasseau/hyStrath/wiki/Release-history)
 + [Publications](https://github.com/vincentcasseau/hyStrath/wiki/Publications)  
 + [People & Contact](https://github.com/vincentcasseau/hyStrath/wiki/People-and-Contact)
 + [Contributions](https://github.com/vincentcasseau/hyStrath/wiki/Contributions)  
