@@ -19,22 +19,25 @@ Please [get in touch](https://github.com/vincentcasseau/hyStrath/wiki/People-and
 
 You will need to fill a _pull request_ and this can be achieved as follows:  
 
-1. Fork your own copy of _hyStrath_ using the fork button in the top right-hand corner [on the main page](https://github.com/vincentcasseau/hyStrath)
-2. Open a terminal window and go into the directory in which you would like to have your local copy of _hyStrath_  
-3. In a terminal window, type in:  
-`git clone https://github.com/USERNAME/hyStrath`  
-4. Add your files to the project  
-5. Track the changes that you have made at any time using  
+1. Fork your own copy of _hyStrath_ using the fork button in the top right-hand corner  
+2. Open a terminal window and create a local copy of your _hyStrath_ repository   
+```sh
+cd $WM_PROJECT_USER_DIR  
+git clone https://github.com/USERNAME/hyStrath
+```   
+3. Add/edit files in your local repository  
+4. At any time, track the changes that you have made using  
 `git status`
-6. In a terminal window, in the parent directory, type in:  
-`git add PATH/TO/NEW/CONTENTS/`  
-`git commit -m 'SOLVER_NAME: AN_EXPLICIT_DESCRIPTION_OF_THE_CHANGES'`  
-`git push origin master`  
-7. Come back to [the main page](https://github.com/vincentcasseau/hyStrath) of _hyStrath_ and press the _New pull request button_ in the top left-hand corner  
-8. Compare the _base master_ on vincentcasseau/hyStrath with your branch on USERNAME/hyStrath and press _Create pull request_ once you are done
-9. Your contribution to _hyStrath_ will be pending for approval and will be dealt with shortly. Thank you!  
-
-> NB: All entries written in CAPITAL LETTERS in the list above must be edited accordingly.
+5. Once you are ready to commit and push your changes, type in:  
+```
+cd $WM_PROJECT_USER_DIR/hyStrath  
+git add PATH/TO/NEW/CONTENTS/  
+git commit -m 'SOLVER_NAME: AN_EXPLICIT_DESCRIPTION_OF_THE_CHANGES'  
+git push origin master  
+```    
+6. Press the [_New pull request_](https://github.com/vincentcasseau/hyStrath/compare) button in the _Pull Requests_ tab   
+7. Compare the _master_ on vincentcasseau/hyStrath with your _master_ on USERNAME/hyStrath and press _Create pull request_ once you are done
+8. Your contribution to _hyStrath_ will be pending for approval and will be dealt with shortly. Thank you!  
 
 <br><br>
 
