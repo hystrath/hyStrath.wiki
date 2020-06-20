@@ -46,14 +46,16 @@ _Lead developer_:
    
 ## DSMC module &nbsp;—&nbsp; __*dsmcFoam+*__        
 _Current developers_: 
-* **Dr Vincent Casseau**  
-* **Dr Daniel E.R. Espinoza** 
+* **Dr Vincent Casseau** 
+* **Dr Daniel E.R. Espinoza**  
+* **Tim Teichmann**   &nbsp; [Institute for Technical Physics](http://www.itep.kit.edu/english/), Karlsruhe Institute of Technology (KIT), Eggenstein-Leopoldshafen, Germany
 * **Dr Craig White** &nbsp; <a style="text-decoration: none" href="https://www.linkedin.com/in/craig-white-53b70387/" target="_blank"><img src="https://i2.wp.com/poxse.com/wp-content/uploads/2016/01/linkedin-logo.jpg?ssl=1" alt="LinkedIn profile" width="15"></a> &nbsp; Lecturer in Aerospace Sciences at the [University of Glasgow](https://www.gla.ac.uk/schools/engineering/staff/craigwhite/), Glasgow, UK
  
 _Contributors_:  
 * **Dr Rodrigo C. Palharini**  
 * **Dr Thomas J. Scanlon**  
 * **Dr Richard E. Brown**  
+* **All contributors to the *dsmcFoam* solver of the official release** 
 
 <br>
 
