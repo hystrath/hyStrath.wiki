@@ -55,7 +55,7 @@ _Contributors_:
 * **Dr Rodrigo C. Palharini**  
 * **Dr Thomas J. Scanlon**  
 * **Dr Richard E. Brown**  
-* **All contributors to the *dsmcFoam* solver of the official release** 
+* **All contributors to the *dsmcFoam* solver in the official OpenFOAM release** 
 
 <br>
 
