@@ -75,18 +75,9 @@ sudo apt-get install libscotch-dev libcgal-dev
 ```sh
 git clone https://github.com/vincentcasseau/hyStrath.git --branch master --single-branch && cd hyStrath/
 ```
-7. Decide which module(s) you wish to install
-+ CFD, DSMC and hybrid PIC-DSMC:
+7. Decide which module(s) you wish to install:
 ```sh 
-./install-all.sh 8 > logInstall 2>&1 &
-```
-+ CFD:
-```sh 
-./install-CFD.sh 8 > logInstall 2>&1 &
-```
-+ DSMC:
-```sh 
-./install-DSMC.sh 8 > logInstall 2>&1 &   
+./install.sh 8  
 ```
  
 where _8_ is the number of processors to be used during the installation (it can be edited).
@@ -107,18 +98,9 @@ cd $WM_PROJECT_USER_DIR/hyStrath
 ```sh
 git pull origin master  
 ``` 
-3. Decide which module(s) you wish to synchronise
-+ CFD, DSMC and hybrid PIC-DSMC:
+3. Decide which module(s) you wish to synchronise:
 ```sh
-./resync-all.sh 8 > logSync 2>&1 &
-```
-+ CFD: 
-```sh
-./resync-CFD.sh 8 > logSync 2>&1 &
-```
-+ DSMC: 
-```sh
-./resync-DSMC.sh 8 > logSync 2>&1 & 
+./install.sh 8 
 ```
 
 where _8_ is the number of processors to be used during the synchronisation (it can be edited).
