@@ -77,7 +77,7 @@ git clone https://github.com/vincentcasseau/hyStrath.git --branch master --singl
 ```
 7. Decide which module(s) you wish to install:
 ```sh 
-./install.sh 8  
+./install.sh 8 2>/dev/null
 ```
  
 where _8_ is the number of processors to be used during the installation (it can be edited).
@@ -100,7 +100,7 @@ git pull origin master
 ``` 
 3. Decide which module(s) you wish to synchronise:
 ```sh
-./install.sh 8 
+./install.sh 8 2>/dev/null
 ```
 
 where _8_ is the number of processors to be used during the synchronisation (it can be edited).
