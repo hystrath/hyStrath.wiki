@@ -149,7 +149,6 @@ A modified version of the _dsmcFoam+_ direct simulation Monte Carlo solver locat
 </p>
 
 By: C. Capon, UNSW, Canberra, Australia  
-More information to follow soon.
 
 [**> Tutorials**](https://github.com/vincentcasseau/hyStrath/wiki/Tutorials-::-pdFoam)  
 [**> Source code**](https://github.com/vincentcasseau/hyStrath/tree/master/applications/solvers/hybridMethods/pdFoam)  
